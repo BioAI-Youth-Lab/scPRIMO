@@ -1,0 +1,396 @@
+{
+  "NK cells_Imatinib": [
+    "NK cells_Nilotinib",
+    "NK cells_Dasatinib",
+    "NK cells_Bosutinib"
+  ],
+  "NK cells_Pomalidomide": [
+    "NK cells_IBET151"
+  ],
+  "NK cells_ABT199GDC0199": [
+    "NK cells_ABT737"
+  ],
+  "NK cells_Nefazodone": [
+    "NK cells_Clomipramine",
+    "NK cells_Buspirone"
+  ],
+  "NK cells_TIE2KinaseInhibitor": [
+    "NK cells_Cabozantinib",
+    "NK cells_Foretinib"
+  ],
+  "NK cells_GSK256066": [
+    "NK cells_Colforsin",
+    "NK cells_Riociguat"
+  ],
+  "NK cells_TLHRAS26": [
+    "NK cells_Tipifarnib",
+    "NK cells_Selumetinib"
+  ],
+  "NK cells_Trametinib": [
+    "NK cells_PD0325901",
+    "NK cells_Selumetinib",
+    "NK cells_AZD8330"
+  ],
+  "NK cells_GanetespibSTA9090": [
+    "NK cells_AT13387"
+  ],
+  "NK cells_PF04691502": [
+    "NK cells_Dactolisib",
+    "NK cells_Idelalisib"
+  ],
+  "NK cells_MubritinibTAK165": [
+    "NK cells_Lapatinib",
+    "NK cells_Canertinib"
+  ],
+  "NK cells_Tamatinib": [
+    "NK cells_PRT062607",
+    "NK cells_Dasatinib"
+  ],
+  "NK cells_Saracatinib": [
+    "NK cells_Dasatinib",
+    "NK cells_Bosutinib"
+  ],
+  "NK cells_Penfluridol": [
+    "NK cells_Amiodarone",
+    "NK cells_Clomipramine",
+    "NK cells_Buspirone"
+  ],
+  "NK cells_Quizartinib": [
+    "NK cells_Midostaurin",
+    "NK cells_Sunitinib",
+    "NK cells_Dovitinib"
+  ],
+  "NK cells_BMS265246": [
+    "NK cells_BMS387032",
+    "NK cells_Palbociclib"
+  ],
+  "NK cells_CHIR99021": [
+    "NK cells_LY2090314"
+  ],
+  "NK cells_Vardenafil": [
+    "NK cells_Riociguat"
+  ],
+  "NK cells_MometasoneFuroate": [
+    "NK cells_Prednisolone"
+  ],
+  "NK cells_GO6976": [
+    "NK cells_Midostaurin"
+  ],
+  "NK cells_ProscillaridinAProscillaridinA": [
+    "NK cells_Amiodarone",
+    "NK cells_Doxorubicin"
+  ],
+  "NK cells_Vanoxerine": [
+    "NK cells_Clomipramine",
+    "NK cells_Protriptyline",
+    "NK cells_Amiodarone"
+  ],
+  "NK cells_Clemastine": [
+    "NK cells_Chlorpheniramine",
+    "NK cells_Desloratadine"
+  ],
+  "NK cells_BMS536924": [
+    "NK cells_Ceritinib",
+    "NK cells_Dactolisib"
+  ],
+  "NK cells_Lamivudine": [
+    "NK cells_Decitabine",
+    "NK cells_Methotrexate"
+  ],
+  "NK cells_HYDROXYUREA": [
+    "NK cells_Methotrexate",
+    "NK cells_Topotecan",
+    "NK cells_Doxorubicin"
+  ],
+  "NK cells_Azacitidine": [
+    "NK cells_Decitabine",
+    "NK cells_Vorinostat"
+  ],
+  "NK cells_LDN193189": [
+    "NK cells_K02288",
+    "NK cells_SB525334"
+  ],
+  "NK cells_RN486": [
+    "NK cells_AVL292",
+    "NK cells_Dasatinib"
+  ],
+  "T cells CD4+_BMS265246": [
+    "T cells CD4+_BMS387032",
+    "T cells CD4+_Palbociclib"
+  ],
+  "T cells CD4+_Trametinib": [
+    "T cells CD4+_PD0325901",
+    "T cells CD4+_Selumetinib",
+    "T cells CD4+_AZD8330"
+  ],
+  "T cells CD4+_ProscillaridinAProscillaridinA": [
+    "T cells CD4+_Doxorubicin",
+    "T cells CD4+_Topotecan"
+  ],
+  "T cells CD4+_LDN193189": [
+    "T cells CD4+_K02288",
+    "T cells CD4+_SB525334"
+  ],
+  "T cells CD4+_Lamivudine": [
+    "T cells CD4+_Decitabine"
+  ],
+  "T cells CD4+_RN486": [
+    "T cells CD4+_AVL292",
+    "T cells CD4+_Dasatinib"
+  ],
+  "T cells CD4+_MometasoneFuroate": [
+    "T cells CD4+_Prednisolone"
+  ],
+  "T cells CD4+_Vanoxerine": [
+    "T cells CD4+_Clomipramine",
+    "T cells CD4+_Amiodarone"
+  ],
+  "T cells CD4+_Vardenafil": [
+    "T cells CD4+_Riociguat",
+    "T cells CD4+_Colforsin"
+  ],
+  "T cells CD4+_GSK256066": [
+    "T cells CD4+_Colforsin"
+  ],
+  "T cells CD4+_HYDROXYUREA": [
+    "T cells CD4+_Methotrexate",
+    "T cells CD4+_Topotecan"
+  ],
+  "T cells CD4+_Nefazodone": [
+    "T cells CD4+_Clomipramine",
+    "T cells CD4+_Buspirone"
+  ],
+  "T cells CD4+_GO6976": [
+    "T cells CD4+_Midostaurin",
+    "T cells CD4+_TPCA1"
+  ],
+  "T cells CD4+_TLHRAS26": [
+    "T cells CD4+_Chlorpheniramine",
+    "T cells CD4+_Desloratadine",
+    "T cells CD4+_Selumetinib"
+  ],
+  "T cells CD4+_Pomalidomide": [
+    "T cells CD4+_IBET151",
+    "T cells CD4+_Ricolinostat",
+    "T cells CD4+_MLN2238"
+  ],
+  "T cells CD4+_Quizartinib": [
+    "T cells CD4+_Midostaurin",
+    "T cells CD4+_Sunitinib"
+  ],
+  "T cells CD4+_Clemastine": [
+    "T cells CD4+_Chlorpheniramine",
+    "T cells CD4+_Desloratadine"
+  ],
+  "T cells CD4+_Tamatinib": [
+    "T cells CD4+_BAY613606",
+    "T cells CD4+_PRT062607"
+  ],
+  "T cells CD4+_BMS536924": [
+    "T cells CD4+_Dactolisib",
+    "T cells CD4+_AT7867"
+  ],
+  "T cells CD4+_CHIR99021": [
+    "T cells CD4+_LY2090314"
+  ],
+  "T cells CD4+_GanetespibSTA9090": [
+    "T cells CD4+_AT13387"
+  ],
+  "T cells CD4+_MubritinibTAK165": [
+    "T cells CD4+_Canertinib",
+    "T cells CD4+_Lapatinib"
+  ],
+  "T cells CD4+_Saracatinib": [
+    "T cells CD4+_Dasatinib",
+    "T cells CD4+_Bosutinib"
+  ],
+  "T cells CD4+_Penfluridol": [
+    "T cells CD4+_Clomipramine",
+    "T cells CD4+_Amiodarone"
+  ],
+  "T cells CD4+_PF04691502": [
+    "T cells CD4+_Dactolisib",
+    "T cells CD4+_Idelalisib"
+  ],
+  "T cells CD4+_Imatinib": [
+    "T cells CD4+_Dasatinib",
+    "T cells CD4+_Nilotinib",
+    "T cells CD4+_Bosutinib"
+  ],
+  "T cells CD4+_ABT199GDC0199": [
+    "T cells CD4+_ABT737"
+  ],
+  "T cells CD4+_Azacitidine": [
+    "T cells CD4+_Decitabine",
+    "T cells CD4+_Vorinostat"
+  ],
+  "T cells CD4+_TIE2KinaseInhibitor": [
+    "T cells CD4+_Cabozantinib",
+    "T cells CD4+_Foretinib",
+    "T cells CD4+_Sunitinib"
+  ],
+  "T regulatory cells_TIE2KinaseInhibitor": [
+    "T regulatory cells_Sunitinib",
+    "T regulatory cells_Tivozanib",
+    "T regulatory cells_Cabozantinib"
+  ],
+  "T regulatory cells_LDN193189": [
+    "T regulatory cells_SB525334"
+  ],
+  "T regulatory cells_Azacitidine": [
+    "T regulatory cells_Belinostat"
+  ],
+  "T regulatory cells_HYDROXYUREA": [
+    "T regulatory cells_Methotrexate",
+    "T regulatory cells_Topotecan"
+  ],
+  "T regulatory cells_GSK256066": [
+    "T regulatory cells_Riociguat",
+    "T regulatory cells_Linagliptin"
+  ],
+  "T regulatory cells_ABT199GDC0199": [
+    "T regulatory cells_RG7112",
+    "T regulatory cells_OprozomibONX0912"
+  ],
+  "T regulatory cells_Trametinib": [
+    "T regulatory cells_Dabrafenib"
+  ],
+  "T regulatory cells_Vardenafil": [
+    "T regulatory cells_Riociguat"
+  ],
+  "T regulatory cells_Pomalidomide": [
+    "T regulatory cells_OprozomibONX0912",
+    "T regulatory cells_Methotrexate"
+  ],
+  "T regulatory cells_BMS265246": [
+    "T regulatory cells_BMS387032",
+    "T regulatory cells_CGP60474"
+  ],
+  "T regulatory cells_RN486": [
+    "T regulatory cells_Masitinib",
+    "T regulatory cells_Sunitinib"
+  ],
+  "T cells CD8+_Penfluridol": [
+    "T cells CD8+_Clomipramine",
+    "T cells CD8+_Amiodarone",
+    "T cells CD8+_Buspirone"
+  ],
+  "T cells CD8+_CHIR99021": [
+    "T cells CD8+_PorcnInhibitorIII",
+    "T cells CD8+_Palbociclib"
+  ],
+  "T cells CD8+_GSK256066": [
+    "T cells CD8+_Colforsin"
+  ],
+  "T cells CD8+_Clemastine": [
+    "T cells CD8+_Chlorpheniramine",
+    "T cells CD8+_Desloratadine"
+  ],
+  "T cells CD8+_Azacitidine": [
+    "T cells CD8+_Decitabine"
+  ],
+  "T cells CD8+_TIE2KinaseInhibitor": [
+    "T cells CD8+_Cabozantinib",
+    "T cells CD8+_Foretinib"
+  ],
+  "T cells CD8+_Lamivudine": [
+    "T cells CD8+_Decitabine"
+  ],
+  "T cells CD8+_Vardenafil": [
+    "T cells CD8+_Riociguat"
+  ],
+  "T cells CD8+_Nefazodone": [
+    "T cells CD8+_Clomipramine",
+    "T cells CD8+_Protriptyline"
+  ],
+  "T cells CD8+_BMS536924": [
+    "T cells CD8+_Dactolisib",
+    "T cells CD8+_Idelalisib"
+  ],
+  "T cells CD8+_Saracatinib": [
+    "T cells CD8+_Bosutinib"
+  ],
+  "T cells CD8+_Vanoxerine": [
+    "T cells CD8+_Clomipramine",
+    "T cells CD8+_Protriptyline"
+  ],
+  "T cells CD8+_MometasoneFuroate": [
+    "T cells CD8+_Prednisolone"
+  ],
+  "T cells CD8+_HYDROXYUREA": [
+    "T cells CD8+_Methotrexate",
+    "T cells CD8+_Topotecan"
+  ],
+  "T cells CD8+_RN486": [
+    "T cells CD8+_AVL292"
+  ],
+  "T cells CD8+_Tamatinib": [
+    "T cells CD8+_PRT062607"
+  ],
+  "T cells CD8+_Trametinib": [
+    "T cells CD8+_PD0325901",
+    "T cells CD8+_AZD8330",
+    "T cells CD8+_Selumetinib"
+  ],
+  "T cells CD8+_BMS265246": [
+    "T cells CD8+_Palbociclib",
+    "T cells CD8+_GSK1070916"
+  ],
+  "T cells CD8+_Pomalidomide": [
+    "T cells CD8+_Ruxolitinib",
+    "T cells CD8+_Prednisolone",
+    "T cells CD8+_IBET151"
+  ],
+  "T cells CD8+_MubritinibTAK165": [
+    "T cells CD8+_Lapatinib",
+    "T cells CD8+_Canertinib"
+  ],
+  "T cells CD8+_LDN193189": [
+    "T cells CD8+_K02288",
+    "T cells CD8+_SB525334"
+  ],
+  "T cells CD8+_Quizartinib": [
+    "T cells CD8+_Midostaurin",
+    "T cells CD8+_Sunitinib"
+  ],
+  "T cells CD8+_TLHRAS26": [
+    "T cells CD8+_Tipifarnib",
+    "T cells CD8+_Selumetinib"
+  ],
+  "T cells CD8+_ABT199GDC0199": [
+    "T cells CD8+_CGM097",
+    "T cells CD8+_RG7112"
+  ],
+  "T cells CD8+_Imatinib": [
+    "T cells CD8+_Nilotinib",
+    "T cells CD8+_Masitinib",
+    "T cells CD8+_Bosutinib"
+  ],
+  "B cells_CHIR99021": [
+    "B cells_Idelalisib",
+    "B cells_PorcnInhibitorIII"
+  ],
+  "B cells_LDN193189": [
+    "B cells_PorcnInhibitorIII",
+    "B cells_ODemethylatedAdapalene"
+  ],
+  "B cells_Penfluridol": [
+    "B cells_Dactolisib",
+    "B cells_Belinostat"
+  ],
+  "Myeloid cells_CHIR99021": [
+    "Myeloid cells_PorcnInhibitorIII",
+    "Myeloid cells_Dactolisib",
+    "Myeloid cells_Idelalisib"
+  ],
+  "Myeloid cells_LDN193189": [
+    "Myeloid cells_ODemethylatedAdapalene",
+    "Myeloid cells_Belinostat",
+    "Myeloid cells_PorcnInhibitorIII"
+  ],
+  "Myeloid cells_Penfluridol": [
+    "Myeloid cells_Dactolisib",
+    "Myeloid cells_Idelalisib",
+    "Myeloid cells_Palbociclib"
+  ]
+}

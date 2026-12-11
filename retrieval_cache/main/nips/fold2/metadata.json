@@ -1,0 +1,20 @@
+{
+  "dataset": "nips",
+  "fold": 2,
+  "n_queries": 100,
+  "n_candidate_rows": 194,
+  "source_cache": "artifacts/nips/0.2/similars_map_fold2_per_target.json",
+  "cache_variant": "final_archived_map",
+  "n_cached_scores": 0,
+  "n_implicit_unit_weights": 194,
+  "cache_matches_frozen_archived_control": true,
+  "weight_provenance": "saved availability-filtered inference export from the frozen archived-cache control",
+  "weight_mode": "linear",
+  "score_threshold": 0.0,
+  "independent_consistency_score_available": false,
+  "historical_request_payload_available": false,
+  "historical_model_and_decoding_settings": "not independently verified for this archived map",
+  "prompt_template": "prompts/llm_drug_select_prompt.txt",
+  "prompt_provenance": "released current main-experiment template; exact historical rendered payload not retained",
+  "main_figure_prediction_reproduction": "not established by the cache export alone"
+}

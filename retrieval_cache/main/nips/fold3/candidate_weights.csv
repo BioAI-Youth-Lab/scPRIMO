@@ -1,0 +1,281 @@
+query_key,candidate,rank,cached_score,score_source,confidence_used,train_stats_available,unnormalised_weight,weight_mode,independent_consistency_score,final_normalised_weight
+NK cells_Prednisolone,MometasoneFuroate,1,10.0,archived_score,10.0,True,10.0,linear,,0.43478260869565216
+NK cells_Prednisolone,TPCA1,2,7.0,archived_score,7.0,True,7.0,linear,,0.30434782608695654
+NK cells_Prednisolone,Ruxolitinib,3,6.0,archived_score,6.0,True,6.0,linear,,0.2608695652173913
+NK cells_Vorinostat,Belinostat,1,10.0,archived_score,10.0,True,10.0,linear,,0.38461538461538464
+NK cells_Vorinostat,Resminostat,2,9.0,archived_score,9.0,True,9.0,linear,,0.34615384615384615
+NK cells_Vorinostat,Ricolinostat,3,7.0,archived_score,7.0,True,7.0,linear,,0.2692307692307692
+NK cells_Bosutinib,Dasatinib,1,10.0,archived_score,10.0,True,10.0,linear,,0.4
+NK cells_Bosutinib,Imatinib,2,8.0,archived_score,8.0,True,8.0,linear,,0.32
+NK cells_Bosutinib,Masitinib,3,7.0,archived_score,7.0,True,7.0,linear,,0.28
+NK cells_GSK256066,Colforsin,1,9.0,archived_score,9.0,True,9.0,linear,,0.4090909090909091
+NK cells_GSK256066,Ruxolitinib,2,7.0,archived_score,7.0,True,7.0,linear,,0.3181818181818182
+NK cells_GSK256066,TPCA1,3,6.0,archived_score,6.0,True,6.0,linear,,0.2727272727272727
+NK cells_Scriptaid,Belinostat,1,10.0,archived_score,10.0,True,10.0,linear,,0.37037037037037035
+NK cells_Scriptaid,Resminostat,2,9.0,archived_score,9.0,True,9.0,linear,,0.3333333333333333
+NK cells_Scriptaid,Ricolinostat,3,8.0,archived_score,8.0,True,8.0,linear,,0.2962962962962963
+NK cells_Sunitinib,Dovitinib,1,9.0,archived_score,9.0,True,9.0,linear,,0.36
+NK cells_Sunitinib,OSI930,2,8.0,archived_score,8.0,True,8.0,linear,,0.32
+NK cells_Sunitinib,Tivozanib,3,8.0,archived_score,8.0,True,8.0,linear,,0.32
+NK cells_R428,BMS777607,1,9.0,archived_score,9.0,True,9.0,linear,,0.391304347826087
+NK cells_R428,MGCD265,2,8.0,archived_score,8.0,True,8.0,linear,,0.34782608695652173
+NK cells_R428,Tivantinib,3,6.0,archived_score,6.0,True,6.0,linear,,0.2608695652173913
+NK cells_Palbociclib,BMS265246,1,8.0,archived_score,8.0,True,8.0,linear,,0.5333333333333333
+NK cells_Palbociclib,BMS387032,2,7.0,archived_score,7.0,True,7.0,linear,,0.4666666666666667
+NK cells_Tamatinib,RN486,1,10.0,archived_score,10.0,True,10.0,linear,,0.37037037037037035
+NK cells_Tamatinib,PRT062607,2,10.0,archived_score,10.0,True,10.0,linear,,0.37037037037037035
+NK cells_Tamatinib,Dasatinib,3,7.0,archived_score,7.0,True,7.0,linear,,0.25925925925925924
+NK cells_SLx2119,Ruxolitinib,1,8.0,archived_score,8.0,True,8.0,linear,,0.38095238095238093
+NK cells_SLx2119,Dasatinib,2,7.0,archived_score,7.0,True,7.0,linear,,0.3333333333333333
+NK cells_SLx2119,TPCA1,3,6.0,archived_score,6.0,True,6.0,linear,,0.2857142857142857
+NK cells_Saracatinib,Dasatinib,1,9.0,archived_score,9.0,True,9.0,linear,,0.4090909090909091
+NK cells_Saracatinib,Imatinib,2,7.0,archived_score,7.0,True,7.0,linear,,0.3181818181818182
+NK cells_Saracatinib,Ruxolitinib,3,6.0,archived_score,6.0,True,6.0,linear,,0.2727272727272727
+NK cells_Foretinib,MGCD265,1,9.0,archived_score,9.0,True,9.0,linear,,0.375
+NK cells_Foretinib,Crizotinib,2,8.0,archived_score,8.0,True,8.0,linear,,0.3333333333333333
+NK cells_Foretinib,Dovitinib,3,7.0,archived_score,7.0,True,7.0,linear,,0.2916666666666667
+NK cells_BID1870,Trametinib,1,9.0,archived_score,9.0,True,9.0,linear,,0.36
+NK cells_BID1870,Selumetinib,2,8.0,archived_score,8.0,True,8.0,linear,,0.32
+NK cells_BID1870,AT7867,3,8.0,archived_score,8.0,True,8.0,linear,,0.32
+NK cells_Tipifarnib,Trametinib,1,8.0,archived_score,8.0,True,8.0,linear,,0.34782608695652173
+NK cells_Tipifarnib,PD0325901,2,8.0,archived_score,8.0,True,8.0,linear,,0.34782608695652173
+NK cells_Tipifarnib,Dactolisib,3,7.0,archived_score,7.0,True,7.0,linear,,0.30434782608695654
+NK cells_AZD3514,Flutamide,1,10.0,archived_score,10.0,True,10.0,linear,,0.7142857142857143
+NK cells_AZD3514,MometasoneFuroate,2,4.0,archived_score,4.0,True,4.0,linear,,0.2857142857142857
+NK cells_Defactinib,Dasatinib,1,8.0,archived_score,8.0,True,8.0,linear,,0.38095238095238093
+NK cells_Defactinib,Ceritinib,2,7.0,archived_score,7.0,True,7.0,linear,,0.3333333333333333
+NK cells_Defactinib,Tivantinib,3,6.0,archived_score,6.0,True,6.0,linear,,0.2857142857142857
+NK cells_Nilotinib,Imatinib,1,9.0,archived_score,9.0,True,9.0,linear,,0.375
+NK cells_Nilotinib,Dasatinib,2,8.0,archived_score,8.0,True,8.0,linear,,0.3333333333333333
+NK cells_Nilotinib,Masitinib,3,7.0,archived_score,7.0,True,7.0,linear,,0.2916666666666667
+NK cells_CHIR99021,LY2090314,1,9.0,archived_score,9.0,True,9.0,linear,,1.0
+NK cells_Cabozantinib,MGCD265,1,9.0,archived_score,9.0,True,9.0,linear,,0.375
+NK cells_Cabozantinib,Crizotinib,2,8.0,archived_score,8.0,True,8.0,linear,,0.3333333333333333
+NK cells_Cabozantinib,Dovitinib,3,7.0,archived_score,7.0,True,7.0,linear,,0.2916666666666667
+NK cells_RVX208,IBET151,1,9.0,archived_score,9.0,True,9.0,linear,,0.4090909090909091
+NK cells_RVX208,Sgccbp30,2,7.0,archived_score,7.0,True,7.0,linear,,0.3181818181818182
+NK cells_RVX208,Belinostat,3,6.0,archived_score,6.0,True,6.0,linear,,0.2727272727272727
+NK cells_Vandetanib,Tivozanib,1,8.0,archived_score,8.0,True,8.0,linear,,0.36363636363636365
+NK cells_Vandetanib,Canertinib,2,7.0,archived_score,7.0,True,7.0,linear,,0.3181818181818182
+NK cells_Vandetanib,OSI930,3,7.0,archived_score,7.0,True,7.0,linear,,0.3181818181818182
+NK cells_Clemastine,Chlorpheniramine,1,9.0,archived_score,9.0,True,9.0,linear,,0.391304347826087
+NK cells_Clemastine,Desloratadine,2,8.0,archived_score,8.0,True,8.0,linear,,0.34782608695652173
+NK cells_Clemastine,Clomipramine,3,6.0,archived_score,6.0,True,6.0,linear,,0.2608695652173913
+NK cells_Isoniazid,Lamivudine,1,7.0,archived_score,7.0,True,7.0,linear,,0.4375
+NK cells_Isoniazid,Phenylbutazone,2,5.0,archived_score,5.0,True,5.0,linear,,0.3125
+NK cells_Isoniazid,Methotrexate,3,4.0,archived_score,4.0,True,4.0,linear,,0.25
+NK cells_Amiodarone,Perhexiline,1,9.0,archived_score,9.0,True,9.0,linear,,0.391304347826087
+NK cells_Amiodarone,Ketoconazole,2,7.0,archived_score,7.0,True,7.0,linear,,0.30434782608695654
+NK cells_Amiodarone,Clomipramine,3,7.0,archived_score,7.0,True,7.0,linear,,0.30434782608695654
+NK cells_BAY613606,PRT062607,1,9.0,archived_score,9.0,True,9.0,linear,,0.375
+NK cells_BAY613606,Dasatinib,2,8.0,archived_score,8.0,True,8.0,linear,,0.3333333333333333
+NK cells_BAY613606,RN486,3,7.0,archived_score,7.0,True,7.0,linear,,0.2916666666666667
+NK cells_GSK1070916,PF03814735,1,9.0,archived_score,9.0,True,9.0,linear,,0.375
+NK cells_GSK1070916,MK5108,2,8.0,archived_score,8.0,True,8.0,linear,,0.3333333333333333
+NK cells_GSK1070916,BMS387032,3,7.0,archived_score,7.0,True,7.0,linear,,0.2916666666666667
+NK cells_Azacitidine,Decitabine,1,10.0,archived_score,10.0,True,10.0,linear,,0.4
+NK cells_Azacitidine,Belinostat,2,8.0,archived_score,8.0,True,8.0,linear,,0.32
+NK cells_Azacitidine,Resminostat,3,7.0,archived_score,7.0,True,7.0,linear,,0.28
+T cells CD4+_Nilotinib,Imatinib,1,9.0,archived_score,9.0,True,9.0,linear,,0.36
+T cells CD4+_Nilotinib,Dasatinib,2,9.0,archived_score,9.0,True,9.0,linear,,0.36
+T cells CD4+_Nilotinib,Masitinib,3,7.0,archived_score,7.0,True,7.0,linear,,0.28
+T cells CD4+_Sunitinib,Dovitinib,1,9.0,archived_score,9.0,True,9.0,linear,,0.375
+T cells CD4+_Sunitinib,OSI930,2,8.0,archived_score,8.0,True,8.0,linear,,0.3333333333333333
+T cells CD4+_Sunitinib,Imatinib,3,7.0,archived_score,7.0,True,7.0,linear,,0.2916666666666667
+T cells CD4+_Foretinib,Crizotinib,1,9.0,archived_score,9.0,True,9.0,linear,,0.36
+T cells CD4+_Foretinib,MGCD265,2,8.0,archived_score,8.0,True,8.0,linear,,0.32
+T cells CD4+_Foretinib,Tivantinib,3,8.0,archived_score,8.0,True,8.0,linear,,0.32
+T cells CD4+_Palbociclib,BMS265246,1,9.0,archived_score,9.0,True,9.0,linear,,0.391304347826087
+T cells CD4+_Palbociclib,BMS387032,2,8.0,archived_score,8.0,True,8.0,linear,,0.34782608695652173
+T cells CD4+_Palbociclib,MK5108,3,6.0,archived_score,6.0,True,6.0,linear,,0.2608695652173913
+T cells CD4+_IN1451,Idelalisib,1,8.0,archived_score,8.0,True,8.0,linear,,0.4
+T cells CD4+_IN1451,Midostaurin,2,7.0,archived_score,7.0,True,7.0,linear,,0.35
+T cells CD4+_IN1451,Lamivudine,3,5.0,archived_score,5.0,True,5.0,linear,,0.25
+T cells CD4+_Cabozantinib,BMS777607,1,9.0,archived_score,9.0,True,9.0,linear,,0.375
+T cells CD4+_Cabozantinib,Crizotinib,2,8.0,archived_score,8.0,True,8.0,linear,,0.3333333333333333
+T cells CD4+_Cabozantinib,Tivozanib,3,7.0,archived_score,7.0,True,7.0,linear,,0.2916666666666667
+T cells CD4+_Defactinib,Dasatinib,1,8.0,archived_score,8.0,True,8.0,linear,,0.42105263157894735
+T cells CD4+_Defactinib,Tivantinib,2,6.0,archived_score,6.0,True,6.0,linear,,0.3157894736842105
+T cells CD4+_Defactinib,Crizotinib,3,5.0,archived_score,5.0,True,5.0,linear,,0.2631578947368421
+T cells CD4+_BAY613606,PRT062607,1,10.0,archived_score,10.0,True,10.0,linear,,0.38461538461538464
+T cells CD4+_BAY613606,RN486,2,9.0,archived_score,9.0,True,9.0,linear,,0.34615384615384615
+T cells CD4+_BAY613606,Ruxolitinib,3,7.0,archived_score,7.0,True,7.0,linear,,0.2692307692307692
+T cells CD4+_Scriptaid,Belinostat,1,10.0,archived_score,10.0,True,10.0,linear,,0.37037037037037035
+T cells CD4+_Scriptaid,Resminostat,2,9.0,archived_score,9.0,True,9.0,linear,,0.3333333333333333
+T cells CD4+_Scriptaid,Ricolinostat,3,8.0,archived_score,8.0,True,8.0,linear,,0.2962962962962963
+T cells CD4+_GSK256066,Colforsin,1,9.0,archived_score,9.0,True,9.0,linear,,0.4090909090909091
+T cells CD4+_GSK256066,Ruxolitinib,2,7.0,archived_score,7.0,True,7.0,linear,,0.3181818181818182
+T cells CD4+_GSK256066,TPCA1,3,6.0,archived_score,6.0,True,6.0,linear,,0.2727272727272727
+T cells CD4+_Amiodarone,Perhexiline,1,9.0,archived_score,9.0,True,9.0,linear,,0.375
+T cells CD4+_Amiodarone,Penfluridol,2,8.0,archived_score,8.0,True,8.0,linear,,0.3333333333333333
+T cells CD4+_Amiodarone,Clomipramine,3,7.0,archived_score,7.0,True,7.0,linear,,0.2916666666666667
+T cells CD4+_Bosutinib,Dasatinib,1,10.0,archived_score,10.0,True,10.0,linear,,0.4
+T cells CD4+_Bosutinib,Masitinib,2,8.0,archived_score,8.0,True,8.0,linear,,0.32
+T cells CD4+_Bosutinib,Imatinib,3,7.0,archived_score,7.0,True,7.0,linear,,0.28
+T cells CD4+_BID1870,Trametinib,1,9.0,archived_score,9.0,True,9.0,linear,,0.375
+T cells CD4+_BID1870,PD0325901,2,8.0,archived_score,8.0,True,8.0,linear,,0.3333333333333333
+T cells CD4+_BID1870,AT7867,3,7.0,archived_score,7.0,True,7.0,linear,,0.2916666666666667
+T cells CD4+_GSK1070916,PF03814735,1,9.0,archived_score,9.0,True,9.0,linear,,0.375
+T cells CD4+_GSK1070916,MK5108,2,8.0,archived_score,8.0,True,8.0,linear,,0.3333333333333333
+T cells CD4+_GSK1070916,Colchicine,3,7.0,archived_score,7.0,True,7.0,linear,,0.2916666666666667
+T cells CD4+_RVX208,IBET151,1,9.0,archived_score,9.0,True,9.0,linear,,0.375
+T cells CD4+_RVX208,Sgccbp30,2,8.0,archived_score,8.0,True,8.0,linear,,0.3333333333333333
+T cells CD4+_RVX208,Belinostat,3,7.0,archived_score,7.0,True,7.0,linear,,0.2916666666666667
+T cells CD4+_Clemastine,Chlorpheniramine,1,9.0,archived_score,9.0,True,9.0,linear,,0.391304347826087
+T cells CD4+_Clemastine,Desloratadine,2,9.0,archived_score,9.0,True,9.0,linear,,0.391304347826087
+T cells CD4+_Clemastine,Nefazodone,3,5.0,archived_score,5.0,True,5.0,linear,,0.21739130434782608
+T cells CD4+_AZD3514,Flutamide,1,9.0,archived_score,9.0,True,9.0,linear,,0.391304347826087
+T cells CD4+_AZD3514,Raloxifene,2,7.0,archived_score,7.0,True,7.0,linear,,0.30434782608695654
+T cells CD4+_AZD3514,MometasoneFuroate,3,7.0,archived_score,7.0,True,7.0,linear,,0.30434782608695654
+T cells CD4+_Tamatinib,PRT062607,1,10.0,archived_score,10.0,True,10.0,linear,,0.38461538461538464
+T cells CD4+_Tamatinib,Idelalisib,2,8.0,archived_score,8.0,True,8.0,linear,,0.3076923076923077
+T cells CD4+_Tamatinib,Dasatinib,3,8.0,archived_score,8.0,True,8.0,linear,,0.3076923076923077
+T cells CD4+_CHIR99021,LY2090314,1,10.0,archived_score,10.0,True,10.0,linear,,0.7142857142857143
+T cells CD4+_CHIR99021,BMS265246,2,4.0,archived_score,4.0,True,4.0,linear,,0.2857142857142857
+T cells CD4+_R428,BMS777607,1,9.0,archived_score,9.0,True,9.0,linear,,0.391304347826087
+T cells CD4+_R428,MGCD265,2,8.0,archived_score,8.0,True,8.0,linear,,0.34782608695652173
+T cells CD4+_R428,Crizotinib,3,6.0,archived_score,6.0,True,6.0,linear,,0.2608695652173913
+T cells CD4+_Vorinostat,Belinostat,1,10.0,archived_score,10.0,True,10.0,linear,,0.37037037037037035
+T cells CD4+_Vorinostat,Resminostat,2,9.0,archived_score,9.0,True,9.0,linear,,0.3333333333333333
+T cells CD4+_Vorinostat,Ricolinostat,3,8.0,archived_score,8.0,True,8.0,linear,,0.2962962962962963
+T cells CD4+_Prednisolone,MometasoneFuroate,1,10.0,archived_score,10.0,True,10.0,linear,,0.45454545454545453
+T cells CD4+_Prednisolone,Ruxolitinib,2,7.0,archived_score,7.0,True,7.0,linear,,0.3181818181818182
+T cells CD4+_Prednisolone,Tacalcitol,3,5.0,archived_score,5.0,True,5.0,linear,,0.22727272727272727
+T cells CD4+_SLx2119,GLPG0634,1,7.0,archived_score,7.0,True,7.0,linear,,0.3684210526315789
+T cells CD4+_SLx2119,Ruxolitinib,2,7.0,archived_score,7.0,True,7.0,linear,,0.3684210526315789
+T cells CD4+_SLx2119,Dactolisib,3,5.0,archived_score,5.0,True,5.0,linear,,0.2631578947368421
+T cells CD4+_Tipifarnib,Trametinib,1,9.0,archived_score,9.0,True,9.0,linear,,0.36
+T cells CD4+_Tipifarnib,Selumetinib,2,8.0,archived_score,8.0,True,8.0,linear,,0.32
+T cells CD4+_Tipifarnib,PD0325901,3,8.0,archived_score,8.0,True,8.0,linear,,0.32
+T cells CD4+_Saracatinib,Dasatinib,1,10.0,archived_score,10.0,True,10.0,linear,,0.45454545454545453
+T cells CD4+_Saracatinib,Masitinib,2,7.0,archived_score,7.0,True,7.0,linear,,0.3181818181818182
+T cells CD4+_Saracatinib,Imatinib,3,5.0,archived_score,5.0,True,5.0,linear,,0.22727272727272727
+T cells CD4+_Isoniazid,DMSO,1,8.0,archived_score,8.0,True,8.0,linear,,0.5333333333333333
+T cells CD4+_Isoniazid,Lamivudine,2,7.0,archived_score,7.0,True,7.0,linear,,0.4666666666666667
+T cells CD4+_Azacitidine,Decitabine,1,10.0,archived_score,10.0,True,10.0,linear,,0.4
+T cells CD4+_Azacitidine,Belinostat,2,8.0,archived_score,8.0,True,8.0,linear,,0.32
+T cells CD4+_Azacitidine,Resminostat,3,7.0,archived_score,7.0,True,7.0,linear,,0.28
+T cells CD4+_Vandetanib,Canertinib,1,8.0,archived_score,8.0,True,8.0,linear,,0.38095238095238093
+T cells CD4+_Vandetanib,Tivozanib,2,7.0,archived_score,7.0,True,7.0,linear,,0.3333333333333333
+T cells CD4+_Vandetanib,Dovitinib,3,6.0,archived_score,6.0,True,6.0,linear,,0.2857142857142857
+T regulatory cells_IN1451,BMS387032,1,9.0,archived_score,9.0,True,9.0,linear,,0.4090909090909091
+T regulatory cells_IN1451,GW843682X,2,7.0,archived_score,7.0,True,7.0,linear,,0.3181818181818182
+T regulatory cells_IN1451,MK5108,3,6.0,archived_score,6.0,True,6.0,linear,,0.2727272727272727
+T regulatory cells_Azacitidine,Belinostat,1,8.0,archived_score,8.0,True,8.0,linear,,0.38095238095238093
+T regulatory cells_Azacitidine,Methotrexate,2,7.0,archived_score,7.0,True,7.0,linear,,0.3333333333333333
+T regulatory cells_Azacitidine,HYDROXYUREA,3,6.0,archived_score,6.0,True,6.0,linear,,0.2857142857142857
+T regulatory cells_Cabozantinib,OSI930,1,9.0,archived_score,9.0,True,9.0,linear,,0.375
+T regulatory cells_Cabozantinib,Tivozanib,2,8.0,archived_score,8.0,True,8.0,linear,,0.3333333333333333
+T regulatory cells_Cabozantinib,Masitinib,3,7.0,archived_score,7.0,True,7.0,linear,,0.2916666666666667
+T regulatory cells_GSK256066,Vardenafil,1,7.0,archived_score,7.0,True,7.0,linear,,0.3888888888888889
+T regulatory cells_GSK256066,Riociguat,2,6.0,archived_score,6.0,True,6.0,linear,,0.3333333333333333
+T regulatory cells_GSK256066,Pomalidomide,3,5.0,archived_score,5.0,True,5.0,linear,,0.2777777777777778
+T regulatory cells_Sunitinib,Tivozanib,1,9.0,archived_score,9.0,True,9.0,linear,,0.36
+T regulatory cells_Sunitinib,OSI930,2,8.0,archived_score,8.0,True,8.0,linear,,0.32
+T regulatory cells_Sunitinib,Masitinib,3,8.0,archived_score,8.0,True,8.0,linear,,0.32
+T regulatory cells_GSK1070916,MK5108,1,9.0,archived_score,9.0,True,9.0,linear,,0.375
+T regulatory cells_GSK1070916,GW843682X,2,8.0,archived_score,8.0,True,8.0,linear,,0.3333333333333333
+T regulatory cells_GSK1070916,BMS387032,3,7.0,archived_score,7.0,True,7.0,linear,,0.2916666666666667
+T regulatory cells_Vandetanib,Lapatinib,1,9.0,archived_score,9.0,True,9.0,linear,,0.36
+T regulatory cells_Vandetanib,Tivozanib,2,8.0,archived_score,8.0,True,8.0,linear,,0.32
+T regulatory cells_Vandetanib,Canertinib,3,8.0,archived_score,8.0,True,8.0,linear,,0.32
+T regulatory cells_CGP60474,BMS265246,1,10.0,archived_score,10.0,True,10.0,linear,,0.38461538461538464
+T regulatory cells_CGP60474,BMS387032,2,9.0,archived_score,9.0,True,9.0,linear,,0.34615384615384615
+T regulatory cells_CGP60474,MK5108,3,7.0,archived_score,7.0,True,7.0,linear,,0.2692307692307692
+T regulatory cells_Isoniazid,DMSO,1,7.0,archived_score,7.0,True,7.0,linear,,0.4375
+T regulatory cells_Isoniazid,Atorvastatin,2,5.0,archived_score,5.0,True,5.0,linear,,0.3125
+T regulatory cells_Isoniazid,Linagliptin,3,4.0,archived_score,4.0,True,4.0,linear,,0.25
+T cells CD8+_Defactinib,PF03814735,1,9.0,archived_score,9.0,True,9.0,linear,,0.4090909090909091
+T cells CD8+_Defactinib,BMS777607,2,7.0,archived_score,7.0,True,7.0,linear,,0.3181818181818182
+T cells CD8+_Defactinib,Tivantinib,3,6.0,archived_score,6.0,True,6.0,linear,,0.2727272727272727
+T cells CD8+_CHIR99021,SB525334,1,7.0,archived_score,7.0,True,7.0,linear,,0.3888888888888889
+T cells CD8+_CHIR99021,LDN193189,2,6.0,archived_score,6.0,True,6.0,linear,,0.3333333333333333
+T cells CD8+_CHIR99021,Sgccbp30,3,5.0,archived_score,5.0,True,5.0,linear,,0.2777777777777778
+T cells CD8+_Sunitinib,Dovitinib,1,10.0,archived_score,10.0,True,10.0,linear,,0.37037037037037035
+T cells CD8+_Sunitinib,Tivozanib,2,9.0,archived_score,9.0,True,9.0,linear,,0.3333333333333333
+T cells CD8+_Sunitinib,OSI930,3,8.0,archived_score,8.0,True,8.0,linear,,0.2962962962962963
+T cells CD8+_GSK256066,Colforsin,1,9.0,archived_score,9.0,True,9.0,linear,,0.375
+T cells CD8+_GSK256066,MometasoneFuroate,2,8.0,archived_score,8.0,True,8.0,linear,,0.3333333333333333
+T cells CD8+_GSK256066,TPCA1,3,7.0,archived_score,7.0,True,7.0,linear,,0.2916666666666667
+T cells CD8+_Clemastine,Chlorpheniramine,1,10.0,archived_score,10.0,True,10.0,linear,,0.4
+T cells CD8+_Clemastine,Desloratadine,2,9.0,archived_score,9.0,True,9.0,linear,,0.36
+T cells CD8+_Clemastine,Nefazodone,3,6.0,archived_score,6.0,True,6.0,linear,,0.24
+T cells CD8+_Prednisolone,MometasoneFuroate,1,10.0,archived_score,10.0,True,10.0,linear,,0.4
+T cells CD8+_Prednisolone,TPCA1,2,8.0,archived_score,8.0,True,8.0,linear,,0.32
+T cells CD8+_Prednisolone,Ruxolitinib,3,7.0,archived_score,7.0,True,7.0,linear,,0.28
+T cells CD8+_Azacitidine,Decitabine,1,10.0,archived_score,10.0,True,10.0,linear,,0.4166666666666667
+T cells CD8+_Azacitidine,Belinostat,2,8.0,archived_score,8.0,True,8.0,linear,,0.3333333333333333
+T cells CD8+_Azacitidine,HYDROXYUREA,3,6.0,archived_score,6.0,True,6.0,linear,,0.25
+T cells CD8+_Cabozantinib,MGCD265,1,9.0,archived_score,9.0,True,9.0,linear,,0.375
+T cells CD8+_Cabozantinib,Tivozanib,2,8.0,archived_score,8.0,True,8.0,linear,,0.3333333333333333
+T cells CD8+_Cabozantinib,Crizotinib,3,7.0,archived_score,7.0,True,7.0,linear,,0.2916666666666667
+T cells CD8+_SLx2119,Ruxolitinib,1,8.0,archived_score,8.0,True,8.0,linear,,0.4
+T cells CD8+_SLx2119,Atorvastatin,2,7.0,archived_score,7.0,True,7.0,linear,,0.35
+T cells CD8+_SLx2119,BX912,3,5.0,archived_score,5.0,True,5.0,linear,,0.25
+T cells CD8+_Foretinib,MGCD265,1,9.0,archived_score,9.0,True,9.0,linear,,0.36
+T cells CD8+_Foretinib,BMS777607,2,8.0,archived_score,8.0,True,8.0,linear,,0.32
+T cells CD8+_Foretinib,Crizotinib,3,8.0,archived_score,8.0,True,8.0,linear,,0.32
+T cells CD8+_Nilotinib,Imatinib,1,9.0,archived_score,9.0,True,9.0,linear,,0.4090909090909091
+T cells CD8+_Nilotinib,Masitinib,2,7.0,archived_score,7.0,True,7.0,linear,,0.3181818181818182
+T cells CD8+_Nilotinib,Midostaurin,3,6.0,archived_score,6.0,True,6.0,linear,,0.2727272727272727
+T cells CD8+_Bosutinib,Imatinib,1,8.0,archived_score,8.0,True,8.0,linear,,0.38095238095238093
+T cells CD8+_Bosutinib,Masitinib,2,7.0,archived_score,7.0,True,7.0,linear,,0.3333333333333333
+T cells CD8+_Bosutinib,BMS777607,3,6.0,archived_score,6.0,True,6.0,linear,,0.2857142857142857
+T cells CD8+_Scriptaid,Belinostat,1,9.0,archived_score,9.0,True,9.0,linear,,0.5625
+T cells CD8+_Scriptaid,Ricolinostat,2,7.0,archived_score,7.0,True,7.0,linear,,0.4375
+T cells CD8+_Vorinostat,Belinostat,1,9.0,archived_score,9.0,True,9.0,linear,,0.5625
+T cells CD8+_Vorinostat,Ricolinostat,2,7.0,archived_score,7.0,True,7.0,linear,,0.4375
+T cells CD8+_Amiodarone,Vanoxerine,1,7.0,archived_score,7.0,True,7.0,linear,,0.35
+T cells CD8+_Amiodarone,Clomipramine,2,7.0,archived_score,7.0,True,7.0,linear,,0.35
+T cells CD8+_Amiodarone,Clotrimazole,3,6.0,archived_score,6.0,True,6.0,linear,,0.3
+T cells CD8+_Saracatinib,Imatinib,1,8.0,archived_score,8.0,True,8.0,linear,,0.34782608695652173
+T cells CD8+_Saracatinib,Masitinib,2,8.0,archived_score,8.0,True,8.0,linear,,0.34782608695652173
+T cells CD8+_Saracatinib,Ruxolitinib,3,7.0,archived_score,7.0,True,7.0,linear,,0.30434782608695654
+T cells CD8+_Tamatinib,PRT062607,1,9.0,archived_score,9.0,True,9.0,linear,,0.375
+T cells CD8+_Tamatinib,Idelalisib,2,8.0,archived_score,8.0,True,8.0,linear,,0.3333333333333333
+T cells CD8+_Tamatinib,RN486,3,7.0,archived_score,7.0,True,7.0,linear,,0.2916666666666667
+T cells CD8+_R428,BMS777607,1,9.0,archived_score,9.0,True,9.0,linear,,0.375
+T cells CD8+_R428,MGCD265,2,9.0,archived_score,9.0,True,9.0,linear,,0.375
+T cells CD8+_R428,Crizotinib,3,6.0,archived_score,6.0,True,6.0,linear,,0.25
+T cells CD8+_Isoniazid,Lamivudine,1,7.0,archived_score,7.0,True,7.0,linear,,0.6363636363636364
+T cells CD8+_Isoniazid,Buspirone,2,4.0,archived_score,4.0,True,4.0,linear,,0.36363636363636365
+T cells CD8+_Vandetanib,Tivozanib,1,9.0,archived_score,9.0,True,9.0,linear,,0.375
+T cells CD8+_Vandetanib,Canertinib,2,8.0,archived_score,8.0,True,8.0,linear,,0.3333333333333333
+T cells CD8+_Vandetanib,Lapatinib,3,7.0,archived_score,7.0,True,7.0,linear,,0.2916666666666667
+T cells CD8+_Tipifarnib,Trametinib,1,9.0,archived_score,9.0,True,9.0,linear,,0.36
+T cells CD8+_Tipifarnib,Selumetinib,2,8.0,archived_score,8.0,True,8.0,linear,,0.32
+T cells CD8+_Tipifarnib,PD0325901,3,8.0,archived_score,8.0,True,8.0,linear,,0.32
+T cells CD8+_GSK1070916,PF03814735,1,10.0,archived_score,10.0,True,10.0,linear,,0.4
+T cells CD8+_GSK1070916,MK5108,2,8.0,archived_score,8.0,True,8.0,linear,,0.32
+T cells CD8+_GSK1070916,GW843682X,3,7.0,archived_score,7.0,True,7.0,linear,,0.28
+T cells CD8+_Palbociclib,BMS265246,1,8.0,archived_score,8.0,True,8.0,linear,,0.34782608695652173
+T cells CD8+_Palbociclib,Trametinib,2,8.0,archived_score,8.0,True,8.0,linear,,0.34782608695652173
+T cells CD8+_Palbociclib,Selumetinib,3,7.0,archived_score,7.0,True,7.0,linear,,0.30434782608695654
+T cells CD8+_RVX208,IBET151,1,10.0,archived_score,10.0,True,10.0,linear,,0.4
+T cells CD8+_RVX208,Sgccbp30,2,8.0,archived_score,8.0,True,8.0,linear,,0.32
+T cells CD8+_RVX208,Belinostat,3,7.0,archived_score,7.0,True,7.0,linear,,0.28
+T cells CD8+_BID1870,Trametinib,1,9.0,archived_score,9.0,True,9.0,linear,,0.36
+T cells CD8+_BID1870,PD0325901,2,8.0,archived_score,8.0,True,8.0,linear,,0.32
+T cells CD8+_BID1870,AT7867,3,8.0,archived_score,8.0,True,8.0,linear,,0.32
+T cells CD8+_AZD3514,Flutamide,1,9.0,archived_score,9.0,True,9.0,linear,,0.6428571428571429
+T cells CD8+_AZD3514,MometasoneFuroate,2,5.0,archived_score,5.0,True,5.0,linear,,0.35714285714285715
+B cells_CHIR99021,PorcnInhibitorIII,1,6.0,archived_score,6.0,True,6.0,linear,,0.5454545454545454
+B cells_CHIR99021,Idelalisib,2,5.0,archived_score,5.0,True,5.0,linear,,0.45454545454545453
+B cells_Palbociclib,Dactolisib,1,8.0,archived_score,8.0,True,8.0,linear,,0.5333333333333333
+B cells_Palbociclib,Belinostat,2,7.0,archived_score,7.0,True,7.0,linear,,0.4666666666666667
+B cells_Foretinib,Crizotinib,1,9.0,archived_score,9.0,True,9.0,linear,,0.5625
+B cells_Foretinib,Dactolisib,2,7.0,archived_score,7.0,True,7.0,linear,,0.4375
+B cells_R428,Idelalisib,1,8.0,archived_score,8.0,True,8.0,linear,,0.38095238095238093
+B cells_R428,Crizotinib,2,7.0,archived_score,7.0,True,7.0,linear,,0.3333333333333333
+B cells_R428,Dactolisib,3,6.0,archived_score,6.0,True,6.0,linear,,0.2857142857142857
+Myeloid cells_CHIR99021,LDN193189,1,6.0,archived_score,6.0,True,6.0,linear,,0.5454545454545454
+Myeloid cells_CHIR99021,Belinostat,2,5.0,archived_score,5.0,True,5.0,linear,,0.45454545454545453
+Myeloid cells_Foretinib,Crizotinib,1,9.0,archived_score,9.0,True,9.0,linear,,0.4090909090909091
+Myeloid cells_Foretinib,Idelalisib,2,7.0,archived_score,7.0,True,7.0,linear,,0.3181818181818182
+Myeloid cells_Foretinib,Dactolisib,3,6.0,archived_score,6.0,True,6.0,linear,,0.2727272727272727
+Myeloid cells_Palbociclib,Dactolisib,1,8.0,archived_score,8.0,True,8.0,linear,,0.38095238095238093
+Myeloid cells_Palbociclib,Belinostat,2,7.0,archived_score,7.0,True,7.0,linear,,0.3333333333333333
+Myeloid cells_Palbociclib,Idelalisib,3,6.0,archived_score,6.0,True,6.0,linear,,0.2857142857142857
+Myeloid cells_R428,Idelalisib,1,8.0,archived_score,8.0,True,8.0,linear,,0.38095238095238093
+Myeloid cells_R428,Dactolisib,2,7.0,archived_score,7.0,True,7.0,linear,,0.3333333333333333
+Myeloid cells_R428,Crizotinib,3,6.0,archived_score,6.0,True,6.0,linear,,0.2857142857142857

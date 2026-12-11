@@ -1,0 +1,1914 @@
+{
+  "B cells_CHIR99021": {
+    "reasoning": "CHIR99021 strongly inhibits GSK3α/β, stabilizing β-catenin and altering Wnt, MYC, cell-cycle, and survival programs. In B cells this is expected to produce a moderate-to-strong, mixed transcriptional response, with effects shaped by B-cell survival and signaling dependencies. Dactolisib is the best available proxy because PI3K/mTOR signaling is central to B-cell growth and survival, and its inhibition can produce overlapping changes in survival, metabolism, and cell-cycle programs. Idelalisib is also relevant to B cells through PI3Kδ inhibition, a particularly important B-cell signaling node, though it is more pathway-specific and less likely to reproduce CHIR99021’s broader GSK3/Wnt effects. Belinostat adds a plausible chromatin and transcriptional perturbation with substantial cell-state impact, but weaker mechanistic overlap.",
+    "selected_drugs": [
+      {
+        "drug_name": "Dactolisib",
+        "full_key": "B cells_Dactolisib",
+        "score": 5.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Idelalisib",
+        "full_key": "B cells_Idelalisib",
+        "score": 4.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Belinostat",
+        "full_key": "B cells_Belinostat",
+        "score": 3.0,
+        "rank": 3
+      }
+    ]
+  },
+  "B cells_Foretinib": {
+    "reasoning": "Foretinib is expected to suppress MET-dependent survival and growth signaling (PI3K–AKT–mTOR and MAPK) where MET is active, with secondary reductions in proliferation and possible induction of apoptosis. Its transcriptional impact is likely weak to moderate in unspecified B cells, but could be stronger in a MET-dependent subset. Crizotinib is the closest match because it shares MET inhibition. Idelalisib targets the B-cell receptor–PI3Kδ survival axis, making it a B-cell-relevant downstream proxy, while Dactolisib more broadly reproduces PI3K–mTOR and growth suppression. Both downstream inhibitors may produce a stronger response than Foretinib in B cells that do not depend on MET.",
+    "selected_drugs": [
+      {
+        "drug_name": "Crizotinib",
+        "full_key": "B cells_Crizotinib",
+        "score": 8.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Idelalisib",
+        "full_key": "B cells_Idelalisib",
+        "score": 6.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Dactolisib",
+        "full_key": "B cells_Dactolisib",
+        "score": 5.0,
+        "rank": 3
+      }
+    ]
+  },
+  "B cells_Palbociclib": {
+    "reasoning": "Palbociclib inhibits CDK4/6, suppressing RB–E2F–driven S-phase transcription and inducing G1 arrest. The expected transcriptional impact is moderate to strong in cycling, RB-intact B cells, but weak in resting B cells. Idelalisib is the best context-specific proxy because PI3Kδ inhibition blunts B-cell receptor–driven proliferation, particularly in activated or malignant B cells. Dactolisib also suppresses cell-cycle entry through PI3K/mTOR inhibition, but adds broader metabolic and translational effects. Belinostat can reproduce part of the arrest signature in proliferating B cells, though its broader chromatin and apoptotic effects make it a weaker match.",
+    "selected_drugs": [
+      {
+        "drug_name": "Idelalisib",
+        "full_key": "B cells_Idelalisib",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Dactolisib",
+        "full_key": "B cells_Dactolisib",
+        "score": 6.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Belinostat",
+        "full_key": "B cells_Belinostat",
+        "score": 4.0,
+        "rank": 3
+      }
+    ]
+  },
+  "B cells_R428": {
+    "reasoning": "R428 (bemcentinib) inhibits AXL. In AXL-expressing, AXL-dependent B cells, it is expected to suppress PI3K–AKT and potentially MAPK survival signaling, with a secondary increase in apoptotic programs. The predicted transcriptional impact is weak to moderate because AXL expression and dependence are unspecified. Idelalisib is the best available proxy because it suppresses PI3Kδ-dependent survival signaling downstream of the B-cell receptor. Dactolisib also suppresses PI3K–AKT–mTOR output, but its direct mTOR inhibition may produce a broader, stronger effect than R428. Neither is a direct AXL match.",
+    "selected_drugs": [
+      {
+        "drug_name": "Idelalisib",
+        "full_key": "B cells_Idelalisib",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Dactolisib",
+        "full_key": "B cells_Dactolisib",
+        "score": 5.0,
+        "rank": 2
+      }
+    ]
+  },
+  "Myeloid cells_CHIR99021": {
+    "reasoning": "CHIR99021 inhibits GSK3α/β, stabilizing β-catenin and modulating innate immune signaling. In myeloid cells, its expected profile is mixed, with activation of Wnt-associated transcription and often suppression of inflammatory cytokine programs, with moderate, state-dependent transcriptional impact. Linagliptin is a plausible partial proxy through reported attenuation of myeloid inflammatory signaling, oxidative stress, and NF-κB activity. LDN193189 offers weaker alignment through BMP–SMAD inhibition and associated modulation of macrophage inflammatory polarization. Both selections reflect potential convergence on inflammatory programs. Their confidence is limited by distinct proximal mechanisms and the absence of a specified myeloid subtype, activation state, or genotype.",
+    "selected_drugs": [
+      {
+        "drug_name": "Linagliptin",
+        "full_key": "Myeloid cells_Linagliptin",
+        "score": 4.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "LDN193189",
+        "full_key": "Myeloid cells_LDN193189",
+        "score": 3.0,
+        "rank": 2
+      }
+    ]
+  },
+  "Myeloid cells_Foretinib": {
+    "reasoning": "Foretinib inhibits MET and several other receptor tyrosine kinases, including AXL and VEGFR2. In myeloid cells, it may suppress kinase-driven PI3K–AKT and MAPK signaling, reduce proliferation and survival programs, and activate stress or apoptosis programs. Its transcriptional impact is expected to be moderate, potentially strong in a kinase-dependent context. Crizotinib is the closest available mechanistic proxy through MET inhibition. Dactolisib provides downstream PI3K–mTOR suppression relevant to myeloid survival signaling, although its broader effects may differ. The unspecified myeloid subtype and kinase dependencies limit confidence in the expected response.",
+    "selected_drugs": [
+      {
+        "drug_name": "Crizotinib",
+        "full_key": "Myeloid cells_Crizotinib",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Dactolisib",
+        "full_key": "Myeloid cells_Dactolisib",
+        "score": 5.0,
+        "rank": 2
+      }
+    ]
+  },
+  "Myeloid cells_Palbociclib": {
+    "reasoning": "In proliferating, RB-intact myeloid cells, palbociclib suppresses CDK4/6–RB–E2F signaling, reducing S-phase gene expression and inducing G1 arrest. The expected transcriptional impact is moderate to strong, but weaker in quiescent or RB-deficient cells. Dactolisib is the best available proxy because PI3K/mTOR inhibition can suppress G1/S progression in growth-dependent myeloid cells, although it also affects translation and metabolism. Belinostat can reproduce cell-cycle repression in proliferating myeloid cells through HDAC inhibition and p21 induction, but adds broader chromatin and apoptotic effects. Idelalisib is a weaker proxy because its cytostatic effect depends on PI3Kδ signaling being a major growth driver in these cells.",
+    "selected_drugs": [
+      {
+        "drug_name": "Dactolisib",
+        "full_key": "Myeloid cells_Dactolisib",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Belinostat",
+        "full_key": "Myeloid cells_Belinostat",
+        "score": 6.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Idelalisib",
+        "full_key": "Myeloid cells_Idelalisib",
+        "score": 4.0,
+        "rank": 3
+      }
+    ]
+  },
+  "Myeloid cells_R428": {
+    "reasoning": "R428 (bemcentinib) inhibits AXL. In AXL-active myeloid cells, it is expected to have a moderate, mixed transcriptional effect: suppression of PI3K–AKT survival signaling and AXL-dependent efferocytic programs, with possible de-repression of innate inflammatory responses. Idelalisib best approximates the PI3K component in PI3Kδ-dependent myeloid cells. Dactolisib covers the downstream PI3K–AKT–mTOR axis more broadly but may more strongly suppress growth and translation. Crizotinib is a weaker proxy where MET is active, because MET inhibition can suppress overlapping AKT/ERK outputs without reproducing AXL-specific immune effects.",
+    "selected_drugs": [
+      {
+        "drug_name": "Idelalisib",
+        "full_key": "Myeloid cells_Idelalisib",
+        "score": 6.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Dactolisib",
+        "full_key": "Myeloid cells_Dactolisib",
+        "score": 5.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Crizotinib",
+        "full_key": "Myeloid cells_Crizotinib",
+        "score": 4.0,
+        "rank": 3
+      }
+    ]
+  },
+  "NK cells_AZD3514": {
+    "reasoning": "AZD3514 is expected to suppress androgen receptor (AR)–dependent transcription, with a likely weak overall effect in NK cells unless the sampled cells have appreciable AR activity and androgen exposure. Flutamide is the best available proxy because it blocks the same AR signaling program without substituting a broader NK-cell activation or stress response. Confidence is moderate because flutamide does not reproduce AZD3514’s AR downregulation, and the AR activity of these NK cells is unspecified.",
+    "selected_drugs": [
+      {
+        "drug_name": "Flutamide",
+        "full_key": "NK cells_Flutamide",
+        "score": 6.0,
+        "rank": 1
+      }
+    ]
+  },
+  "NK cells_Amiodarone": {
+    "reasoning": "Amiodarone is expected to produce a mixed, dose-dependent response in NK cells: reduced ion flux and altered calcium-dependent activation, alongside increased lysosomal lipid stress. The transcriptional impact is likely moderate at nonlethal exposures that engage these pathways, but acute channel blockade may affect function more than transcription. Clomipramine and Penfluridol best proxy the lysosomal stress component, which is relevant because NK cells deploy cytotoxic proteins from lysosome-related granules. Clotrimazole is a partial proxy for the ion-channel component through its modulation of calcium-activated potassium conductance. These are mechanistic predictions, not confirmed NK-cell expression matches.",
+    "selected_drugs": [
+      {
+        "drug_name": "Clomipramine",
+        "full_key": "NK cells_Clomipramine",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Penfluridol",
+        "full_key": "NK cells_Penfluridol",
+        "score": 6.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Clotrimazole",
+        "full_key": "NK cells_Clotrimazole",
+        "score": 5.0,
+        "rank": 3
+      }
+    ]
+  },
+  "NK cells_Azacitidine": {
+    "reasoning": "Azacitidine is expected to produce a mixed transcriptional response in NK cells: DNA hypomethylation can derepress immune and differentiation programs, while RNA incorporation can disrupt RNA processing and protein synthesis. The overall impact is likely moderate but may be stronger in activated, proliferating NK cells, where the DNA-mediated effect is more pronounced. Decitabine is the closest proxy for that demethylation-driven response, but it misses azacitidine’s direct RNA effects. Belinostat is a weaker proxy for chromatin-driven changes in NK-cell effector programs; it acts through HDAC inhibition, so the direction of individual immune-gene changes may differ.",
+    "selected_drugs": [
+      {
+        "drug_name": "Decitabine",
+        "full_key": "NK cells_Decitabine",
+        "score": 9.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Belinostat",
+        "full_key": "NK cells_Belinostat",
+        "score": 5.0,
+        "rank": 2
+      }
+    ]
+  },
+  "NK cells_BAY613606": {
+    "reasoning": "BAY613606 inhibits SYK, which participates in signaling downstream of NK-cell activating receptors. It is expected to suppress activation-associated signaling and transcription, with a weak-to-moderate impact that depends on the NK-cell activation state. PRT062607 is the closest available proxy because it also inhibits SYK. Dasatinib inhibits upstream SRC-family kinases involved in NK-cell activation, while RN486 inhibits BTK, another component of activating-receptor signaling. These pathway-based matches have stronger functional support than chemical similarity alone.",
+    "selected_drugs": [
+      {
+        "drug_name": "PRT062607",
+        "full_key": "NK cells_PRT062607",
+        "score": 9.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Dasatinib",
+        "full_key": "NK cells_Dasatinib",
+        "score": 7.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "RN486",
+        "full_key": "NK cells_RN486",
+        "score": 6.0,
+        "rank": 3
+      }
+    ]
+  },
+  "NK cells_BID1870": {
+    "reasoning": "BID1870 inhibits p90 RSK downstream of ERK. In activated NK cells, it is expected to suppress part of the receptor-driven effector transcriptional program, with a moderate impact that may be weaker in resting cells. Trametinib and PD0325901 are the closest pathway proxies because MEK inhibition reduces ERK-dependent RSK activation, although both also suppress other ERK outputs. AT7867 is a lower-confidence complement: AKT/p70S6K inhibition may reproduce some effects on translation and effector output, but it does not directly mimic RSK blockade.",
+    "selected_drugs": [
+      {
+        "drug_name": "Trametinib",
+        "full_key": "NK cells_Trametinib",
+        "score": 8.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "PD0325901",
+        "full_key": "NK cells_PD0325901",
+        "score": 7.5,
+        "rank": 2
+      },
+      {
+        "drug_name": "AT7867",
+        "full_key": "NK cells_AT7867",
+        "score": 5.0,
+        "rank": 3
+      }
+    ]
+  },
+  "NK cells_Bosutinib": {
+    "reasoning": "Bosutinib is expected to primarily suppress Src-family kinase–dependent activation downstream of NK-cell receptors such as CD16, dampening cytotoxic and cytokine programs. The predicted transcriptional effect is moderate in receptor-stimulated NK cells and weaker at rest. Dasatinib is the closest proxy because it shares Src-family and ABL inhibition. PRT062607 (SYK inhibitor) and RN486 (BTK inhibitor) are partial proxies for dampening downstream NK-cell activation, with less overlap than Dasatinib. Imatinib shares ABL inhibition but misses the Src-family activity most relevant to this context.",
+    "selected_drugs": [
+      {
+        "drug_name": "Dasatinib",
+        "full_key": "NK cells_Dasatinib",
+        "score": 9.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "PRT062607",
+        "full_key": "NK cells_PRT062607",
+        "score": 6.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "RN486",
+        "full_key": "NK cells_RN486",
+        "score": 5.0,
+        "rank": 3
+      }
+    ]
+  },
+  "NK cells_CHIR99021": {
+    "reasoning": "CHIR99021 inhibits GSK3α/β, stabilizing β-catenin and favoring canonical Wnt transcription while also modulating GSK3-dependent programs beyond Wnt. In NK cells, GSK3 inhibition can promote maturation and effector function during cytokine-driven activation or expansion. The expected transcriptional impact is moderate and activation-state dependent. LY2090314 is the strongest proxy because it inhibits both GSK3 isoforms in the same direction, unlike upstream Wnt inhibitors or compounds that affect NK activation through unrelated pathways.",
+    "selected_drugs": [
+      {
+        "drug_name": "LY2090314",
+        "full_key": "NK cells_LY2090314",
+        "score": 9.0,
+        "rank": 1
+      }
+    ]
+  },
+  "NK cells_Cabozantinib": {
+    "reasoning": "In NK cells, cabozantinib is expected to produce weak-to-moderate, context-dependent transcriptional effects involving receptor-tyrosine-kinase signaling, PI3K–AKT/MAPK activity, and immune-effector regulation. The expected direction is mixed, with suppression of susceptible kinase signaling and possible enhancement of NK activation through relief of TAM-family inhibitory signaling. MGCD265 provides the closest broad mechanistic coverage through MET, AXL, and VEGFR inhibition. BMS777607 shares MET/RON and TAM-family inhibition, making it particularly plausible where TAM signaling regulates NK function. Crizotinib provides a narrower MET/RON-centered proxy. These candidates prioritize overlapping signaling mechanisms relevant to NK-cell state. Confidence is moderate because NK activation state, receptor expression, dose, and exposure duration are unspecified, and VEGFR-dependent antiangiogenic effects have limited relevance to isolated NK cells.",
+    "selected_drugs": [
+      {
+        "drug_name": "MGCD265",
+        "full_key": "NK cells_MGCD265",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "BMS777607",
+        "full_key": "NK cells_BMS777607",
+        "score": 6.5,
+        "rank": 2
+      },
+      {
+        "drug_name": "Crizotinib",
+        "full_key": "NK cells_Crizotinib",
+        "score": 5.5,
+        "rank": 3
+      }
+    ]
+  },
+  "NK cells_Clemastine": {
+    "reasoning": "Clemastine is a first-generation H1 antihistamine with antimuscarinic activity. In NK cells, its likely dominant effects are suppression of histamine-linked immune signaling and mixed modulation of activation-related programs. The transcriptional impact is likely weak to moderate, depending on receptor expression, histamine exposure, and dose. Chlorpheniramine is the closest functional proxy because it shares first-generation H1 antagonism and antimuscarinic activity. Desloratadine provides a second H1-antagonist proxy, although its antimuscarinic activity is weaker. Evidence for matching NK-cell transcriptional responses remains limited.",
+    "selected_drugs": [
+      {
+        "drug_name": "Chlorpheniramine",
+        "full_key": "NK cells_Chlorpheniramine",
+        "score": 8.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Desloratadine",
+        "full_key": "NK cells_Desloratadine",
+        "score": 6.0,
+        "rank": 2
+      }
+    ]
+  },
+  "NK cells_Defactinib": {
+    "reasoning": "Defactinib inhibits FAK/PTK2 and PYK2/PTK2B. In NK cells, PYK2-linked integrin signaling, immune-synapse organization, migration, and cytotoxic activation are particularly relevant. The expected profile is suppression of adhesion-associated activation programs, with weak-to-moderate transcriptional effects depending on stimulation and exposure. CEP37440 is the closest available target-level proxy through FAK inhibition, although its ability to reproduce PYK2-dependent effects is less established. Dasatinib provides a complementary functional proxy by inhibiting Src-family signaling involved in NK-cell receptor activation, adhesion, and degranulation, with potentially broader and stronger suppression. These candidates prioritize NK-cell signaling relevance over scaffold similarity.",
+    "selected_drugs": [
+      {
+        "drug_name": "CEP37440",
+        "full_key": "NK cells_CEP37440",
+        "score": 8.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Dasatinib",
+        "full_key": "NK cells_Dasatinib",
+        "score": 6.5,
+        "rank": 2
+      }
+    ]
+  },
+  "NK cells_Foretinib": {
+    "reasoning": "Foretinib is expected to suppress MET and TAM-family receptor signaling and, where those receptors are active, downstream PI3K–AKT and MAPK programs. The transcriptional effect is likely weak to moderate and depends on NK-cell activation state; inhibiting TAM-mediated restraints may increase some effector programs despite suppressing proximal kinase signaling. BMS777607 best captures the combined TAM/MET profile, MGCD265 covers AXL/MET and part of the broader receptor-kinase profile, and Crizotinib is a narrower proxy for the MET component if MET is active.",
+    "selected_drugs": [
+      {
+        "drug_name": "BMS777607",
+        "full_key": "NK cells_BMS777607",
+        "score": 8.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "MGCD265",
+        "full_key": "NK cells_MGCD265",
+        "score": 7.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Crizotinib",
+        "full_key": "NK cells_Crizotinib",
+        "score": 5.0,
+        "rank": 3
+      }
+    ]
+  },
+  "NK cells_GSK1070916": {
+    "reasoning": "GSK1070916 inhibits Aurora B and C, disrupting mitosis and cytokinesis. In proliferating NK cells, it is expected to suppress cell-cycle progression and activate mitotic stress and apoptosis programs, with a moderate-to-strong transcriptional impact. PF03814735 and GW843682X inhibit Aurora B, making them the strongest available mechanistic proxies. MK5108 targets Aurora A and offers a related mitotic perturbation with less overlap in downstream effects. The magnitude of these responses depends on the proliferative state of the NK cells.",
+    "selected_drugs": [
+      {
+        "drug_name": "PF03814735",
+        "full_key": "NK cells_PF03814735",
+        "score": 8.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "GW843682X",
+        "full_key": "NK cells_GW843682X",
+        "score": 7.5,
+        "rank": 2
+      },
+      {
+        "drug_name": "MK5108",
+        "full_key": "NK cells_MK5108",
+        "score": 5.5,
+        "rank": 3
+      }
+    ]
+  },
+  "NK cells_GSK256066": {
+    "reasoning": "GSK256066 inhibits PDE4, slowing cAMP breakdown and enhancing cAMP–PKA signaling. In activated NK cells, this is expected to dampen IFN-γ production and cytotoxic activation programs, with a moderate transcriptional impact and a weaker effect in resting cells. Colforsin is the closest functional proxy because it raises cAMP through adenylyl cyclase, although its effects may be broader than PDE4 inhibition. TPCA1 is a partial proxy: IKKβ inhibition can suppress NF-κB-dependent inflammatory transcription in activated NK cells without reproducing the upstream cAMP signal.",
+    "selected_drugs": [
+      {
+        "drug_name": "Colforsin",
+        "full_key": "NK cells_Colforsin",
+        "score": 8.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "TPCA1",
+        "full_key": "NK cells_TPCA1",
+        "score": 5.0,
+        "rank": 2
+      }
+    ]
+  },
+  "NK cells_Isoniazid": {
+    "reasoning": "Isoniazid’s canonical target is bacterial, so in human NK cells a weak transcriptional response is more likely than strong pathway inhibition. If a host-cell response is detectable, the most plausible pattern is mild metabolic and redox stress, with stress responses increasing and metabolic capacity decreasing. FK866 is the closest available proxy for the metabolic component: NAD depletion can constrain glycolysis and effector function in activated NK cells. BAY872243 is a secondary proxy for mitochondrial stress through complex I inhibition. Neither shares isoniazid’s mechanism, and both may produce stronger effects than isoniazid.",
+    "selected_drugs": [
+      {
+        "drug_name": "FK866",
+        "full_key": "NK cells_FK866",
+        "score": 3.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "BAY872243",
+        "full_key": "NK cells_BAY872243",
+        "score": 2.0,
+        "rank": 2
+      }
+    ]
+  },
+  "NK cells_Nilotinib": {
+    "reasoning": "In nontransformed NK cells, nilotinib is expected to weakly suppress kinase-dependent signaling, with a potentially moderate effect in KIT-expressing subsets under stem cell factor stimulation. In resting mature NK cells, a strong cell-cycle or apoptotic response is unlikely without BCR–ABL dependence. Imatinib is the closest proxy because it shares ABL, KIT, and PDGFR inhibition. Masitinib is a narrower proxy for the KIT-dependent component in CD117-positive NK subsets. Dasatinib shares ABL and KIT inhibition but ranks lower because its potent Src-family inhibition can suppress NK activating-receptor signaling more strongly than nilotinib.",
+    "selected_drugs": [
+      {
+        "drug_name": "Imatinib",
+        "full_key": "NK cells_Imatinib",
+        "score": 8.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Masitinib",
+        "full_key": "NK cells_Masitinib",
+        "score": 6.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Dasatinib",
+        "full_key": "NK cells_Dasatinib",
+        "score": 5.0,
+        "rank": 3
+      }
+    ]
+  },
+  "NK cells_Palbociclib": {
+    "reasoning": "In activated, proliferating NK cells, palbociclib is expected to suppress RB–E2F-driven G1/S transcription, producing a moderate, predominantly cytostatic response. The impact should be weak in resting NK cells. BMS265246 and BMS387032 are the closest available cell-cycle proxies: both inhibit CDK2 and can suppress proliferation, although CDK1 inhibition by BMS265246 can shift arrest toward G2/M, and CDK7/9 inhibition by BMS387032 can more broadly suppress transcription. Ruxolitinib is a lower-confidence, NK-relevant proxy because it dampens JAK1-dependent IL-15 signaling and thus cytokine-driven proliferation, but it also suppresses immune programs beyond the cell cycle.",
+    "selected_drugs": [
+      {
+        "drug_name": "BMS265246",
+        "full_key": "NK cells_BMS265246",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "BMS387032",
+        "full_key": "NK cells_BMS387032",
+        "score": 6.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Ruxolitinib",
+        "full_key": "NK cells_Ruxolitinib",
+        "score": 5.0,
+        "rank": 3
+      }
+    ]
+  },
+  "NK cells_Prednisolone": {
+    "reasoning": "Prednisolone activates the glucocorticoid receptor, inducing glucocorticoid-responsive genes while predominantly suppressing inflammatory signaling and, in activated NK cells, reducing IFN-γ production and cytotoxic function. The expected transcriptional impact is moderate to strong, depending on dose and activation state. MometasoneFuroate is the closest proxy because it engages the same receptor and can reproduce both arms of the response. Ruxolitinib is a partial proxy: it dampens JAK-dependent cytokine signaling that supports NK-cell activation and effector function, but does not reproduce glucocorticoid-responsive gene induction.",
+    "selected_drugs": [
+      {
+        "drug_name": "MometasoneFuroate",
+        "full_key": "NK cells_MometasoneFuroate",
+        "score": 9.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Ruxolitinib",
+        "full_key": "NK cells_Ruxolitinib",
+        "score": 6.0,
+        "rank": 2
+      }
+    ]
+  },
+  "NK cells_SLx2119": {
+    "reasoning": "SLx2119 (belumosudil) preferentially inhibits ROCK2. In NK cells, it is expected to dampen ROCK2-dependent actomyosin remodeling involved in migration and immune-synapse organization, with a weak-to-moderate transcriptional effect that depends on activation state. Atorvastatin and PitavastatinCalcium are the best available pathway-level proxies: both reduce mevalonate-derived geranylgeranylation, which supports membrane localization and signaling of Rho-family GTPases upstream of ROCK. They can therefore perturb overlapping cytoskeletal programs in NK cells, but their broader effects on prenylation and cholesterol metabolism limit the match.",
+    "selected_drugs": [
+      {
+        "drug_name": "Atorvastatin",
+        "full_key": "NK cells_Atorvastatin",
+        "score": 6.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "PitavastatinCalcium",
+        "full_key": "NK cells_PitavastatinCalcium",
+        "score": 5.5,
+        "rank": 2
+      }
+    ]
+  },
+  "NK cells_R428": {
+    "reasoning": "R428 (bemcentinib) inhibits AXL, predicting reduced AXL-linked PI3K–AKT/MAPK survival signaling and modulation of innate immune activation. In NK cells, the expected transcriptional impact is weak to moderate and activation-dependent, with potential enhancement of cytotoxic programs through relief of TAM-receptor-mediated inhibitory signaling. BMS777607 is the strongest available proxy because it inhibits AXL and other TAM-family kinases implicated in NK-cell regulation. MGCD265 also inhibits AXL and provides a plausible second proxy, although its broader kinase activity reduces specificity. Both preserve the relevant receptor-signaling mechanism more closely than generic cytotoxic or downstream pathway inhibitors. Confidence is limited by unspecified NK-cell activation state, AXL expression, and exposure conditions.",
+    "selected_drugs": [
+      {
+        "drug_name": "BMS777607",
+        "full_key": "NK cells_BMS777607",
+        "score": 8.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "MGCD265",
+        "full_key": "NK cells_MGCD265",
+        "score": 7.0,
+        "rank": 2
+      }
+    ]
+  },
+  "NK cells_RVX208": {
+    "reasoning": "RVX208 is a BET bromodomain inhibitor that suppresses BET-dependent transcription, including inflammatory, cytokine, and growth-associated programs. In NK cells, the expected effect is a moderate-to-strong transcriptional shift with reduced activation-associated gene expression and possible stress responses. IBET151 is the strongest available proxy because it directly targets BET bromodomains. Belinostat and Resminostat are lower-confidence epigenetic proxies that can similarly alter chromatin-dependent transcription and induce stress or growth-suppression programs in hematopoietic cells, although their HDAC mechanism is broader and distinct from RVX208.",
+    "selected_drugs": [
+      {
+        "drug_name": "IBET151",
+        "full_key": "NK cells_IBET151",
+        "score": 10.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Belinostat",
+        "full_key": "NK cells_Belinostat",
+        "score": 5.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Resminostat",
+        "full_key": "NK cells_Resminostat",
+        "score": 4.0,
+        "rank": 3
+      }
+    ]
+  },
+  "NK cells_Saracatinib": {
+    "reasoning": "Saracatinib is expected to suppress Src-family kinase–dependent NK-cell activation, reducing activating-receptor signaling, degranulation, and cytokine production, with moderate, stimulation-dependent transcriptional effects. Dasatinib is the strongest proxy because its inhibition of Src-family kinases, including LCK and FYN, directly overlaps the proximal signaling machinery used by NK-cell activating receptors. PRT062607 provides a partial proxy through SYK inhibition downstream of ITAM-associated NK receptors, plausibly suppressing overlapping activation programs. Its correspondence is weaker because NK-cell receptor usage and SYK/ZAP70 redundancy influence the response. These selections prioritize NK-cell signaling overlap over scaffold similarity. Effect strength remains uncertain without dose, exposure time, and activation-state information.",
+    "selected_drugs": [
+      {
+        "drug_name": "Dasatinib",
+        "full_key": "NK cells_Dasatinib",
+        "score": 9.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "PRT062607",
+        "full_key": "NK cells_PRT062607",
+        "score": 6.5,
+        "rank": 2
+      }
+    ]
+  },
+  "NK cells_Sunitinib": {
+    "reasoning": "In isolated NK cells, sunitinib is expected to mainly suppress receptor-kinase signaling, with weak-to-moderate transcriptional effects that depend on activation state and the fraction of KIT-positive cells. Dovitinib and OSI930 are the closest broad proxies because both inhibit KIT and VEGFR, although VEGFR overlap alone is less informative in NK cells than in vascular tissue. Masitinib is a narrower proxy for the KIT-dependent component in KIT-positive NK subsets. These are mechanism-based predictions, not confirmed NK-cell signature matches.",
+    "selected_drugs": [
+      {
+        "drug_name": "Dovitinib",
+        "full_key": "NK cells_Dovitinib",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "OSI930",
+        "full_key": "NK cells_OSI930",
+        "score": 6.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Masitinib",
+        "full_key": "NK cells_Masitinib",
+        "score": 5.0,
+        "rank": 3
+      }
+    ]
+  },
+  "NK cells_Scriptaid": {
+    "reasoning": "Scriptaid inhibits zinc-dependent HDACs, predicting moderate-to-strong, dose-dependent transcriptional changes involving chromatin regulation, immune-effector programs, and apoptosis. Direction is mixed, with increased histone acetylation and gene derepression alongside likely suppression of NK-cell activation, cytotoxicity, and cytokine production at sufficiently active exposures. Belinostat and Resminostat provide the strongest available proxies through overlapping broad HDAC inhibition, supporting similar chromatin-driven changes in NK-cell function and survival. Belinostat ranks highest for its established broad hydroxamate HDAC activity. Resminostat also inhibits relevant class I and II HDACs. Confidence reflects shared mechanism, while direct Scriptaid response data in NK cells and exposure conditions remain unspecified.",
+    "selected_drugs": [
+      {
+        "drug_name": "Belinostat",
+        "full_key": "NK cells_Belinostat",
+        "score": 9.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Resminostat",
+        "full_key": "NK cells_Resminostat",
+        "score": 8.5,
+        "rank": 2
+      }
+    ]
+  },
+  "NK cells_Tamatinib": {
+    "reasoning": "Tamatinib is expected to mainly suppress SYK-dependent activating-receptor signaling, with a moderate transcriptional impact in receptor-stimulated NK cells and a weaker effect in resting cells or subsets that rely more on ZAP-70. PRT062607 is the closest proxy because it directly inhibits SYK. Dasatinib can dampen the same signaling module upstream through Src-family kinase inhibition, while Idelalisib captures the downstream PI3Kδ-dependent component of NK-cell activation but not the full SYK response.",
+    "selected_drugs": [
+      {
+        "drug_name": "PRT062607",
+        "full_key": "NK cells_PRT062607",
+        "score": 9.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Dasatinib",
+        "full_key": "NK cells_Dasatinib",
+        "score": 7.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Idelalisib",
+        "full_key": "NK cells_Idelalisib",
+        "score": 6.0,
+        "rank": 3
+      }
+    ]
+  },
+  "NK cells_Vandetanib": {
+    "reasoning": "Vandetanib is expected to suppress VEGFR-, EGFR-, and RET-dependent signaling into MAPK and PI3K where those receptors are active. These receptors are not established as dominant drivers in resting NK cells, so the direct transcriptional effect is likely weak, potentially moderate in an activated, receptor-positive subset. Tivozanib best isolates the VEGFR component; Dovitinib also covers VEGFR but adds FGFR and KIT activity that could alter the response in some NK subsets. Lapatinib is a lower-confidence proxy for the EGFR component if EGFR is active. These are better mechanistic matches than generic cytotoxics or downstream inhibitors that may suppress core NK signaling more broadly than vandetanib.",
+    "selected_drugs": [
+      {
+        "drug_name": "Tivozanib",
+        "full_key": "NK cells_Tivozanib",
+        "score": 6.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Dovitinib",
+        "full_key": "NK cells_Dovitinib",
+        "score": 5.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Lapatinib",
+        "full_key": "NK cells_Lapatinib",
+        "score": 4.0,
+        "rank": 3
+      }
+    ]
+  },
+  "NK cells_Vorinostat": {
+    "reasoning": "Vorinostat is expected to produce a moderate-to-strong, mixed transcriptional response in NK cells: increased acetylation and chromatin remodeling, with downstream changes in stress, survival, and effector programs. Cytokine production and cytotoxic function may be suppressed, depending on dose and activation state. Belinostat is the closest proxy because its broad HDAC inhibition covers both nuclear chromatin regulation and nonhistone substrates. Resminostat retains class I and HDAC6 activity but has a different isoform profile. Ricolinostat is a partial proxy: it captures HDAC6-linked effects on protein handling and the cytoskeleton but is less likely to reproduce the full chromatin response at HDAC6-selective exposures.",
+    "selected_drugs": [
+      {
+        "drug_name": "Belinostat",
+        "full_key": "NK cells_Belinostat",
+        "score": 9.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Resminostat",
+        "full_key": "NK cells_Resminostat",
+        "score": 8.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Ricolinostat",
+        "full_key": "NK cells_Ricolinostat",
+        "score": 6.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD4+_AZD3514": {
+    "reasoning": "AZD3514 reduces androgen receptor (AR) abundance and signaling. In CD4+ T cells, the expected effect is weak suppression of AR-dependent transcription, with possible release of AR-mediated restraint on Th1 differentiation in activated cells. The response depends on AR expression and androgen exposure. Flutamide is the best available proxy because it blocks the same hormone-responsive pathway, though it does not reproduce AZD3514-mediated AR downregulation.",
+    "selected_drugs": [
+      {
+        "drug_name": "Flutamide",
+        "full_key": "T cells CD4+_Flutamide",
+        "score": 7.0,
+        "rank": 1
+      }
+    ]
+  },
+  "T cells CD4+_Amiodarone": {
+    "reasoning": "The inferred profile is suppression of calcium-dependent T-cell activation and cytokine programs, accompanied by lysosomal lipid accumulation, impaired autophagic processing, and mitochondrial stress. Expected transcriptional impact is moderate and concentration-dependent, with stronger stress responses at higher exposure. Clomipramine provides the closest available combination of lysosomal accumulation, disrupted autophagic processing, and suppression of T-cell activation/proliferation. Perhexiline overlaps through lysosomal phospholipid accumulation and mitochondrial lipid-metabolism disruption, plausibly reproducing metabolic stress and reduced activation in CD4+ T cells. These shared cellular effects support their selection beyond scaffold resemblance. Confidence is moderate because exposure and CD4+ T-cell activation state are unspecified, and direct matched-context evidence is limited.",
+    "selected_drugs": [
+      {
+        "drug_name": "Clomipramine",
+        "full_key": "T cells CD4+_Clomipramine",
+        "score": 6.5,
+        "rank": 1
+      },
+      {
+        "drug_name": "Perhexiline",
+        "full_key": "T cells CD4+_Perhexiline",
+        "score": 6.0,
+        "rank": 2
+      }
+    ]
+  },
+  "T cells CD4+_Azacitidine": {
+    "reasoning": "Azacitidine is expected to produce a mixed, moderate-to-strong response in activated, proliferating CD4+ T cells: DNMT inhibition can derepress methylation-silenced genes, while replication stress and RNA incorporation can suppress proliferation and translation. The replication-dependent effects should be weaker in resting CD4+ T cells. Decitabine is the closest proxy because it reproduces DNMT depletion and replication-linked stress, but not azacitidine’s RNA effects. Belinostat is a partial proxy for chromatin-mediated transcriptional derepression and reduced proliferation in activated CD4+ T cells, though it acts through HDAC inhibition rather than DNA demethylation.",
+    "selected_drugs": [
+      {
+        "drug_name": "Decitabine",
+        "full_key": "T cells CD4+_Decitabine",
+        "score": 9.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Belinostat",
+        "full_key": "T cells CD4+_Belinostat",
+        "score": 5.0,
+        "rank": 2
+      }
+    ]
+  },
+  "NK cells_Tipifarnib": {
+    "reasoning": "Tipifarnib inhibits protein farnesyltransferase, reducing RAS-family membrane signaling and producing mixed suppression of MAPK-dependent transcription, proliferation, and survival programs with moderate-to-strong perturbation potential. In NK cells, the best available functional proxies are MEK inhibitors because they directly suppress the downstream RAF–MEK–ERK module that mediates much of the relevant RAS signaling. AZD8330, trametinib, and selumetinib are preferable to generic cytotoxic or structurally similar compounds because they should more specifically reproduce Tipifarnib-associated MAPK suppression and growth inhibition in this immune-cell context.",
+    "selected_drugs": [
+      {
+        "drug_name": "AZD8330",
+        "full_key": "NK cells_AZD8330",
+        "score": 8.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Trametinib",
+        "full_key": "NK cells_Trametinib",
+        "score": 8.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Selumetinib",
+        "full_key": "NK cells_Selumetinib",
+        "score": 7.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD4+_BAY613606": {
+    "reasoning": "BAY613606 inhibits SYK and is expected to suppress activation-linked signaling and cytokine transcription. The effect is likely weak in resting conventional CD4+ T cells, which primarily use ZAP70 rather than SYK for T-cell receptor signaling, but could be moderate in activated subsets that engage SYK. PRT062607 is the closest direct SYK match. Dasatinib can reproduce proximal signaling suppression through LCK, though its effect may be broader and stronger. Idelalisib is a downstream proxy that dampens PI3Kδ-dependent activation and proliferation in CD4+ T cells.",
+    "selected_drugs": [
+      {
+        "drug_name": "PRT062607",
+        "full_key": "T cells CD4+_PRT062607",
+        "score": 8.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Dasatinib",
+        "full_key": "T cells CD4+_Dasatinib",
+        "score": 6.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Idelalisib",
+        "full_key": "T cells CD4+_Idelalisib",
+        "score": 5.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD4+_BID1870": {
+    "reasoning": "BID1870 inhibits p90RSK downstream of ERK. In activated CD4+ T cells, it is expected to moderately suppress T-cell receptor–driven activation and growth programs, with a weaker transcriptional effect in resting cells. AT7867 is the closest proxy because it also inhibits p90RSK, although its AKT and p70S6K activity may broaden the response. Trametinib blocks MEK upstream of ERK and should reproduce part of the activation-suppressive signature, but it also affects ERK outputs outside the RSK branch.",
+    "selected_drugs": [
+      {
+        "drug_name": "AT7867",
+        "full_key": "T cells CD4+_AT7867",
+        "score": 8.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Trametinib",
+        "full_key": "T cells CD4+_Trametinib",
+        "score": 7.0,
+        "rank": 2
+      }
+    ]
+  },
+  "T cells CD4+_Bosutinib": {
+    "reasoning": "In activated CD4+ T cells, bosutinib is expected to primarily suppress Src-family/ABL-linked T-cell receptor signaling, reducing downstream ERK-dependent activation and cytokine-response transcription. The expected impact is moderate in stimulated cells and weaker in resting cells, with dose-dependent uncertainty. Dasatinib is the closest proxy because it shares Src-family/ABL inhibition and blocks proximal T-cell receptor signaling, though it may suppress that signaling more strongly. Trametinib captures the downstream MEK–ERK transcriptional response, while PF04691502 captures the PI3K–mTOR growth and metabolic response. Neither downstream inhibitor reproduces the full proximal effect.",
+    "selected_drugs": [
+      {
+        "drug_name": "Dasatinib",
+        "full_key": "T cells CD4+_Dasatinib",
+        "score": 9.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Trametinib",
+        "full_key": "T cells CD4+_Trametinib",
+        "score": 6.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "PF04691502",
+        "full_key": "T cells CD4+_PF04691502",
+        "score": 5.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD4+_CHIR99021": {
+    "reasoning": "CHIR99021 inhibits GSK3α/β, stabilizing β-catenin and increasing canonical Wnt transcriptional output. In CD4+ T cells, GSK3 inhibition can also shift activation-dependent cytokine programs, including increased IL-10 under some stimulation conditions. The expected transcriptional impact is moderate to strong in activated cells, with broader immune effects depending on activation state. LY2090314 is the strongest proxy because it inhibits both GSK3 isoforms and should reproduce both the β-catenin response and GSK3-dependent immune modulation more closely than generic kinase inhibitors. PorcnInhibitorIII acts on the same Wnt pathway but suppresses ligand-dependent signaling, making it a poor directional match.",
+    "selected_drugs": [
+      {
+        "drug_name": "LY2090314",
+        "full_key": "T cells CD4+_LY2090314",
+        "score": 9.0,
+        "rank": 1
+      }
+    ]
+  },
+  "T cells CD4+_Clemastine": {
+    "reasoning": "Clemastine is an H1 inverse agonist expected to dampen histamine-dependent activation and cytokine signaling in CD4+ T cells. Its transcriptional impact is likely weak at baseline and potentially moderate when histamine is present and H1 is expressed. Chlorpheniramine is the closest proxy because it shares H1 inverse agonism and the broader pharmacology of first-generation antihistamines. Desloratadine is a more selective proxy for the H1-mediated component but is less likely to reproduce clemastine’s off-target effects. This ranking is mechanism-based, not a confirmed CD4+ transcriptional match.",
+    "selected_drugs": [
+      {
+        "drug_name": "Chlorpheniramine",
+        "full_key": "T cells CD4+_Chlorpheniramine",
+        "score": 8.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Desloratadine",
+        "full_key": "T cells CD4+_Desloratadine",
+        "score": 7.0,
+        "rank": 2
+      }
+    ]
+  },
+  "T cells CD4+_Cabozantinib": {
+    "reasoning": "Cabozantinib is expected to suppress receptor-tyrosine-kinase signaling, with downstream effects on MAPK/PI3K–AKT signaling, activation, proliferation, and survival. In CD4+ T cells, the predicted transcriptional impact is weak to moderate and activation-dependent because MET, AXL, and VEGFR signaling depend on cellular state and ligand exposure. MGCD265 provides the closest combined MET/AXL/VEGFR target coverage. BMS777607 overlaps MET and TAM-family kinases, supporting similar modulation of receptor-linked activation and survival programs where these receptors are expressed. Crizotinib provides a narrower MET-linked proxy with potential downstream convergence. These candidates prioritize shared signaling effects in CD4+ T cells over scaffold similarity. Confidence is limited by unspecified activation state, dose, and receptor expression, which also constrain predictions of direct immune effects.",
+    "selected_drugs": [
+      {
+        "drug_name": "MGCD265",
+        "full_key": "T cells CD4+_MGCD265",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "BMS777607",
+        "full_key": "T cells CD4+_BMS777607",
+        "score": 6.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Crizotinib",
+        "full_key": "T cells CD4+_Crizotinib",
+        "score": 5.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD4+_GSK256066": {
+    "reasoning": "GSK256066 inhibits PDE4, increasing intracellular cAMP and generally suppressing T-cell receptor-driven activation and inflammatory cytokine programs. Its transcriptional impact is likely weak to moderate, depending on the activation state. Colforsin increases cAMP through adenylyl cyclase activation and is the closest available pathway-level proxy, though its effect may be broader and stronger. Idelalisib suppresses PI3Kδ-dependent T-cell activation, while Ruxolitinib suppresses cytokine-driven JAK–STAT signaling. Both offer partial functional overlap in CD4+ T cells. These pathway connections provide stronger support than chemical similarity alone.",
+    "selected_drugs": [
+      {
+        "drug_name": "Colforsin",
+        "full_key": "T cells CD4+_Colforsin",
+        "score": 8.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Idelalisib",
+        "full_key": "T cells CD4+_Idelalisib",
+        "score": 5.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Ruxolitinib",
+        "full_key": "T cells CD4+_Ruxolitinib",
+        "score": 4.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD4+_IN1451": {
+    "reasoning": "IN1451 matches 5-iodotubercidin, an adenosine kinase inhibitor. In CD4+ T cells, the expected profile is mixed: increased adenosine–cAMP signaling can suppress activation-associated transcription, while higher exposures can induce replication stress and mitotic defects in cycling cells. The predicted transcriptional impact is moderate overall but depends on dose and activation state. Colforsin is the closest proxy for the cAMP-mediated suppression arm because it directly activates adenylyl cyclase. HYDROXYUREA captures replication stress in proliferating CD4+ T cells, while PF03814735 captures mitotic disruption through Aurora kinase inhibition. Neither reproduces the adenosine-signaling arm.",
+    "selected_drugs": [
+      {
+        "drug_name": "Colforsin",
+        "full_key": "T cells CD4+_Colforsin",
+        "score": 6.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "HYDROXYUREA",
+        "full_key": "T cells CD4+_HYDROXYUREA",
+        "score": 5.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "PF03814735",
+        "full_key": "T cells CD4+_PF03814735",
+        "score": 4.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD4+_Isoniazid": {
+    "reasoning": "In CD4+ T cells, isoniazid’s plausible host-cell perturbation involves oxidative stress, mitochondrial dysfunction, and apoptosis, with suppression of activated-cell survival and expansion. Expected transcriptional impact is weak in resting cells and potentially moderate in activated cells, depending on exposure. Disulfiram provides a partial proxy through redox disruption and stress-associated suppression of T-cell activation and survival. ABT737 overlaps with the mitochondrial apoptosis component, particularly in activated CD4+ cells, although its direct BCL-2-family inhibition can produce stronger killing. These selections prioritize host-cell pathway overlap over scaffold similarity. Confidence is limited by unspecified activation state, dose, and duration.",
+    "selected_drugs": [
+      {
+        "drug_name": "Disulfiram",
+        "full_key": "T cells CD4+_Disulfiram",
+        "score": 4.5,
+        "rank": 1
+      },
+      {
+        "drug_name": "ABT737",
+        "full_key": "T cells CD4+_ABT737",
+        "score": 4.0,
+        "rank": 2
+      }
+    ]
+  },
+  "T cells CD4+_Nilotinib": {
+    "reasoning": "In CD4+ T cells without a known BCR::ABL1 driver, nilotinib is expected to have a weak transcriptional effect at rest and a weak-to-moderate suppressive effect on activation-induced signaling, cytokine expression, and proliferation. Imatinib is the closest proxy because its overlapping ABL-family inhibition can also dampen activation and proliferation in CD4+ T cells. Dasatinib can reproduce the direction of that response, but its potent inhibition of LCK, a proximal T-cell receptor kinase, is likely to produce a stronger signature.",
+    "selected_drugs": [
+      {
+        "drug_name": "Imatinib",
+        "full_key": "T cells CD4+_Imatinib",
+        "score": 8.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Dasatinib",
+        "full_key": "T cells CD4+_Dasatinib",
+        "score": 6.0,
+        "rank": 2
+      }
+    ]
+  },
+  "T cells CD4+_Prednisolone": {
+    "reasoning": "Prednisolone activates the glucocorticoid receptor (GR), inducing GR-responsive genes such as FKBP5 and TSC22D3 while suppressing activation-induced NF-κB/AP-1 and cytokine programs. The expected transcriptional impact is moderate to strong, particularly in activated CD4+ T cells. MometasoneFuroate is the closest proxy because it reproduces both arms of the GR response. TPCA1 and Ruxolitinib are partial proxies: they suppress IKK/NF-κB and JAK-dependent cytokine signaling, respectively, in CD4+ T cells but do not reproduce GR-driven gene induction.",
+    "selected_drugs": [
+      {
+        "drug_name": "MometasoneFuroate",
+        "full_key": "T cells CD4+_MometasoneFuroate",
+        "score": 9.5,
+        "rank": 1
+      },
+      {
+        "drug_name": "TPCA1",
+        "full_key": "T cells CD4+_TPCA1",
+        "score": 5.5,
+        "rank": 2
+      },
+      {
+        "drug_name": "Ruxolitinib",
+        "full_key": "T cells CD4+_Ruxolitinib",
+        "score": 5.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD4+_R428": {
+    "reasoning": "R428 (bemcentinib) inhibits AXL. In CD4+ T cells with active AXL signaling, the expected response is suppression of PI3K–AKT and MAPK survival and activation programs, with a weak-to-moderate transcriptional impact. The response may be minimal in resting or AXL-low cells. BMS777607 and MGCD265 both inhibit AXL, making them the closest available mechanistic proxies, although their broader kinase profiles limit specificity. Idelalisib is a lower-confidence downstream proxy: PI3Kδ inhibition suppresses activation and survival signaling in CD4+ T cells but does not reproduce AXL-specific effects.",
+    "selected_drugs": [
+      {
+        "drug_name": "BMS777607",
+        "full_key": "T cells CD4+_BMS777607",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "MGCD265",
+        "full_key": "T cells CD4+_MGCD265",
+        "score": 6.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Idelalisib",
+        "full_key": "T cells CD4+_Idelalisib",
+        "score": 4.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD4+_Palbociclib": {
+    "reasoning": "Palbociclib inhibits CDK4/6–RB–E2F signaling, suppressing G1/S progression and proliferation-associated transcription in activated CD4+ T cells. Expected transcriptional impact is moderate in proliferating cells and weak in resting cells, with activation state and RB function influencing sensitivity. BMS265246 is the closest available cell-cycle proxy through CDK1/2 inhibition, which can suppress expansion of activated CD4+ T cells, although its arrest profile differs from palbociclib’s G1 arrest. BMS387032 also inhibits CDK2-dependent proliferation, but additional CDK7/9 inhibition introduces broader transcriptional suppression and greater apoptosis potential, lowering its fidelity. Both have direct mechanistic relevance to the proliferative program affected by palbociclib in this cell context.",
+    "selected_drugs": [
+      {
+        "drug_name": "BMS265246",
+        "full_key": "T cells CD4+_BMS265246",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "BMS387032",
+        "full_key": "T cells CD4+_BMS387032",
+        "score": 6.0,
+        "rank": 2
+      }
+    ]
+  },
+  "T cells CD4+_RVX208": {
+    "reasoning": "RVX208 (apabetalone) preferentially inhibits BET bromodomain 2, so its dominant effect is expected to be chromatin-mediated suppression of inducible activation and inflammatory cytokine programs. The transcriptional impact is likely weak in resting CD4+ T cells and moderate in activated cells. IBET151 is the closest proxy because it inhibits the same BET reader family, though its broader bromodomain activity may produce a stronger response. Sgccbp30 inhibits CBP/p300 bromodomains rather than BET and is a narrower functional proxy because it suppresses Th17-associated cytokine transcription in CD4+ T cells.",
+    "selected_drugs": [
+      {
+        "drug_name": "IBET151",
+        "full_key": "T cells CD4+_IBET151",
+        "score": 9.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Sgccbp30",
+        "full_key": "T cells CD4+_Sgccbp30",
+        "score": 6.0,
+        "rank": 2
+      }
+    ]
+  },
+  "T cells CD4+_Scriptaid": {
+    "reasoning": "Scriptaid inhibits multiple HDACs and is expected to increase histone acetylation, producing a mixed, moderate-to-strong transcriptional response at an active exposure. In CD4+ T cells, HDAC inhibition can dampen activation-induced cytokine and proliferation programs while increasing expression at some acetylation-sensitive loci; the balance depends on activation state. Belinostat is the closest broad-spectrum HDAC proxy, and Resminostat also inhibits class I and IIb HDACs, making both more likely to reproduce the chromatin-driven response than drugs that only suppress T-cell activation or proliferation.",
+    "selected_drugs": [
+      {
+        "drug_name": "Belinostat",
+        "full_key": "T cells CD4+_Belinostat",
+        "score": 9.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Resminostat",
+        "full_key": "T cells CD4+_Resminostat",
+        "score": 8.0,
+        "rank": 2
+      }
+    ]
+  },
+  "T cells CD4+_Saracatinib": {
+    "reasoning": "Saracatinib is expected to suppress Src-family kinase–dependent T-cell receptor signaling, including LCK/FYN-linked activation of MAPK, NFAT, and NF-κB programs, reducing activation-associated cytokine expression and proliferation. Transcriptional impact should be moderate to strong in activated CD4+ T cells and weaker in resting cells. Dasatinib is the strongest available proxy because its potent inhibition of LCK and other Src-family kinases directly suppresses proximal T-cell receptor signaling in CD4+ T cells, closely matching the expected direction and affected immune programs. Confidence reflects mechanistic alignment, with activation state, dose, and exposure duration unspecified.",
+    "selected_drugs": [
+      {
+        "drug_name": "Dasatinib",
+        "full_key": "T cells CD4+_Dasatinib",
+        "score": 9.5,
+        "rank": 1
+      }
+    ]
+  },
+  "T cells CD4+_Sunitinib": {
+    "reasoning": "Sunitinib is expected to mainly suppress kinase-dependent activation and proliferation programs, with a weak-to-moderate transcriptional effect that is more likely to be apparent in activated than resting CD4+ T cells. Dasatinib is the best pathway-level proxy because LCK inhibition suppresses T-cell receptor signaling, though it may produce a stronger response than sunitinib. Dovitinib shares VEGFR, PDGFR, and KIT coverage, but that overlap matters less if those receptors are inactive in the sampled cells. Midostaurin provides a complementary proxy through PKC inhibition, which can dampen downstream T-cell activation.",
+    "selected_drugs": [
+      {
+        "drug_name": "Dasatinib",
+        "full_key": "T cells CD4+_Dasatinib",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Dovitinib",
+        "full_key": "T cells CD4+_Dovitinib",
+        "score": 6.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Midostaurin",
+        "full_key": "T cells CD4+_Midostaurin",
+        "score": 5.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD4+_Tamatinib": {
+    "reasoning": "Tamatinib (R406) is expected to suppress activation and cytokine-response programs, with a moderate transcriptional effect in stimulated CD4+ T cells and a weaker effect in resting cells. PRT062607 directly matches SYK inhibition, although conventional CD4+ T-cell receptor signaling relies primarily on ZAP-70 rather than SYK. Dasatinib provides a complementary proxy by inhibiting LCK and dampening proximal T-cell receptor signaling, potentially more strongly than tamatininib. Idelalisib captures a narrower component by suppressing PI3Kδ-dependent activation and costimulatory signaling. These pathway matches are more informative in CD4+ T cells than scaffold similarity alone.",
+    "selected_drugs": [
+      {
+        "drug_name": "PRT062607",
+        "full_key": "T cells CD4+_PRT062607",
+        "score": 8.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Dasatinib",
+        "full_key": "T cells CD4+_Dasatinib",
+        "score": 7.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Idelalisib",
+        "full_key": "T cells CD4+_Idelalisib",
+        "score": 6.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD4+_Vorinostat": {
+    "reasoning": "Vorinostat is expected to produce a moderate-to-strong, mixed transcriptional response in CD4+ T cells: increased histone acetylation can derepress some genes, while activation-induced cytokine and proliferation programs may be dampened, particularly in stimulated cells. Belinostat is the closest proxy because its broad HDAC inhibition best matches Vorinostat’s chromatin effects. Resminostat also covers class I HDACs and HDAC6, but its different isoform profile may shift the response. Ricolinostat is a partial proxy: its HDAC6 preference captures nonhistone acetylation effects relevant to T-cell signaling but is less likely to reproduce the full chromatin response.",
+    "selected_drugs": [
+      {
+        "drug_name": "Belinostat",
+        "full_key": "T cells CD4+_Belinostat",
+        "score": 9.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Resminostat",
+        "full_key": "T cells CD4+_Resminostat",
+        "score": 8.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Ricolinostat",
+        "full_key": "T cells CD4+_Ricolinostat",
+        "score": 5.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD4+_Vandetanib": {
+    "reasoning": "Vandetanib inhibits VEGFR2, EGFR, and RET. In CD4+ T cells, its expected profile is weak, potentially moderate in activated subsets, suppression of receptor-linked MAPK/PI3K signaling and associated activation/proliferation programs. Confidence is limited by the unspecified activation state and generally low dependence of conventional CD4+ T cells on these receptors. Dovitinib provides the strongest available overlap through VEGFR/RET inhibition and broader growth-factor signaling suppression. Tivozanib provides a narrower VEGFR-mediated proxy where VEGF-responsive signaling contributes to the CD4+ T-cell state. Both selections rely on pathway overlap, with limited direct evidence for matching transcriptional responses in this context.",
+    "selected_drugs": [
+      {
+        "drug_name": "Dovitinib",
+        "full_key": "T cells CD4+_Dovitinib",
+        "score": 6.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Tivozanib",
+        "full_key": "T cells CD4+_Tivozanib",
+        "score": 5.0,
+        "rank": 2
+      }
+    ]
+  },
+  "T cells CD8+_AZD3514": {
+    "reasoning": "AZD3514 antagonizes androgen receptor (AR) signaling and can reduce AR abundance. In CD8+ T cells, the expected effect is suppression of AR-dependent transcription, with possible relief of AR-mediated restraint on effector programs. The overall transcriptional impact is likely weak to moderate and depends on AR activity and T-cell activation state. Flutamide is the best available proxy because it shares the direction of AR pathway modulation in this context, unlike generic kinase inhibitors or cytotoxics, although it does not reproduce AZD3514’s AR downregulation.",
+    "selected_drugs": [
+      {
+        "drug_name": "Flutamide",
+        "full_key": "T cells CD8+_Flutamide",
+        "score": 8.0,
+        "rank": 1
+      }
+    ]
+  },
+  "T cells CD8+_Amiodarone": {
+    "reasoning": "Amiodarone is expected to produce a mixed, dose-dependent perturbation in CD8+ T cells, with lysosomal lipid accumulation and stress, mitochondrial stress, and suppression of ion-channel-dependent calcium signaling and activation. Its transcriptional impact is plausibly moderate, becoming strong at cytotoxic concentrations. Clomipramine and Penfluridol are plausible proxies for the lysosomal and cellular stress components because both are cationic amphiphilic drugs. Clotrimazole provides a complementary proxy for suppression of T-cell activation through KCa3.1 inhibition. The ranking is mechanistic and uncertain because direct matched CD8+ T-cell perturbation evidence and exposure conditions are unspecified.",
+    "selected_drugs": [
+      {
+        "drug_name": "Clomipramine",
+        "full_key": "T cells CD8+_Clomipramine",
+        "score": 6.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Penfluridol",
+        "full_key": "T cells CD8+_Penfluridol",
+        "score": 5.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Clotrimazole",
+        "full_key": "T cells CD8+_Clotrimazole",
+        "score": 4.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD8+_Azacitidine": {
+    "reasoning": "Azacitidine produces a mixed response: RNA incorporation can disrupt RNA processing and protein synthesis, while DNA incorporation in dividing cells depletes DNMTs, derepresses methylation-silenced genes, and can induce replication stress and cell-cycle arrest. The expected transcriptional impact is moderate to strong in activated, proliferating CD8+ T cells and weaker in resting cells. Decitabine is the closest proxy because it reproduces the replication-dependent DNMT effects, though not azacitidine’s direct RNA effects. Belinostat is a partial proxy for chromatin derepression and transcriptional changes in activated CD8+ T cells, but acts through HDAC inhibition rather than DNA demethylation.",
+    "selected_drugs": [
+      {
+        "drug_name": "Decitabine",
+        "full_key": "T cells CD8+_Decitabine",
+        "score": 9.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Belinostat",
+        "full_key": "T cells CD8+_Belinostat",
+        "score": 5.0,
+        "rank": 2
+      }
+    ]
+  },
+  "T cells CD8+_BID1870": {
+    "reasoning": "BID1870 inhibits p90 ribosomal S6 kinases (RSK), predicting suppression of ERK–RSK-dependent activation, growth/translation, and cytokine programs in CD8+ T cells. Expected transcriptional impact is moderate in activated cells and weaker in resting cells, with stronger effects possible at concentrations engaging additional kinases. PD0325901 and Trametinib inhibit upstream MEK–ERK signaling, making them plausible proxies for reduced TCR-driven effector activation and proliferation, although their pathway effects extend beyond RSK. BX912 inhibits PDK1, which supports RSK activation alongside AKT and other AGC kinases, providing a complementary proxy for suppression of activation-associated growth and metabolic programs. These pathway relationships support selection over chemical resemblance, with confidence limited by unspecified activation state, dose, and exposure duration.",
+    "selected_drugs": [
+      {
+        "drug_name": "PD0325901",
+        "full_key": "T cells CD8+_PD0325901",
+        "score": 7.5,
+        "rank": 1
+      },
+      {
+        "drug_name": "Trametinib",
+        "full_key": "T cells CD8+_Trametinib",
+        "score": 7.3,
+        "rank": 2
+      },
+      {
+        "drug_name": "BX912",
+        "full_key": "T cells CD8+_BX912",
+        "score": 6.5,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD8+_Bosutinib": {
+    "reasoning": "In activated CD8+ T cells, bosutinib is expected to suppress Src-family/ABL-dependent T-cell receptor signaling, dampening downstream PI3K–AKT and MEK–ERK programs that support cytokine production and proliferation. The expected transcriptional impact is moderate in stimulated cells and weaker in resting cells. Idelalisib inhibits the PI3Kδ branch of CD8+ T-cell activation, while Trametinib suppresses the ERK-dependent activation program. Imatinib shares ABL inhibition but does not reproduce bosutinib’s Src-family blockade, making it a narrower proxy.",
+    "selected_drugs": [
+      {
+        "drug_name": "Idelalisib",
+        "full_key": "T cells CD8+_Idelalisib",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Trametinib",
+        "full_key": "T cells CD8+_Trametinib",
+        "score": 6.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Imatinib",
+        "full_key": "T cells CD8+_Imatinib",
+        "score": 5.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD8+_CHIR99021": {
+    "reasoning": "CHIR99021 inhibits GSK3α/β, activating β-catenin–TCF/LEF signaling and modulating CD8+ T-cell differentiation, proliferation, and effector programs. Expected transcriptional impact is moderate to strong, with memory/stem-like programs favored and terminal differentiation restrained under suitable activation conditions. Effects depend on activation state, dose, and exposure duration. AT7867 is a partial functional proxy because AKT inhibition can preserve FOXO1-dependent memory programs in CD8+ T cells, although its additional kinase targets reduce specificity. Idelalisib inhibits the lymphocyte-relevant PI3Kδ pathway and can similarly restrain activation-driven differentiation while preserving less-differentiated CD8+ states. Both offer context-relevant convergence on T-cell differentiation, with incomplete correspondence to CHIR99021’s direct Wnt-pathway effects.",
+    "selected_drugs": [
+      {
+        "drug_name": "AT7867",
+        "full_key": "T cells CD8+_AT7867",
+        "score": 6.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Idelalisib",
+        "full_key": "T cells CD8+_Idelalisib",
+        "score": 5.5,
+        "rank": 2
+      }
+    ]
+  },
+  "T cells CD8+_Cabozantinib": {
+    "reasoning": "Cabozantinib inhibits MET, AXL, and several other kinases, including VEGFR2. In CD8+ T cells, its direct transcriptional impact is uncertain because some major targets are more prominent in tumor and stromal compartments. A moderate, mixed effect on kinase signaling and immune-cell activation is plausible. BMS777607 is the closest available proxy through MET-family kinase inhibition, while MGCD265 and Crizotinib provide additional MET-pathway overlap. These are stronger context-aware choices than generic cytotoxic or structurally similar drugs.",
+    "selected_drugs": [
+      {
+        "drug_name": "BMS777607",
+        "full_key": "T cells CD8+_BMS777607",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "MGCD265",
+        "full_key": "T cells CD8+_MGCD265",
+        "score": 5.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Crizotinib",
+        "full_key": "T cells CD8+_Crizotinib",
+        "score": 4.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD8+_Clemastine": {
+    "reasoning": "Clemastine is expected to dampen H1-linked calcium signaling and downstream activation programs in CD8+ T cells where H1 signaling is active. The transcriptional effect is likely weak to moderate, depending on activation state and histamine exposure. Chlorpheniramine is the closest proxy because it shares H1 inverse agonism and some antimuscarinic activity. Desloratadine is a narrower proxy for the H1 component. Both are better matches than structural neighbors without shared H1 activity, though neither is a validated CD8+ transcriptional match.",
+    "selected_drugs": [
+      {
+        "drug_name": "Chlorpheniramine",
+        "full_key": "T cells CD8+_Chlorpheniramine",
+        "score": 8.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Desloratadine",
+        "full_key": "T cells CD8+_Desloratadine",
+        "score": 7.0,
+        "rank": 2
+      }
+    ]
+  },
+  "T cells CD8+_Foretinib": {
+    "reasoning": "Foretinib is expected to suppress MET/TAM-family receptor signaling and downstream MAPK and PI3K–AKT programs where those receptors are active. The transcriptional impact is likely weak in resting CD8+ T cells and potentially moderate in activated, MET-expressing subsets. BMS777607 and MGCD265 are the best available proxies because both inhibit MET and AXL. Crizotinib captures the MET component but not the broader TAM profile. This overlap is more relevant to a cell-intrinsic CD8+ response than matching Foretinib’s antiangiogenic targets alone.",
+    "selected_drugs": [
+      {
+        "drug_name": "BMS777607",
+        "full_key": "T cells CD8+_BMS777607",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "MGCD265",
+        "full_key": "T cells CD8+_MGCD265",
+        "score": 7.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Crizotinib",
+        "full_key": "T cells CD8+_Crizotinib",
+        "score": 5.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD8+_Defactinib": {
+    "reasoning": "Defactinib inhibits FAK/PTK2 and PYK2/PTK2B, implicating adhesion, migration, immune-synapse signaling, and downstream MAPK/AKT programs in CD8+ T cells. Its expected direction is predominantly suppressive, with weak-to-moderate transcriptional effects depending on T-cell activation and adhesion conditions. CEP37440 is the strongest available proxy because its FAK inhibition directly overlaps this signaling module, making it more relevant than generic antiproliferative or structurally related kinase inhibitors. Confidence is tempered by incomplete matching of defactinib’s PYK2 activity, which may be particularly important in T cells, and the unspecified activation state of these CD8+ T cells.",
+    "selected_drugs": [
+      {
+        "drug_name": "CEP37440",
+        "full_key": "T cells CD8+_CEP37440",
+        "score": 8.0,
+        "rank": 1
+      }
+    ]
+  },
+  "T cells CD8+_GSK256066": {
+    "reasoning": "GSK256066 inhibits PDE4, elevating cAMP and activating PKA-dependent signaling. In CD8+ T cells, this is expected to suppress TCR-driven activation, proliferation, and inflammatory cytokine production, including IL-2 and IFN-γ. Transcriptional effects should be weak in resting cells and moderate in activated cells, with activation state unspecified here. Colforsin is the strongest available proxy because direct adenylyl cyclase activation converges on the same cAMP–PKA pathway and its inhibitory effects on CD8+ T-cell activation. MometasoneFuroate provides a broader phenotypic proxy through glucocorticoid-mediated suppression of inflammatory transcription and T-cell effector programs, although its direct transcriptional effects may be stronger. These selections prioritize pathway convergence and CD8+ immune suppression over scaffold similarity.",
+    "selected_drugs": [
+      {
+        "drug_name": "Colforsin",
+        "full_key": "T cells CD8+_Colforsin",
+        "score": 8.5,
+        "rank": 1
+      },
+      {
+        "drug_name": "MometasoneFuroate",
+        "full_key": "T cells CD8+_MometasoneFuroate",
+        "score": 6.0,
+        "rank": 2
+      }
+    ]
+  },
+  "T cells CD8+_Prednisolone": {
+    "reasoning": "Prednisolone activates the glucocorticoid receptor (GR), inducing GR-responsive genes while suppressing NF-κB/AP-1-linked inflammatory and effector programs in activated CD8+ T cells. The expected transcriptional impact is moderate to strong, depending on activation state and exposure. MometasoneFuroate is the best proxy because it shares GR agonism and can reproduce both arms of the response, unlike inhibitors that mimic only downstream immune suppression.",
+    "selected_drugs": [
+      {
+        "drug_name": "MometasoneFuroate",
+        "full_key": "T cells CD8+_MometasoneFuroate",
+        "score": 9.0,
+        "rank": 1
+      }
+    ]
+  },
+  "T cells CD8+_SLx2119": {
+    "reasoning": "SLx2119 selectively inhibits ROCK2, so its dominant effects in CD8+ T cells are expected to involve actomyosin remodeling, motility, and immune-synapse dynamics. The predicted direction is mainly suppressive for ROCK-dependent programs, with a weak-to-moderate transcriptional effect that depends on activation state. Atorvastatin is the closest pathway proxy because it can limit mevalonate-dependent Rho prenylation and thereby dampen Rho–ROCK signaling, although it also affects other prenylated proteins. Idelalisib is a complementary proxy: PI3Kδ inhibition can dampen activation and migration programs in activated CD8+ T cells, but it does not directly inhibit ROCK2.",
+    "selected_drugs": [
+      {
+        "drug_name": "Atorvastatin",
+        "full_key": "T cells CD8+_Atorvastatin",
+        "score": 6.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Idelalisib",
+        "full_key": "T cells CD8+_Idelalisib",
+        "score": 5.0,
+        "rank": 2
+      }
+    ]
+  },
+  "T cells CD8+_RVX208": {
+    "reasoning": "RVX208 (apabetalone) preferentially inhibits BET bromodomain BD2, affecting chromatin-dependent transcription and generally suppressing inducible inflammatory and activation-associated programs. In T cells CD8+, expect weak-to-moderate transcriptional effects, with greater impact during activation. IBET151 is the strongest available proxy because it directly inhibits BET proteins and can suppress activation-associated cytokine and proliferation programs in CD8+ T cells, although its broader bromodomain inhibition may produce stronger effects. Sgccbp30 inhibits CBP/p300 bromodomains and provides a less direct proxy through reduced enhancer-dependent immune transcription. Its suitability rests on convergence on activation-linked chromatin regulation, with lower confidence because CD8-specific equivalence is less established. Both candidates have functional support beyond structural similarity.",
+    "selected_drugs": [
+      {
+        "drug_name": "IBET151",
+        "full_key": "T cells CD8+_IBET151",
+        "score": 9.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Sgccbp30",
+        "full_key": "T cells CD8+_Sgccbp30",
+        "score": 6.0,
+        "rank": 2
+      }
+    ]
+  },
+  "T cells CD8+_R428": {
+    "reasoning": "R428 (bemcentinib) inhibits AXL, potentially suppressing AXL-linked PI3K–AKT and MAPK survival/activation signaling. In isolated CD8+ T cells, its expected transcriptional impact is weak to moderate and activation-dependent because AXL expression and dependence can be limited. Enhanced CD8+ activity reported in tumors often involves effects on other cell populations, making that direction uncertain in a direct T-cell perturbation. BMS777607 and MGCD265 provide the closest available AXL-inhibiting proxies, with additional kinase activity that reduces specificity. Crizotinib offers a lower-confidence AXL-active alternative. Their shared proximal mechanism supports selection over generic cytotoxic or downstream signaling inhibitors, although direct CD8+ transcriptional equivalence remains uncertain.",
+    "selected_drugs": [
+      {
+        "drug_name": "BMS777607",
+        "full_key": "T cells CD8+_BMS777607",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "MGCD265",
+        "full_key": "T cells CD8+_MGCD265",
+        "score": 6.5,
+        "rank": 2
+      },
+      {
+        "drug_name": "Crizotinib",
+        "full_key": "T cells CD8+_Crizotinib",
+        "score": 5.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD8+_Palbociclib": {
+    "reasoning": "Palbociclib inhibits CDK4/6–RB–E2F signaling, suppressing G1/S progression and proliferation-associated transcription in cycling CD8+ T cells. Expected transcriptional impact is moderate in activated, proliferating cells and weak in resting cells, with activation state unspecified here. The purine-based CDK inhibitor 59Isopropyl8methyl2morpholino9Hpurin6ylpyrimidin2amine offers the closest available cell-cycle mechanism, although its CDK selectivity introduces uncertainty. BMS265246 inhibits CDK1/2 and should reproduce suppression of proliferation programs, with broader cell-cycle arrest. PD0325901 suppresses MEK–ERK-dependent activation and cell-cycle entry in stimulated CD8+ T cells, providing a lower-confidence proxy for the antiproliferative transcriptional state. These selections prioritize mechanisms relevant to CD8+ T-cell proliferation over scaffold similarity.",
+    "selected_drugs": [
+      {
+        "drug_name": "59Isopropyl8methyl2morpholino9Hpurin6ylpyrimidin2amine",
+        "full_key": "T cells CD8+_59Isopropyl8methyl2morpholino9Hpurin6ylpyrimidin2amine",
+        "score": 7.5,
+        "rank": 1
+      },
+      {
+        "drug_name": "BMS265246",
+        "full_key": "T cells CD8+_BMS265246",
+        "score": 6.5,
+        "rank": 2
+      },
+      {
+        "drug_name": "PD0325901",
+        "full_key": "T cells CD8+_PD0325901",
+        "score": 5.5,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD8+_Sunitinib": {
+    "reasoning": "Sunitinib is expected to mainly suppress growth and activation programs, with a weak direct transcriptional effect in resting CD8+ T cells and potentially moderate suppression of activation-linked proliferation in stimulated cells. Its canonical VEGFR/PDGFR targets are not major drivers of resting CD8+ T cells. Midostaurin combines overlapping KIT/FLT3 inhibition with PKC inhibition, which can dampen T-cell receptor signaling. Trametinib is a pathway-level proxy for reduced ERK-dependent activation in stimulated CD8+ T cells. Dovitinib shares VEGFR/PDGFR/KIT inhibition, but that overlap is less informative for a direct CD8+ T-cell response.",
+    "selected_drugs": [
+      {
+        "drug_name": "Midostaurin",
+        "full_key": "T cells CD8+_Midostaurin",
+        "score": 6.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Trametinib",
+        "full_key": "T cells CD8+_Trametinib",
+        "score": 5.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Dovitinib",
+        "full_key": "T cells CD8+_Dovitinib",
+        "score": 4.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD8+_Tipifarnib": {
+    "reasoning": "Tipifarnib blocks protein farnesylation. In activated CD8+ T cells, this is expected to dampen the HRAS contribution to TCR–ERK signaling and RHEB–mTORC1-dependent growth, with a moderate transcriptional effect during activation and a weaker effect at rest. Atorvastatin is the closest pathway-level proxy because it reduces the supply of prenylation substrates, although it also affects geranylgeranylation and sterol synthesis. TLHRAS26 is a plausible but less validated proxy for the HRAS branch. Trametinib captures suppression of ERK-dependent activation genes but not the broader effects of farnesyltransferase inhibition.",
+    "selected_drugs": [
+      {
+        "drug_name": "Atorvastatin",
+        "full_key": "T cells CD8+_Atorvastatin",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "TLHRAS26",
+        "full_key": "T cells CD8+_TLHRAS26",
+        "score": 6.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Trametinib",
+        "full_key": "T cells CD8+_Trametinib",
+        "score": 5.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD8+_Saracatinib": {
+    "reasoning": "Saracatinib should suppress Src-family kinase signaling, including LCK/FYN-dependent T-cell receptor signaling, reducing downstream MAPK/AP-1 activation, cytokine production, and proliferation in CD8+ T cells. Expected transcriptional impact is moderate in activated cells and weaker in resting cells. Dovitinib offers a plausible proximal proxy through reported LCK inhibition, although its broader kinase activity makes the match exposure-dependent. Midostaurin can approximate suppression of T-cell activation through PKC and other kinase inhibition. PD0325901 reproduces the downstream MEK–ERK/AP-1 suppression relevant to activated CD8+ T cells, with narrower coverage of the target’s signaling effects. These choices prioritize T-cell activation circuitry over scaffold resemblance. Activation state, dose, and duration are unspecified, limiting confidence.",
+    "selected_drugs": [
+      {
+        "drug_name": "Dovitinib",
+        "full_key": "T cells CD8+_Dovitinib",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Midostaurin",
+        "full_key": "T cells CD8+_Midostaurin",
+        "score": 6.5,
+        "rank": 2
+      },
+      {
+        "drug_name": "PD0325901",
+        "full_key": "T cells CD8+_PD0325901",
+        "score": 6.5,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD8+_Tamatinib": {
+    "reasoning": "Tamatinib (R406) inhibits SYK and additional kinases, including LCK, predicting suppression of antigen-receptor signaling, downstream PI3K–AKT/MAPK activity, and activation-associated cytokine and proliferation programs. Expected transcriptional impact is weak in resting CD8+ T cells and moderate in activated cells. PRT062607 provides the closest SYK-target match, although conventional CD8+ T cells predominantly use ZAP70, limiting confidence in functional equivalence. Idelalisib inhibits leukocyte PI3Kδ downstream of TCR and costimulatory signaling, making it a plausible proxy for reduced CD8+ activation and expansion. Midostaurin offers broader kinase inhibition, including PKC-family activity, that can similarly suppress T-cell activation, with additional effects that reduce specificity. These candidates prioritize immune-signaling suppression in CD8+ T cells over scaffold resemblance.",
+    "selected_drugs": [
+      {
+        "drug_name": "PRT062607",
+        "full_key": "T cells CD8+_PRT062607",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Idelalisib",
+        "full_key": "T cells CD8+_Idelalisib",
+        "score": 6.5,
+        "rank": 2
+      },
+      {
+        "drug_name": "Midostaurin",
+        "full_key": "T cells CD8+_Midostaurin",
+        "score": 6.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T regulatory cells_CGP60474": {
+    "reasoning": "CGP60474 is expected to suppress CDK-dependent cell-cycle progression and RNA polymerase II elongation, producing a moderate-to-strong transcriptional shift in activated, proliferating T regulatory cells. BMS387032 is the best proxy because it captures both the CDK2-linked proliferation and CDK9-linked transcriptional effects. BMS265246 captures the CDK1/2-driven cell-cycle arrest but is less likely to reproduce the transcriptional elongation effect. In resting T regulatory cells, the cell-cycle component should be weaker.",
+    "selected_drugs": [
+      {
+        "drug_name": "BMS387032",
+        "full_key": "T regulatory cells_BMS387032",
+        "score": 9.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "BMS265246",
+        "full_key": "T regulatory cells_BMS265246",
+        "score": 8.0,
+        "rank": 2
+      }
+    ]
+  },
+  "T regulatory cells_Cabozantinib": {
+    "reasoning": "Cabozantinib inhibits MET, VEGFR2, AXL, and related kinases, so its dominant effects are expected to involve growth-factor signaling, angiogenesis-associated programs, migration, and survival. In T regulatory cells, the effect is likely mixed and moderate, with kinase-dependent changes in activation and trafficking rather than a direct cytotoxic signature. TIE2KinaseInhibitor is the closest pathway-level proxy through receptor tyrosine kinase signaling; Tivozanib and OSI930 add VEGFR/angiogenic kinase inhibition that could overlap with cabozantinib’s multi-kinase effects. These are more relevant than generic structural neighbors, though none captures its full MET/AXL profile in this cell context.",
+    "selected_drugs": [
+      {
+        "drug_name": "TIE2KinaseInhibitor",
+        "full_key": "T regulatory cells_TIE2KinaseInhibitor",
+        "score": 5.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Tivozanib",
+        "full_key": "T regulatory cells_Tivozanib",
+        "score": 4.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "OSI930",
+        "full_key": "T regulatory cells_OSI930",
+        "score": 3.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T regulatory cells_GSK1070916": {
+    "reasoning": "GSK1070916 inhibits Aurora B/C, disrupting chromosome segregation and cytokinesis, suppressing productive proliferation, and potentially inducing polyploidy and apoptosis. Expected transcriptional impact is moderate to strong in activated, cycling T regulatory cells and weaker in resting cells. MK5108 provides the closest available Aurora-family proxy through Aurora A inhibition, with convergence on mitotic disruption. GW843682X inhibits PLK1/3 and similarly perturbs mitotic progression. BMS265246 inhibits CDK1/2, aligning with suppression of cell-cycle progression and expansion in proliferating T regulatory cells. These candidates best reproduce the dominant cell-cycle perturbation, although their arrest states can differ from Aurora B inhibition. Confidence reflects the unspecified T-cell activation state and limited direct evidence for response matching in T regulatory cells.",
+    "selected_drugs": [
+      {
+        "drug_name": "MK5108",
+        "full_key": "T regulatory cells_MK5108",
+        "score": 8.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "GW843682X",
+        "full_key": "T regulatory cells_GW843682X",
+        "score": 7.5,
+        "rank": 2
+      },
+      {
+        "drug_name": "BMS265246",
+        "full_key": "T regulatory cells_BMS265246",
+        "score": 7.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T regulatory cells_GSK256066": {
+    "reasoning": "GSK256066 inhibits PDE4, raising intracellular cAMP and suppressing T-cell activation and inflammatory signaling. In T regulatory cells, this may support suppressive function and FOXP3-associated programs, with a moderate, activation-dependent transcriptional impact. Vardenafil is the closest available phosphodiesterase-family proxy, although it acts primarily through cGMP rather than cAMP. Trametinib may overlap through suppression of TCR-linked ERK signaling, though its effects on regulatory-cell programs can differ from PDE4 inhibition.",
+    "selected_drugs": [
+      {
+        "drug_name": "Vardenafil",
+        "full_key": "T regulatory cells_Vardenafil",
+        "score": 4.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Trametinib",
+        "full_key": "T regulatory cells_Trametinib",
+        "score": 3.0,
+        "rank": 2
+      }
+    ]
+  },
+  "T regulatory cells_Azacitidine": {
+    "reasoning": "Azacitidine produces a moderate-to-strong mixed perturbation centered on DNA hypomethylation, chromatin reprogramming, immune-regulatory transcription, and suppression of proliferative programs. In T regulatory cells, its epigenetic activity can alter FOXP3-associated regulatory states while higher exposure adds replication stress and cytotoxicity. Belinostat is the strongest proxy because HDAC inhibition directly affects chromatin accessibility and T-cell regulatory transcription. Pomalidomide is a suitable immune-context proxy through T-cell cytokine and activation-state modulation, while Methotrexate captures the antiproliferative and immunosuppressive component in T regulatory cells better than generic kinase inhibitors or unrelated cytotoxics.",
+    "selected_drugs": [
+      {
+        "drug_name": "Belinostat",
+        "full_key": "T regulatory cells_Belinostat",
+        "score": 8.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Pomalidomide",
+        "full_key": "T regulatory cells_Pomalidomide",
+        "score": 6.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Methotrexate",
+        "full_key": "T regulatory cells_Methotrexate",
+        "score": 6.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T regulatory cells_IN1451": {
+    "reasoning": "IN1451 (5-iodotubercidin) inhibits adenosine kinase, so it is expected to enhance adenosine signaling where extracellular adenosine can accumulate. This can restrain activation while supporting the suppressive function of T regulatory cells. The expected transcriptional impact is moderate but context-dependent: at higher exposures, replication stress and DNA damage can strongly suppress proliferation in activated, cycling Tregs. Methotrexate is the closest functional proxy because it can increase extracellular adenosine through a different mechanism and restrict proliferation. HYDROXYUREA and Topotecan are narrower proxies for the replication-stress and DNA-damage response in cycling Tregs, not for adenosine signaling.",
+    "selected_drugs": [
+      {
+        "drug_name": "Methotrexate",
+        "full_key": "T regulatory cells_Methotrexate",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "HYDROXYUREA",
+        "full_key": "T regulatory cells_HYDROXYUREA",
+        "score": 5.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Topotecan",
+        "full_key": "T regulatory cells_Topotecan",
+        "score": 4.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T regulatory cells_Sunitinib": {
+    "reasoning": "Sunitinib is expected to suppress VEGF–VEGFR2-dependent activation and proliferation programs in VEGFR2-positive T regulatory cells, with a moderate transcriptional effect in activated, VEGF-responsive cells and a weaker effect in resting cells. Tivozanib best isolates this context-relevant pathway, while OSI930 also inhibits VEGFR2 and shares sunitinib’s KIT activity, whose contribution in Tregs is less certain. Neither proxy is expected to reproduce indirect effects mediated by other cells in the tumor microenvironment.",
+    "selected_drugs": [
+      {
+        "drug_name": "Tivozanib",
+        "full_key": "T regulatory cells_Tivozanib",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "OSI930",
+        "full_key": "T regulatory cells_OSI930",
+        "score": 6.0,
+        "rank": 2
+      }
+    ]
+  },
+  "T regulatory cells_Vandetanib": {
+    "reasoning": "Vandetanib is expected to suppress VEGFR2-linked activation and proliferation programs, including downstream MEK–ERK signaling, in VEGFR2-positive Tregs. The predicted transcriptional impact is weak in resting Tregs and potentially moderate in activated, VEGF-exposed Tregs; EGFR or RET dependence should not be assumed. Tivozanib and OSI930 are the closest proxies because both inhibit VEGFR2. Trametinib is a lower-confidence proxy for downstream ERK suppression because it also blocks signaling driven by the T-cell receptor.",
+    "selected_drugs": [
+      {
+        "drug_name": "Tivozanib",
+        "full_key": "T regulatory cells_Tivozanib",
+        "score": 8.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "OSI930",
+        "full_key": "T regulatory cells_OSI930",
+        "score": 7.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Trametinib",
+        "full_key": "T regulatory cells_Trametinib",
+        "score": 5.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T regulatory cells_Isoniazid": {
+    "reasoning": "Isoniazid’s canonical antibacterial activity requires mycobacterial activation, so its expected direct transcriptional impact in T regulatory cells is weak, with possible exposure-dependent metabolic/redox stress and secondary suppression of proliferation. HYDROXYUREA is a low-confidence functional proxy through nucleotide depletion and replication stress, which can suppress expansion of activated, proliferating T regulatory cells. This overlap is most plausible in activated Tregs, although HYDROXYUREA would likely produce stronger cell-cycle effects. The selection rests on this conditional perturbational overlap, with limited direct evidence for an isoniazid-induced Treg signature.",
+    "selected_drugs": [
+      {
+        "drug_name": "HYDROXYUREA",
+        "full_key": "T regulatory cells_HYDROXYUREA",
+        "score": 3.0,
+        "rank": 1
+      }
+    ]
+  },
+  "T cells CD4+_Defactinib": {
+    "reasoning": "Defactinib inhibits FAK and PYK2, so its dominant effect is expected to be suppression of integrin-dependent adhesion and migration, with some dampening of TCR-linked activation. The transcriptional impact is likely weak in resting CD4+ T cells and moderate in activated cells. CEP37440 is the closest direct proxy through FAK inhibition, though it may not reproduce the PYK2 component. Dasatinib can mimic reduced activation through LCK/FYN inhibition but may suppress TCR signaling more strongly. Idelalisib provides a complementary proxy through PI3Kδ-dependent activation and trafficking in CD4+ T cells.",
+    "selected_drugs": [
+      {
+        "drug_name": "CEP37440",
+        "full_key": "T cells CD4+_CEP37440",
+        "score": 8.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Dasatinib",
+        "full_key": "T cells CD4+_Dasatinib",
+        "score": 6.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Idelalisib",
+        "full_key": "T cells CD4+_Idelalisib",
+        "score": 5.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD4+_Foretinib": {
+    "reasoning": "Foretinib is expected to suppress receptor-kinase signaling, with a weak transcriptional effect in resting CD4+ T cells and a potentially moderate effect on activation and migration programs in subsets that express MET. Its antiangiogenic VEGFR/TIE2 activity is less likely to dominate a direct T-cell response. MGCD265 and BMS777607 preserve MET/AXL inhibition, making them the closest mechanistic proxies; Crizotinib provides a narrower MET-centered match. These are more plausible proxies for a context-dependent signaling response than generic cytotoxic drugs.",
+    "selected_drugs": [
+      {
+        "drug_name": "MGCD265",
+        "full_key": "T cells CD4+_MGCD265",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "BMS777607",
+        "full_key": "T cells CD4+_BMS777607",
+        "score": 6.5,
+        "rank": 2
+      },
+      {
+        "drug_name": "Crizotinib",
+        "full_key": "T cells CD4+_Crizotinib",
+        "score": 5.5,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD4+_GSK1070916": {
+    "reasoning": "Aurora B/C inhibition disrupts chromosome segregation and cytokinesis. In activated, proliferating CD4+ T cells, this should suppress productive cell division and increase mitotic stress, with a moderate-to-strong transcriptional impact; quiescent CD4+ T cells should show a weaker response. PF03814735 is the closest proxy because it also inhibits Aurora B. MK5108 (Aurora A) and GW843682X (PLK inhibition) should reproduce parts of the mitotic stress response in cycling CD4+ T cells, but are less likely to reproduce Aurora B–driven cytokinesis failure and polyploidy.",
+    "selected_drugs": [
+      {
+        "drug_name": "PF03814735",
+        "full_key": "T cells CD4+_PF03814735",
+        "score": 9.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "MK5108",
+        "full_key": "T cells CD4+_MK5108",
+        "score": 7.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "GW843682X",
+        "full_key": "T cells CD4+_GW843682X",
+        "score": 6.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD4+_SLx2119": {
+    "reasoning": "SLx2119 (belumosudil) inhibits ROCK2. In activated CD4+ T cells, it is expected to have a moderate transcriptional impact, suppressing STAT3-linked Th17 programs (including IL-17 and IL-21) while favoring STAT5-linked regulatory programs. The impact is likely weaker in resting cells. Atorvastatin is the closest pathway proxy because it can reduce RhoA prenylation upstream of ROCK and dampen Th17 responses, although it is not ROCK2-selective. Ruxolitinib provides a partial proxy by suppressing cytokine-driven STAT3 signaling, but its broader JAK inhibition can also blunt STAT5 signaling.",
+    "selected_drugs": [
+      {
+        "drug_name": "Atorvastatin",
+        "full_key": "T cells CD4+_Atorvastatin",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Ruxolitinib",
+        "full_key": "T cells CD4+_Ruxolitinib",
+        "score": 5.0,
+        "rank": 2
+      }
+    ]
+  },
+  "T cells CD4+_Tipifarnib": {
+    "reasoning": "Tipifarnib blocks protein farnesylation and is expected to dampen activation-linked ERK and growth signaling in CD4+ T cells, with a moderate transcriptional effect in activated cells and a weaker effect in resting cells. Atorvastatin and PitavastatinCalcium reduce the supply of prenylation precursors and can suppress CD4+ T-cell activation and proliferation, although they also affect geranylgeranylation. Trametinib captures the downstream MEK–ERK component of the activation response without reproducing the broader effects of farnesyltransferase inhibition.",
+    "selected_drugs": [
+      {
+        "drug_name": "Atorvastatin",
+        "full_key": "T cells CD4+_Atorvastatin",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "PitavastatinCalcium",
+        "full_key": "T cells CD4+_PitavastatinCalcium",
+        "score": 6.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Trametinib",
+        "full_key": "T cells CD4+_Trametinib",
+        "score": 5.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD8+_Vorinostat": {
+    "reasoning": "Vorinostat is expected to produce a moderate-to-strong, mixed transcriptional response in CD8+ T cells: increased histone acetylation, activation-state-dependent changes in effector gene expression, and reduced proliferation in cycling cells. Belinostat is the strongest proxy because its broad HDAC inhibition best matches the chromatin and transcriptional effects. Ricolinostat is a partial proxy: its HDAC6 bias makes it more likely to reproduce changes in CD8+ T-cell activation and cytotoxic function than the full chromatin response.",
+    "selected_drugs": [
+      {
+        "drug_name": "Belinostat",
+        "full_key": "T cells CD8+_Belinostat",
+        "score": 9.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Ricolinostat",
+        "full_key": "T cells CD8+_Ricolinostat",
+        "score": 6.0,
+        "rank": 2
+      }
+    ]
+  },
+  "T cells CD8+_Vandetanib": {
+    "reasoning": "Vandetanib is expected to suppress VEGFR2-linked signaling, with a weak transcriptional effect in resting CD8+ T cells and a potentially moderate effect in activated, VEGF-exposed cells, where VEGFR2 blockade may relieve VEGF-mediated suppression of effector programs. Tivozanib is the cleanest proxy for this VEGFR effect; Dovitinib shares VEGFR blockade but adds broader kinase activity. Lapatinib covers the EGFR arm, but is a lower-confidence proxy because EGFR signaling is not typically a dominant driver in CD8+ T cells.",
+    "selected_drugs": [
+      {
+        "drug_name": "Tivozanib",
+        "full_key": "T cells CD8+_Tivozanib",
+        "score": 7.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Dovitinib",
+        "full_key": "T cells CD8+_Dovitinib",
+        "score": 6.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "Lapatinib",
+        "full_key": "T cells CD8+_Lapatinib",
+        "score": 4.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD8+_GSK1070916": {
+    "reasoning": "GSK1070916 inhibits Aurora B/C, suppressing chromosome segregation and cytokinesis and potentially increasing cell-cycle stress and apoptotic signaling. The expected transcriptional impact is moderate to strong in activated, proliferating CD8+ T cells but weak in resting cells. PF03814735 and GW843682X both inhibit Aurora B and are the closest proxies for mitotic failure in dividing CD8+ T cells, though their additional Aurora A activity may alter the response. MK5108 is a weaker proxy: it disrupts mitosis through Aurora A but does not directly reproduce Aurora B–dependent cytokinesis failure.",
+    "selected_drugs": [
+      {
+        "drug_name": "PF03814735",
+        "full_key": "T cells CD8+_PF03814735",
+        "score": 8.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "GW843682X",
+        "full_key": "T cells CD8+_GW843682X",
+        "score": 8.0,
+        "rank": 2
+      },
+      {
+        "drug_name": "MK5108",
+        "full_key": "T cells CD8+_MK5108",
+        "score": 5.0,
+        "rank": 3
+      }
+    ]
+  },
+  "T cells CD8+_Isoniazid": {
+    "reasoning": "Isoniazid’s primary antibacterial mechanism has no counterpart in CD8+ T cells. Its direct transcriptional effect is therefore expected to be weak, with possible induction of metabolic or oxidative stress responses from interference with pyridoxal phosphate–dependent metabolism. Disulfiram is the closest available proxy for that stress component because it can perturb thiol and redox homeostasis in T cells. It does not reproduce isoniazid’s mechanism and may induce a substantially stronger response.",
+    "selected_drugs": [
+      {
+        "drug_name": "Disulfiram",
+        "full_key": "T cells CD8+_Disulfiram",
+        "score": 3.0,
+        "rank": 1
+      }
+    ]
+  },
+  "T cells CD8+_Nilotinib": {
+    "reasoning": "In CD8+ T cells, nilotinib is expected to dampen ABL-linked T-cell receptor signaling and downstream activation and proliferation programs. The transcriptional effect is likely weak in resting cells and moderate in activated cells, which lack the BCR–ABL dependency that drives the response in leukemia. Imatinib is the best available proxy because shared ABL inhibition is more relevant to CD8+ T-cell signaling than structural similarity or overlap at KIT and PDGFR.",
+    "selected_drugs": [
+      {
+        "drug_name": "Imatinib",
+        "full_key": "T cells CD8+_Imatinib",
+        "score": 8.0,
+        "rank": 1
+      }
+    ]
+  },
+  "T cells CD8+_Scriptaid": {
+    "reasoning": "Scriptaid inhibits zinc-dependent HDACs, increasing histone acetylation and producing a mixed transcriptional response in CD8+ T cells: some activation and effector genes may increase while others decrease, and proliferation programs may be suppressed in cycling cells. The expected impact is moderate to strong, depending on dose and activation state. Belinostat is the closest proxy because its broad HDAC inhibition should reproduce more of this chromatin response than a narrower inhibitor. Ricolinostat is a partial proxy: it can modulate CD8+ T-cell activation through HDAC inhibition, but its preference for HDAC6 makes it less likely to reproduce the full histone-driven response.",
+    "selected_drugs": [
+      {
+        "drug_name": "Belinostat",
+        "full_key": "T cells CD8+_Belinostat",
+        "score": 9.0,
+        "rank": 1
+      },
+      {
+        "drug_name": "Ricolinostat",
+        "full_key": "T cells CD8+_Ricolinostat",
+        "score": 6.0,
+        "rank": 2
+      }
+    ]
+  }
+}

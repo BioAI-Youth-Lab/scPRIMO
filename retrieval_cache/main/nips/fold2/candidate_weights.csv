@@ -1,0 +1,195 @@
+query_key,candidate,rank,cached_score,score_source,confidence_used,train_stats_available,unnormalised_weight,weight_mode,independent_consistency_score,final_normalised_weight
+NK cells_Imatinib,Nilotinib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+NK cells_Imatinib,Dasatinib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+NK cells_Imatinib,Bosutinib,3,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+NK cells_Pomalidomide,IBET151,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+NK cells_ABT199GDC0199,ABT737,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+NK cells_Nefazodone,Clomipramine,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_Nefazodone,Buspirone,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_TIE2KinaseInhibitor,Cabozantinib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_TIE2KinaseInhibitor,Foretinib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_GSK256066,Colforsin,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_GSK256066,Riociguat,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_TLHRAS26,Tipifarnib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_TLHRAS26,Selumetinib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_Trametinib,PD0325901,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+NK cells_Trametinib,Selumetinib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+NK cells_Trametinib,AZD8330,3,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+NK cells_GanetespibSTA9090,AT13387,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+NK cells_PF04691502,Dactolisib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_PF04691502,Idelalisib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_MubritinibTAK165,Lapatinib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_MubritinibTAK165,Canertinib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_Tamatinib,PRT062607,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_Tamatinib,Dasatinib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_Saracatinib,Dasatinib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_Saracatinib,Bosutinib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_Penfluridol,Amiodarone,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+NK cells_Penfluridol,Clomipramine,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+NK cells_Penfluridol,Buspirone,3,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+NK cells_Quizartinib,Midostaurin,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+NK cells_Quizartinib,Sunitinib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+NK cells_Quizartinib,Dovitinib,3,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+NK cells_BMS265246,BMS387032,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_BMS265246,Palbociclib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_CHIR99021,LY2090314,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+NK cells_Vardenafil,Riociguat,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+NK cells_MometasoneFuroate,Prednisolone,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+NK cells_GO6976,Midostaurin,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+NK cells_ProscillaridinAProscillaridinA,Amiodarone,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_ProscillaridinAProscillaridinA,Doxorubicin,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_Vanoxerine,Clomipramine,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+NK cells_Vanoxerine,Protriptyline,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+NK cells_Vanoxerine,Amiodarone,3,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+NK cells_Clemastine,Chlorpheniramine,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_Clemastine,Desloratadine,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_BMS536924,Ceritinib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_BMS536924,Dactolisib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_Lamivudine,Decitabine,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_Lamivudine,Methotrexate,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_HYDROXYUREA,Methotrexate,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+NK cells_HYDROXYUREA,Topotecan,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+NK cells_HYDROXYUREA,Doxorubicin,3,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+NK cells_Azacitidine,Decitabine,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_Azacitidine,Vorinostat,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_LDN193189,K02288,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_LDN193189,SB525334,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_RN486,AVL292,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+NK cells_RN486,Dasatinib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_BMS265246,BMS387032,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_BMS265246,Palbociclib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_Trametinib,PD0325901,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD4+_Trametinib,Selumetinib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD4+_Trametinib,AZD8330,3,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD4+_ProscillaridinAProscillaridinA,Doxorubicin,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_ProscillaridinAProscillaridinA,Topotecan,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_LDN193189,K02288,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_LDN193189,SB525334,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_Lamivudine,Decitabine,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+T cells CD4+_RN486,AVL292,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_RN486,Dasatinib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_MometasoneFuroate,Prednisolone,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+T cells CD4+_Vanoxerine,Clomipramine,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_Vanoxerine,Amiodarone,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_Vardenafil,Riociguat,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_Vardenafil,Colforsin,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_GSK256066,Colforsin,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+T cells CD4+_HYDROXYUREA,Methotrexate,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_HYDROXYUREA,Topotecan,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_Nefazodone,Clomipramine,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_Nefazodone,Buspirone,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_GO6976,Midostaurin,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_GO6976,TPCA1,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_TLHRAS26,Chlorpheniramine,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD4+_TLHRAS26,Desloratadine,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD4+_TLHRAS26,Selumetinib,3,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD4+_Pomalidomide,IBET151,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD4+_Pomalidomide,Ricolinostat,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD4+_Pomalidomide,MLN2238,3,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD4+_Quizartinib,Midostaurin,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_Quizartinib,Sunitinib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_Clemastine,Chlorpheniramine,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_Clemastine,Desloratadine,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_Tamatinib,BAY613606,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_Tamatinib,PRT062607,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_BMS536924,Dactolisib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_BMS536924,AT7867,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_CHIR99021,LY2090314,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+T cells CD4+_GanetespibSTA9090,AT13387,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+T cells CD4+_MubritinibTAK165,Canertinib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_MubritinibTAK165,Lapatinib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_Saracatinib,Dasatinib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_Saracatinib,Bosutinib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_Penfluridol,Clomipramine,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_Penfluridol,Amiodarone,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_PF04691502,Dactolisib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_PF04691502,Idelalisib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_Imatinib,Dasatinib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD4+_Imatinib,Nilotinib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD4+_Imatinib,Bosutinib,3,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD4+_ABT199GDC0199,ABT737,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+T cells CD4+_Azacitidine,Decitabine,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_Azacitidine,Vorinostat,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD4+_TIE2KinaseInhibitor,Cabozantinib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD4+_TIE2KinaseInhibitor,Foretinib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD4+_TIE2KinaseInhibitor,Sunitinib,3,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T regulatory cells_TIE2KinaseInhibitor,Sunitinib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T regulatory cells_TIE2KinaseInhibitor,Tivozanib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T regulatory cells_TIE2KinaseInhibitor,Cabozantinib,3,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T regulatory cells_LDN193189,SB525334,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+T regulatory cells_Azacitidine,Belinostat,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+T regulatory cells_HYDROXYUREA,Methotrexate,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T regulatory cells_HYDROXYUREA,Topotecan,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T regulatory cells_GSK256066,Riociguat,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T regulatory cells_GSK256066,Linagliptin,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T regulatory cells_ABT199GDC0199,RG7112,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T regulatory cells_ABT199GDC0199,OprozomibONX0912,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T regulatory cells_Trametinib,Dabrafenib,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+T regulatory cells_Vardenafil,Riociguat,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+T regulatory cells_Pomalidomide,OprozomibONX0912,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T regulatory cells_Pomalidomide,Methotrexate,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T regulatory cells_BMS265246,BMS387032,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T regulatory cells_BMS265246,CGP60474,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T regulatory cells_RN486,Masitinib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T regulatory cells_RN486,Sunitinib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_Penfluridol,Clomipramine,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD8+_Penfluridol,Amiodarone,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD8+_Penfluridol,Buspirone,3,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD8+_CHIR99021,PorcnInhibitorIII,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_CHIR99021,Palbociclib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_GSK256066,Colforsin,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+T cells CD8+_Clemastine,Chlorpheniramine,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_Clemastine,Desloratadine,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_Azacitidine,Decitabine,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+T cells CD8+_TIE2KinaseInhibitor,Cabozantinib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_TIE2KinaseInhibitor,Foretinib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_Lamivudine,Decitabine,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+T cells CD8+_Vardenafil,Riociguat,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+T cells CD8+_Nefazodone,Clomipramine,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_Nefazodone,Protriptyline,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_BMS536924,Dactolisib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_BMS536924,Idelalisib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_Saracatinib,Bosutinib,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+T cells CD8+_Vanoxerine,Clomipramine,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_Vanoxerine,Protriptyline,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_MometasoneFuroate,Prednisolone,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+T cells CD8+_HYDROXYUREA,Methotrexate,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_HYDROXYUREA,Topotecan,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_RN486,AVL292,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+T cells CD8+_Tamatinib,PRT062607,1,,implicit_unit_weight,1.0,True,1.0,linear,,1.0
+T cells CD8+_Trametinib,PD0325901,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD8+_Trametinib,AZD8330,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD8+_Trametinib,Selumetinib,3,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD8+_BMS265246,Palbociclib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_BMS265246,GSK1070916,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_Pomalidomide,Ruxolitinib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD8+_Pomalidomide,Prednisolone,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD8+_Pomalidomide,IBET151,3,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD8+_MubritinibTAK165,Lapatinib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_MubritinibTAK165,Canertinib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_LDN193189,K02288,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_LDN193189,SB525334,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_Quizartinib,Midostaurin,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_Quizartinib,Sunitinib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_TLHRAS26,Tipifarnib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_TLHRAS26,Selumetinib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_ABT199GDC0199,CGM097,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_ABT199GDC0199,RG7112,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+T cells CD8+_Imatinib,Nilotinib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD8+_Imatinib,Masitinib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+T cells CD8+_Imatinib,Bosutinib,3,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+B cells_CHIR99021,Idelalisib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+B cells_CHIR99021,PorcnInhibitorIII,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+B cells_LDN193189,PorcnInhibitorIII,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+B cells_LDN193189,ODemethylatedAdapalene,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+B cells_Penfluridol,Dactolisib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+B cells_Penfluridol,Belinostat,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.5
+Myeloid cells_CHIR99021,PorcnInhibitorIII,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+Myeloid cells_CHIR99021,Dactolisib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+Myeloid cells_CHIR99021,Idelalisib,3,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+Myeloid cells_LDN193189,ODemethylatedAdapalene,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+Myeloid cells_LDN193189,Belinostat,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+Myeloid cells_LDN193189,PorcnInhibitorIII,3,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+Myeloid cells_Penfluridol,Dactolisib,1,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+Myeloid cells_Penfluridol,Idelalisib,2,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333
+Myeloid cells_Penfluridol,Palbociclib,3,,implicit_unit_weight,1.0,True,1.0,linear,,0.3333333333333333

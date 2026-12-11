@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "dataset": "nips",
+  "fold": 1,
+  "variant": "named",
+  "retrieval_prompts": [
+    "prompts/llm_drug_select_prompt.txt"
+  ],
+  "n_conditions": 94,
+  "n_candidate_rows": 235,
+  "selection_uses_held_out_expression": false,
+  "selection_metric": null,
+  "selection_rule": null,
+  "source_experiment": "retrieval_original_minimal_gpt62sol",
+  "source_run": "original_minimal_gpt62sol_split1",
+  "checkpoint": "validation best",
+  "prediction_seed": 2025,
+  "library_source": "train",
+  "stochastic_decode": true,
+  "weight_mode": "linear",
+  "max_cells_per_chunk": null,
+  "score_gene_set": "benchmark top 50 DEGs",
+  "doses_pooled": true,
+  "archived_evaluation_means": {
+    "r2_deg": 0.7594670146361164,
+    "pr_delta": 0.5293837829314648,
+    "direction_accuracy": 0.6817021276595745
+  }
+}
