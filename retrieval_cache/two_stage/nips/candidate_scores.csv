@@ -1,0 +1,946 @@
+dataset,fold,query,candidate,confidence_A,confidence_B,consistency,refined_score
+nips,1,B cells_Idelalisib,Dactolisib,9.0,9.0,1.0,9.0
+nips,1,B cells_Idelalisib,Palbociclib,4.0,5.0,1.0,4.0
+nips,1,B cells_Linagliptin,R428,3.0,,0.0,0.0
+nips,1,B cells_Linagliptin,CHIR99021,2.0,,0.5,1.0
+nips,1,B cells_Linagliptin,Dactolisib,,2.0,0.5,0.0
+nips,1,B cells_ODemethylatedAdapalene,Belinostat,5.0,4.0,1.0,5.0
+nips,1,B cells_ODemethylatedAdapalene,Palbociclib,4.0,3.0,1.0,4.0
+nips,1,Myeloid cells_Idelalisib,Dactolisib,8.0,8.0,1.0,8.0
+nips,1,Myeloid cells_Idelalisib,R428,5.0,5.0,1.0,5.0
+nips,1,Myeloid cells_Linagliptin,CHIR99021,4.0,5.0,1.0,4.0
+nips,1,Myeloid cells_Linagliptin,Dactolisib,2.0,3.0,1.0,2.0
+nips,1,Myeloid cells_ODemethylatedAdapalene,Belinostat,6.0,6.0,1.0,6.0
+nips,1,Myeloid cells_ODemethylatedAdapalene,Palbociclib,4.0,4.0,1.0,4.0
+nips,1,NK cells_AT13387,GanetespibSTA9090,9.5,9.5,1.0,9.5
+nips,1,NK cells_AT13387,Ruxolitinib,5.0,,0.5,2.5
+nips,1,NK cells_AT13387,Ricolinostat,,6.5,0.5,0.0
+nips,1,NK cells_AT13387,Dactolisib,,5.5,0.5,0.0
+nips,1,NK cells_BAY872243,Quizartinib,8.0,,0.0,0.0
+nips,1,NK cells_BAY872243,Sunitinib,5.0,,0.0,0.0
+nips,1,NK cells_BAY872243,Midostaurin,4.0,,0.0,0.0
+nips,1,NK cells_BAY872243,MubritinibTAK165,,9.0,0.5,0.0
+nips,1,NK cells_BAY872243,Perhexiline,,5.0,0.5,0.0
+nips,1,NK cells_BMS777607,Foretinib,8.0,8.0,1.0,8.0
+nips,1,NK cells_BMS777607,R428,7.0,6.0,1.0,7.0
+nips,1,NK cells_BMS777607,Crizotinib,6.0,,0.5,3.0
+nips,1,NK cells_BMS777607,MGCD265,,8.0,0.5,0.0
+nips,1,NK cells_Cabozantinib,Foretinib,9.0,8.0,1.0,9.0
+nips,1,NK cells_Cabozantinib,Sunitinib,8.0,,0.5,4.0
+nips,1,NK cells_Cabozantinib,Tivozanib,7.0,,0.5,3.5
+nips,1,NK cells_Cabozantinib,MGCD265,,7.0,0.5,0.0
+nips,1,NK cells_Cabozantinib,Crizotinib,,5.0,0.5,0.0
+nips,1,NK cells_Ceritinib,BMS536924,8.0,7.0,1.0,8.0
+nips,1,NK cells_Ceritinib,AT7867,7.0,,0.5,3.5
+nips,1,NK cells_Ceritinib,Crizotinib,6.0,5.0,0.0,0.0
+nips,1,NK cells_Ceritinib,PF04691502,,6.0,0.5,0.0
+nips,1,NK cells_Chlorpheniramine,Clomipramine,6.0,6.0,1.0,6.0
+nips,1,NK cells_Clemastine,Clomipramine,6.0,7.0,1.0,6.0
+nips,1,NK cells_Clemastine,Protriptyline,5.0,5.0,1.0,5.0
+nips,1,NK cells_Clemastine,Prednisolone,4.0,4.0,1.0,4.0
+nips,1,NK cells_Desloratadine,Clomipramine,6.0,4.0,1.0,6.0
+nips,1,NK cells_Desloratadine,Nefazodone,,3.0,0.0,0.0
+nips,1,NK cells_Desloratadine,Buspirone,,2.0,0.0,0.0
+nips,1,NK cells_Dovitinib,Sunitinib,8.0,8.0,1.0,8.0
+nips,1,NK cells_Dovitinib,Midostaurin,6.0,6.0,1.0,6.0
+nips,1,NK cells_Dovitinib,AZD4547,5.0,5.0,1.0,5.0
+nips,1,NK cells_FK866,Dactolisib,6.5,6.0,1.0,6.5
+nips,1,NK cells_FK866,MubritinibTAK165,6.0,7.0,1.0,6.0
+nips,1,NK cells_FK866,AT7867,5.5,,0.5,2.75
+nips,1,NK cells_FK866,Perhexiline,,4.0,0.5,0.0
+nips,1,NK cells_GW843682X,HMN214,8.0,8.0,1.0,8.0
+nips,1,NK cells_GW843682X,MK5108,7.0,7.0,1.0,7.0
+nips,1,NK cells_GW843682X,PF03814735,6.5,7.0,1.0,6.5
+nips,1,NK cells_IMD0354,IKKInhibitorVII,9.0,8.0,1.0,9.0
+nips,1,NK cells_IMD0354,TPCA1,8.5,9.0,1.0,8.5
+nips,1,NK cells_IMD0354,PRT062607,5.0,,0.5,2.5
+nips,1,NK cells_IMD0354,Prednisolone,,5.0,0.5,0.0
+nips,1,NK cells_Idelalisib,PF04691502,8.0,8.0,1.0,8.0
+nips,1,NK cells_Idelalisib,Dactolisib,7.5,7.5,1.0,7.5
+nips,1,NK cells_Idelalisib,TGX221,5.0,5.5,1.0,5.0
+nips,1,NK cells_Isoniazid,Disulfiram,3.0,1.5,1.0,3.0
+nips,1,NK cells_Isoniazid,Atorvastatin,,2.0,0.0,0.0
+nips,1,NK cells_Lapatinib,Canertinib,8.0,8.0,1.0,8.0
+nips,1,NK cells_Lapatinib,Vandetanib,5.0,5.0,1.0,5.0
+nips,1,NK cells_Lapatinib,Selumetinib,,4.0,0.5,0.0
+nips,1,NK cells_Linagliptin,Alogliptin,9.0,9.0,1.0,9.0
+nips,1,NK cells_ODemethylatedAdapalene,ABT737,6.0,,0.0,0.0
+nips,1,NK cells_ODemethylatedAdapalene,Topotecan,5.0,,0.0,0.0
+nips,1,NK cells_ODemethylatedAdapalene,HYDROXYUREA,4.5,,0.0,0.0
+nips,1,NK cells_ODemethylatedAdapalene,Prednisolone,,5.0,0.5,0.0
+nips,1,NK cells_ODemethylatedAdapalene,MometasoneFuroate,,4.5,0.5,0.0
+nips,1,NK cells_ODemethylatedAdapalene,TPCA1,,4.0,0.5,0.0
+nips,1,NK cells_OSI930,Sunitinib,8.0,8.0,1.0,8.0
+nips,1,NK cells_OSI930,Masitinib,7.0,7.0,1.0,7.0
+nips,1,NK cells_OSI930,Imatinib,6.5,6.0,1.0,6.5
+nips,1,NK cells_PD0325901,Trametinib,9.5,9.7,1.0,9.5
+nips,1,NK cells_PD0325901,Selumetinib,9.5,9.6,1.0,9.5
+nips,1,NK cells_PD0325901,AZD8330,9.3,9.4,1.0,9.3
+nips,1,NK cells_PitavastatinCalcium,Atorvastatin,9.0,9.5,1.0,9.0
+nips,1,NK cells_PitavastatinCalcium,Tipifarnib,5.0,5.5,1.0,5.0
+nips,1,NK cells_RVX208,IBET151,9.0,9.0,1.0,9.0
+nips,1,NK cells_RVX208,IKKInhibitorVII,,5.0,0.5,0.0
+nips,1,NK cells_Raloxifene,IKKInhibitorVII,4.0,4.0,1.0,4.0
+nips,1,NK cells_Raloxifene,Prednisolone,3.0,3.0,1.0,3.0
+nips,1,NK cells_Resminostat,Belinostat,9.0,9.0,1.0,9.0
+nips,1,NK cells_Resminostat,Scriptaid,8.0,8.0,1.0,8.0
+nips,1,NK cells_Resminostat,Ricolinostat,6.0,6.0,1.0,6.0
+nips,1,NK cells_SCH58261,Prednisolone,4.0,,0.0,0.0
+nips,1,NK cells_SCH58261,Pomalidomide,3.0,,0.5,1.5
+nips,1,NK cells_SCH58261,AMD070hydrochloride,,3.0,0.0,0.0
+nips,1,NK cells_SCH58261,Ruxolitinib,,2.0,0.0,0.0
+nips,1,NK cells_Sgccbp30,Dasatinib,4.0,,0.5,2.0
+nips,1,NK cells_Sgccbp30,Ruxolitinib,3.0,5.0,1.0,3.0
+nips,1,NK cells_Sgccbp30,IBET151,,8.0,0.5,0.0
+nips,1,NK cells_TLHRAS26,Trametinib,7.0,6.5,1.0,7.0
+nips,1,NK cells_TLHRAS26,Selumetinib,6.5,6.0,1.0,6.5
+nips,1,NK cells_TLHRAS26,Tipifarnib,5.0,7.0,1.0,5.0
+nips,1,NK cells_Tacalcitol,Prednisolone,5.0,6.0,1.0,5.0
+nips,1,NK cells_Tacalcitol,MometasoneFuroate,4.0,5.5,1.0,4.0
+nips,1,NK cells_Tacalcitol,Ruxolitinib,,4.0,0.5,0.0
+nips,1,NK cells_Vorinostat,Belinostat,9.5,9.5,1.0,9.5
+nips,1,NK cells_Vorinostat,Scriptaid,9.0,8.5,1.0,9.0
+nips,1,NK cells_Vorinostat,Ricolinostat,6.5,6.0,1.0,6.5
+nips,1,T cells CD4+_AT13387,GanetespibSTA9090,9.5,9.5,1.0,9.5
+nips,1,T cells CD4+_AT13387,MLN2238,6.0,,0.5,3.0
+nips,1,T cells CD4+_AT13387,CEP18770Delanzomib,5.5,,0.5,2.75
+nips,1,T cells CD4+_AT13387,Belinostat,,5.5,0.5,0.0
+nips,1,T cells CD4+_BAY872243,MubritinibTAK165,8.0,9.0,1.0,8.0
+nips,1,T cells CD4+_BAY872243,Perhexiline,6.0,5.0,1.0,6.0
+nips,1,T cells CD4+_BMS777607,Foretinib,8.0,7.0,1.0,8.0
+nips,1,T cells CD4+_BMS777607,MGCD265,8.0,6.0,1.0,8.0
+nips,1,T cells CD4+_BMS777607,R428,6.0,5.0,1.0,6.0
+nips,1,T cells CD4+_Cabozantinib,Foretinib,8.0,8.0,1.0,8.0
+nips,1,T cells CD4+_Cabozantinib,MGCD265,7.0,7.0,1.0,7.0
+nips,1,T cells CD4+_Cabozantinib,Sunitinib,5.0,5.0,1.0,5.0
+nips,1,T cells CD4+_Ceritinib,Crizotinib,9.0,10.0,1.0,9.0
+nips,1,T cells CD4+_Ceritinib,Foretinib,5.0,6.0,0.0,0.0
+nips,1,T cells CD4+_Ceritinib,CEP37440,7.0,,0.5,3.5
+nips,1,T cells CD4+_Ceritinib,Dasatinib,,5.0,0.0,0.0
+nips,1,T cells CD4+_Chlorpheniramine,Clomipramine,5.0,6.0,1.0,5.0
+nips,1,T cells CD4+_Chlorpheniramine,Protriptyline,4.0,,0.5,2.0
+nips,1,T cells CD4+_Chlorpheniramine,MometasoneFuroate,3.0,,0.5,1.5
+nips,1,T cells CD4+_Chlorpheniramine,TPCA1,,4.0,0.5,0.0
+nips,1,T cells CD4+_Clemastine,Clomipramine,6.5,,0.5,3.25
+nips,1,T cells CD4+_Clemastine,GSK256066,5.5,,0.5,2.75
+nips,1,T cells CD4+_Clemastine,Prednisolone,5.0,,0.5,2.5
+nips,1,T cells CD4+_Clemastine,GO6976,,5.0,0.5,0.0
+nips,1,T cells CD4+_Clemastine,IKKInhibitorVII,,4.0,0.5,0.0
+nips,1,T cells CD4+_Desloratadine,Clomipramine,6.0,,0.5,3.0
+nips,1,T cells CD4+_Desloratadine,Protriptyline,5.0,,0.5,2.5
+nips,1,T cells CD4+_Desloratadine,GSK256066,4.0,6.0,1.0,4.0
+nips,1,T cells CD4+_Desloratadine,Prednisolone,,5.0,0.5,0.0
+nips,1,T cells CD4+_Desloratadine,MometasoneFuroate,,4.5,0.5,0.0
+nips,1,T cells CD4+_Dovitinib,Sunitinib,7.0,7.0,1.0,7.0
+nips,1,T cells CD4+_Dovitinib,Midostaurin,6.0,,0.5,3.0
+nips,1,T cells CD4+_Dovitinib,Dasatinib,5.0,,0.5,2.5
+nips,1,T cells CD4+_Dovitinib,AZD4547,,6.0,0.5,0.0
+nips,1,T cells CD4+_Dovitinib,Foretinib,,5.0,0.5,0.0
+nips,1,T cells CD4+_FK866,Dactolisib,5.0,6.0,1.0,5.0
+nips,1,T cells CD4+_FK866,Methotrexate,6.0,5.0,1.0,6.0
+nips,1,T cells CD4+_FK866,MubritinibTAK165,,7.0,0.5,0.0
+nips,1,T cells CD4+_GW843682X,HMN214,9.0,8.0,1.0,9.0
+nips,1,T cells CD4+_GW843682X,PF03814735,8.0,,0.5,4.0
+nips,1,T cells CD4+_GW843682X,MK5108,7.0,7.0,1.0,7.0
+nips,1,T cells CD4+_GW843682X,GSK1070916,,6.0,0.5,0.0
+nips,1,T cells CD4+_IMD0354,TPCA1,9.0,9.0,1.0,9.0
+nips,1,T cells CD4+_IMD0354,IKKInhibitorVII,8.5,9.0,1.0,8.5
+nips,1,T cells CD4+_IMD0354,Dasatinib,6.0,,0.5,3.0
+nips,1,T cells CD4+_IMD0354,Prednisolone,,7.0,0.5,0.0
+nips,1,T cells CD4+_Idelalisib,PF04691502,8.0,8.0,1.0,8.0
+nips,1,T cells CD4+_Idelalisib,Dactolisib,8.0,8.0,1.0,8.0
+nips,1,T cells CD4+_Idelalisib,AT7867,7.0,,0.5,3.5
+nips,1,T cells CD4+_Idelalisib,59Isopropyl8methyl2morpholino9Hpurin6ylpyrimidin2amine,,7.5,0.5,0.0
+nips,1,T cells CD4+_Isoniazid,Methotrexate,4.0,3.0,1.0,4.0
+nips,1,T cells CD4+_Isoniazid,Prednisolone,3.0,,0.0,0.0
+nips,1,T cells CD4+_Isoniazid,HYDROXYUREA,2.0,,0.5,1.0
+nips,1,T cells CD4+_Lapatinib,Canertinib,8.0,8.0,1.0,8.0
+nips,1,T cells CD4+_Lapatinib,Vandetanib,6.0,5.0,1.0,6.0
+nips,1,T cells CD4+_Lapatinib,Selumetinib,4.0,,0.5,2.0
+nips,1,T cells CD4+_Lapatinib,MubritinibTAK165,,6.0,0.5,0.0
+nips,1,T cells CD4+_Linagliptin,Alogliptin,9.0,9.0,1.0,9.0
+nips,1,T cells CD4+_ODemethylatedAdapalene,Prednisolone,7.0,6.0,1.0,7.0
+nips,1,T cells CD4+_ODemethylatedAdapalene,MometasoneFuroate,6.0,5.5,1.0,6.0
+nips,1,T cells CD4+_ODemethylatedAdapalene,Pomalidomide,4.0,,0.0,0.0
+nips,1,T cells CD4+_ODemethylatedAdapalene,Ruxolitinib,,4.5,0.5,0.0
+nips,1,T cells CD4+_OSI930,Sunitinib,7.0,7.0,1.0,7.0
+nips,1,T cells CD4+_OSI930,Masitinib,4.0,5.0,1.0,4.0
+nips,1,T cells CD4+_OSI930,Tivozanib,5.0,,0.5,2.5
+nips,1,T cells CD4+_OSI930,Imatinib,,4.0,0.5,0.0
+nips,1,T cells CD4+_OprozomibONX0912,CEP18770Delanzomib,9.5,9.5,1.0,9.5
+nips,1,T cells CD4+_OprozomibONX0912,MLN2238,9.4,9.4,1.0,9.4
+nips,1,T cells CD4+_PD0325901,Trametinib,9.7,9.8,1.0,9.7
+nips,1,T cells CD4+_PD0325901,Selumetinib,9.6,9.6,1.0,9.6
+nips,1,T cells CD4+_PD0325901,AZD8330,9.4,9.5,1.0,9.4
+nips,1,T cells CD4+_PitavastatinCalcium,Atorvastatin,9.5,9.5,1.0,9.5
+nips,1,T cells CD4+_PitavastatinCalcium,Tipifarnib,,5.5,0.5,0.0
+nips,1,T cells CD4+_RVX208,IBET151,9.0,9.0,1.0,9.0
+nips,1,T cells CD4+_RVX208,BMS387032,6.0,5.0,1.0,6.0
+nips,1,T cells CD4+_RVX208,TPCA1,5.0,,0.5,2.5
+nips,1,T cells CD4+_Raloxifene,Prednisolone,6.0,6.0,1.0,6.0
+nips,1,T cells CD4+_Raloxifene,MometasoneFuroate,5.0,5.0,1.0,5.0
+nips,1,T cells CD4+_Raloxifene,GLPG0634,4.0,,0.5,2.0
+nips,1,T cells CD4+_Raloxifene,Ruxolitinib,,4.0,0.5,0.0
+nips,1,T cells CD4+_Resminostat,Belinostat,9.5,9.5,1.0,9.5
+nips,1,T cells CD4+_Resminostat,Scriptaid,9.0,8.5,1.0,9.0
+nips,1,T cells CD4+_Resminostat,Ricolinostat,7.0,6.5,1.0,7.0
+nips,1,T cells CD4+_SCH58261,PRT062607,5.0,,0.0,0.0
+nips,1,T cells CD4+_SCH58261,GLPG0634,4.0,,0.0,0.0
+nips,1,T cells CD4+_SCH58261,Ruxolitinib,3.0,,0.0,0.0
+nips,1,T cells CD4+_SCH58261,Pomalidomide,,6.0,0.5,0.0
+nips,1,T cells CD4+_SCH58261,SB525334,,4.0,0.5,0.0
+nips,1,T cells CD4+_Sgccbp30,IBET151,8.0,8.0,1.0,8.0
+nips,1,T cells CD4+_Sgccbp30,IKKInhibitorVII,6.0,,0.5,3.0
+nips,1,T cells CD4+_Sgccbp30,Ruxolitinib,5.0,,0.5,2.5
+nips,1,T cells CD4+_Sgccbp30,Belinostat,,5.0,0.5,0.0
+nips,1,T cells CD4+_TLHRAS26,Dasatinib,4.0,5.0,1.0,4.0
+nips,1,T cells CD4+_TLHRAS26,PRT062607,3.0,,0.5,1.5
+nips,1,T cells CD4+_TLHRAS26,Prednisolone,2.0,2.0,1.0,2.0
+nips,1,T cells CD4+_TLHRAS26,ABT737,,3.0,0.5,0.0
+nips,1,T cells CD4+_Tacalcitol,Prednisolone,7.0,7.0,1.0,7.0
+nips,1,T cells CD4+_Tacalcitol,MometasoneFuroate,7.0,6.5,1.0,7.0
+nips,1,T cells CD4+_Tacalcitol,GSK256066,6.0,,0.5,3.0
+nips,1,T cells CD4+_Tacalcitol,Atorvastatin,,5.5,0.5,0.0
+nips,1,T cells CD4+_Vorinostat,Belinostat,9.5,9.5,1.0,9.5
+nips,1,T cells CD4+_Vorinostat,Scriptaid,9.0,9.0,1.0,9.0
+nips,1,T cells CD4+_Vorinostat,Ricolinostat,6.5,6.0,1.0,6.5
+nips,1,T cells CD8+_BAY872243,MubritinibTAK165,9.0,,0.5,4.5
+nips,1,T cells CD8+_BAY872243,Nefazodone,6.0,,0.5,3.0
+nips,1,T cells CD8+_BAY872243,PRT062607,,9.0,0.0,0.0
+nips,1,T cells CD8+_BAY872243,Bosutinib,,6.0,0.0,0.0
+nips,1,T cells CD8+_BMS777607,Foretinib,8.0,8.0,1.0,8.0
+nips,1,T cells CD8+_BMS777607,MGCD265,6.0,7.0,1.0,6.0
+nips,1,T cells CD8+_BMS777607,R428,7.0,,0.5,3.5
+nips,1,T cells CD8+_BMS777607,Crizotinib,,6.0,0.5,0.0
+nips,1,T cells CD8+_Cabozantinib,Foretinib,8.5,8.0,1.0,8.5
+nips,1,T cells CD8+_Cabozantinib,MGCD265,8.0,7.0,1.0,8.0
+nips,1,T cells CD8+_Cabozantinib,Sunitinib,6.5,,0.5,3.25
+nips,1,T cells CD8+_Cabozantinib,Crizotinib,,5.0,0.5,0.0
+nips,1,T cells CD8+_Ceritinib,BMS536924,7.0,7.0,1.0,7.0
+nips,1,T cells CD8+_Ceritinib,Dactolisib,6.0,,0.5,3.0
+nips,1,T cells CD8+_Ceritinib,Crizotinib,4.0,6.0,0.0,0.0
+nips,1,T cells CD8+_Ceritinib,AT7867,,5.0,0.5,0.0
+nips,1,T cells CD8+_Chlorpheniramine,Clomipramine,6.0,5.0,1.0,6.0
+nips,1,T cells CD8+_Chlorpheniramine,Protriptyline,5.0,,0.5,2.5
+nips,1,T cells CD8+_Clemastine,Clomipramine,7.0,6.0,1.0,7.0
+nips,1,T cells CD8+_Clemastine,Protriptyline,5.0,4.0,1.0,5.0
+nips,1,T cells CD8+_Clemastine,Amiodarone,4.0,3.0,1.0,4.0
+nips,1,T cells CD8+_Desloratadine,GSK256066,6.0,5.0,1.0,6.0
+nips,1,T cells CD8+_Desloratadine,Colforsin,5.0,,0.5,2.5
+nips,1,T cells CD8+_Desloratadine,Prednisolone,4.0,,0.5,2.0
+nips,1,T cells CD8+_Desloratadine,IKKInhibitorVII,,4.0,0.5,0.0
+nips,1,T cells CD8+_Dovitinib,Sunitinib,8.0,7.0,1.0,8.0
+nips,1,T cells CD8+_Dovitinib,Tivozanib,7.0,,0.5,3.5
+nips,1,T cells CD8+_Dovitinib,Foretinib,6.0,,0.5,3.0
+nips,1,T cells CD8+_Dovitinib,AZD4547,,6.0,0.5,0.0
+nips,1,T cells CD8+_Dovitinib,Selumetinib,,4.0,0.5,0.0
+nips,1,T cells CD8+_FK866,Dactolisib,7.0,7.0,1.0,7.0
+nips,1,T cells CD8+_FK866,MubritinibTAK165,6.0,6.0,1.0,6.0
+nips,1,T cells CD8+_FK866,Methotrexate,5.0,5.0,1.0,5.0
+nips,1,T cells CD8+_GW843682X,HMN214,8.0,8.5,1.0,8.0
+nips,1,T cells CD8+_GW843682X,GSK1070916,7.0,,0.5,3.5
+nips,1,T cells CD8+_GW843682X,MK5108,7.0,7.0,1.0,7.0
+nips,1,T cells CD8+_GW843682X,PF03814735,,7.5,0.5,0.0
+nips,1,T cells CD8+_Idelalisib,Dactolisib,8.0,8.0,1.0,8.0
+nips,1,T cells CD8+_Idelalisib,BX912,7.0,7.0,1.0,7.0
+nips,1,T cells CD8+_Idelalisib,TGX221,5.0,,0.0,0.0
+nips,1,T cells CD8+_Idelalisib,AT7867,,6.0,0.5,0.0
+nips,1,T cells CD8+_Isoniazid,Lamivudine,3.0,3.0,1.0,3.0
+nips,1,T cells CD8+_Isoniazid,Prednisolone,,2.0,0.0,0.0
+nips,1,T cells CD8+_Lapatinib,Canertinib,7.0,7.0,1.0,7.0
+nips,1,T cells CD8+_Lapatinib,Vandetanib,5.0,5.0,1.0,5.0
+nips,1,T cells CD8+_Lapatinib,Selumetinib,4.0,4.0,1.0,4.0
+nips,1,T cells CD8+_Linagliptin,Alogliptin,9.0,9.0,1.0,9.0
+nips,1,T cells CD8+_ODemethylatedAdapalene,Prednisolone,4.0,4.0,1.0,4.0
+nips,1,T cells CD8+_ODemethylatedAdapalene,GSK256066,3.0,,0.5,1.5
+nips,1,T cells CD8+_ODemethylatedAdapalene,MometasoneFuroate,,3.5,0.5,0.0
+nips,1,T cells CD8+_ODemethylatedAdapalene,IBET151,,3.0,0.5,0.0
+nips,1,T cells CD8+_OSI930,Sunitinib,7.0,7.0,1.0,7.0
+nips,1,T cells CD8+_OSI930,Masitinib,5.0,4.0,1.0,5.0
+nips,1,T cells CD8+_OSI930,Tivozanib,4.0,5.0,1.0,4.0
+nips,1,T cells CD8+_PD0325901,Trametinib,9.0,9.8,1.0,9.0
+nips,1,T cells CD8+_PD0325901,Selumetinib,9.0,9.3,1.0,9.0
+nips,1,T cells CD8+_PD0325901,AZD8330,8.0,9.5,1.0,8.0
+nips,1,T cells CD8+_RVX208,IBET151,9.0,9.0,1.0,9.0
+nips,1,T cells CD8+_SCH58261,Pomalidomide,6.0,6.0,1.0,6.0
+nips,1,T cells CD8+_SCH58261,SB525334,5.0,,0.5,2.5
+nips,1,T cells CD8+_SCH58261,AMD070hydrochloride,,3.0,0.0,0.0
+nips,1,T cells CD8+_Sgccbp30,IBET151,8.0,7.0,1.0,8.0
+nips,1,T cells CD8+_Sgccbp30,IKKInhibitorVII,5.0,,0.5,2.5
+nips,1,T cells CD8+_Sgccbp30,Belinostat,,4.0,0.5,0.0
+nips,1,T cells CD8+_Sgccbp30,Scriptaid,,3.0,0.5,0.0
+nips,1,T cells CD8+_TLHRAS26,Selumetinib,7.0,7.0,1.0,7.0
+nips,1,T cells CD8+_TLHRAS26,AZD8330,7.0,6.0,1.0,7.0
+nips,1,T cells CD8+_TLHRAS26,Tipifarnib,6.0,,0.5,3.0
+nips,1,T cells CD8+_TLHRAS26,Trametinib,,8.0,0.5,0.0
+nips,1,T cells CD8+_Tacalcitol,Prednisolone,7.0,7.0,1.0,7.0
+nips,1,T cells CD8+_Tacalcitol,Ruxolitinib,6.0,5.5,1.0,6.0
+nips,1,T cells CD8+_Tacalcitol,GSK256066,5.0,,0.5,2.5
+nips,1,T cells CD8+_Tacalcitol,MometasoneFuroate,,6.5,0.5,0.0
+nips,1,T cells CD8+_Vorinostat,Belinostat,9.5,9.5,1.0,9.5
+nips,1,T cells CD8+_Vorinostat,Scriptaid,8.5,8.5,1.0,8.5
+nips,1,T cells CD8+_Vorinostat,Ricolinostat,6.5,6.0,1.0,6.5
+nips,1,T regulatory cells_Cabozantinib,Sunitinib,7.0,8.0,1.0,7.0
+nips,1,T regulatory cells_Cabozantinib,Tivozanib,5.0,6.0,1.0,5.0
+nips,1,T regulatory cells_Cabozantinib,Trametinib,4.0,5.0,1.0,4.0
+nips,1,T regulatory cells_Desloratadine,GSK256066,5.0,,0.5,2.5
+nips,1,T regulatory cells_Desloratadine,Trametinib,3.0,,0.5,1.5
+nips,1,T regulatory cells_Desloratadine,Atorvastatin,,3.0,0.5,0.0
+nips,1,T regulatory cells_Desloratadine,Methotrexate,,2.0,0.0,0.0
+nips,1,T regulatory cells_GW843682X,HMN214,8.0,8.0,1.0,8.0
+nips,1,T regulatory cells_GW843682X,MK5108,7.0,7.0,1.0,7.0
+nips,1,T regulatory cells_GW843682X,GSK1070916,6.5,6.5,1.0,6.5
+nips,1,T regulatory cells_Isoniazid,Atorvastatin,2.0,,0.0,0.0
+nips,1,T regulatory cells_Lapatinib,Canertinib,8.0,8.0,1.0,8.0
+nips,1,T regulatory cells_Lapatinib,Vandetanib,6.0,6.0,1.0,6.0
+nips,1,T regulatory cells_Lapatinib,Trametinib,5.0,5.0,1.0,5.0
+nips,1,T regulatory cells_Linagliptin,Atorvastatin,5.0,5.0,1.0,5.0
+nips,1,T regulatory cells_Linagliptin,GSK256066,4.0,4.0,1.0,4.0
+nips,1,T regulatory cells_OSI930,Sunitinib,8.0,8.0,1.0,8.0
+nips,1,T regulatory cells_OSI930,Tivozanib,7.0,,0.5,3.5
+nips,1,T regulatory cells_OSI930,Masitinib,5.0,6.0,1.0,5.0
+nips,1,T regulatory cells_OSI930,TIE2KinaseInhibitor,,4.0,0.0,0.0
+nips,1,T regulatory cells_OprozomibONX0912,Pomalidomide,6.0,,0.0,0.0
+nips,1,T regulatory cells_OprozomibONX0912,Azacitidine,3.0,,0.0,0.0
+nips,1,T regulatory cells_OprozomibONX0912,Belinostat,,5.0,0.5,0.0
+nips,1,T regulatory cells_OprozomibONX0912,ABT199GDC0199,,4.0,0.5,0.0
+nips,2,B cells_CHIR99021,Belinostat,4.0,,0.5,2.0
+nips,2,B cells_CHIR99021,Palbociclib,3.0,,0.5,1.5
+nips,2,B cells_CHIR99021,Idelalisib,,3.0,0.5,0.0
+nips,2,B cells_CHIR99021,Dactolisib,,2.0,0.5,0.0
+nips,2,B cells_LDN193189,Idelalisib,4.0,3.0,1.0,4.0
+nips,2,B cells_LDN193189,Dactolisib,3.0,3.0,1.0,3.0
+nips,2,B cells_LDN193189,Palbociclib,2.0,2.0,1.0,2.0
+nips,2,B cells_Penfluridol,Idelalisib,7.0,7.0,1.0,7.0
+nips,2,B cells_Penfluridol,Dactolisib,6.0,6.0,1.0,6.0
+nips,2,B cells_Penfluridol,Belinostat,5.0,4.0,1.0,5.0
+nips,2,Myeloid cells_CHIR99021,ODemethylatedAdapalene,4.0,,0.5,2.0
+nips,2,Myeloid cells_CHIR99021,Palbociclib,3.0,,0.5,1.5
+nips,2,Myeloid cells_CHIR99021,Belinostat,,4.0,0.5,0.0
+nips,2,Myeloid cells_LDN193189,Idelalisib,5.0,,0.5,2.5
+nips,2,Myeloid cells_LDN193189,Dactolisib,4.0,,0.5,2.0
+nips,2,Myeloid cells_LDN193189,PorcnInhibitorIII,,5.0,0.5,0.0
+nips,2,Myeloid cells_LDN193189,R428,,4.0,0.0,0.0
+nips,2,Myeloid cells_Penfluridol,Dactolisib,8.0,8.0,1.0,8.0
+nips,2,Myeloid cells_Penfluridol,R428,5.0,6.0,1.0,5.0
+nips,2,Myeloid cells_Penfluridol,Idelalisib,6.0,,0.5,3.0
+nips,2,Myeloid cells_Penfluridol,Palbociclib,,5.0,0.5,0.0
+nips,2,NK cells_ABT199GDC0199,ABT737,9.5,9.0,1.0,9.5
+nips,2,NK cells_Azacitidine,Decitabine,9.0,9.0,1.0,9.0
+nips,2,NK cells_Azacitidine,Belinostat,5.0,5.0,1.0,5.0
+nips,2,NK cells_Azacitidine,Vorinostat,5.0,5.0,1.0,5.0
+nips,2,NK cells_BMS265246,BMS387032,8.5,8.5,1.0,8.5
+nips,2,NK cells_BMS265246,MK5108,7.0,,0.5,3.5
+nips,2,NK cells_BMS265246,Palbociclib,6.5,6.5,1.0,6.5
+nips,2,NK cells_BMS265246,GW843682X,,6.0,0.5,0.0
+nips,2,NK cells_BMS536924,BX912,8.0,,0.5,4.0
+nips,2,NK cells_BMS536924,AT7867,7.0,7.0,1.0,7.0
+nips,2,NK cells_BMS536924,Idelalisib,6.0,,0.5,3.0
+nips,2,NK cells_BMS536924,Dactolisib,,7.5,0.5,0.0
+nips,2,NK cells_BMS536924,Ceritinib,,5.5,0.5,0.0
+nips,2,NK cells_CHIR99021,LY2090314,9.0,9.0,1.0,9.0
+nips,2,NK cells_Clemastine,Chlorpheniramine,9.0,8.0,1.0,9.0
+nips,2,NK cells_Clemastine,Desloratadine,8.0,7.0,1.0,8.0
+nips,2,NK cells_GO6976,Midostaurin,8.0,8.0,1.0,8.0
+nips,2,NK cells_GO6976,IKKInhibitorVII,7.0,7.0,1.0,7.0
+nips,2,NK cells_GO6976,PRT062607,6.0,6.0,1.0,6.0
+nips,2,NK cells_GSK256066,Colforsin,9.0,9.0,1.0,9.0
+nips,2,NK cells_GSK256066,TPCA1,6.0,5.0,1.0,6.0
+nips,2,NK cells_GSK256066,Prednisolone,5.0,,0.5,2.5
+nips,2,NK cells_GanetespibSTA9090,AT13387,9.5,9.5,1.0,9.5
+nips,2,NK cells_GanetespibSTA9090,Ricolinostat,6.5,,0.5,3.25
+nips,2,NK cells_GanetespibSTA9090,Ruxolitinib,6.0,,0.5,3.0
+nips,2,NK cells_HYDROXYUREA,Methotrexate,7.0,7.0,1.0,7.0
+nips,2,NK cells_HYDROXYUREA,Topotecan,6.0,5.0,1.0,6.0
+nips,2,NK cells_HYDROXYUREA,Decitabine,4.0,3.0,1.0,4.0
+nips,2,NK cells_Imatinib,Nilotinib,8.0,8.0,1.0,8.0
+nips,2,NK cells_Imatinib,Masitinib,5.0,6.0,1.0,5.0
+nips,2,NK cells_Imatinib,Dasatinib,,5.0,0.5,0.0
+nips,2,NK cells_LDN193189,K02288,9.0,9.0,1.0,9.0
+nips,2,NK cells_LDN193189,SB525334,4.0,,0.5,2.0
+nips,2,NK cells_Lamivudine,AMD070hydrochloride,3.0,,0.5,1.5
+nips,2,NK cells_Lamivudine,TPCA1,,2.0,0.0,0.0
+nips,2,NK cells_Lamivudine,IMD0354,,2.0,0.0,0.0
+nips,2,NK cells_MometasoneFuroate,Prednisolone,9.5,9.0,1.0,9.5
+nips,2,NK cells_MometasoneFuroate,Ruxolitinib,6.5,5.0,1.0,6.5
+nips,2,NK cells_MometasoneFuroate,IKKInhibitorVII,5.5,3.0,1.0,5.5
+nips,2,NK cells_MubritinibTAK165,BAY872243,9.0,9.0,1.0,9.0
+nips,2,NK cells_MubritinibTAK165,FK866,7.0,7.0,1.0,7.0
+nips,2,NK cells_MubritinibTAK165,Perhexiline,6.0,5.0,1.0,6.0
+nips,2,NK cells_Nefazodone,Clomipramine,4.0,5.0,1.0,4.0
+nips,2,NK cells_Nefazodone,Amiodarone,3.0,,0.5,1.5
+nips,2,NK cells_Nefazodone,Prednisolone,2.0,,0.0,0.0
+nips,2,NK cells_Nefazodone,Protriptyline,,4.0,0.5,0.0
+nips,2,NK cells_Nefazodone,Perhexiline,,3.0,0.5,0.0
+nips,2,NK cells_PF04691502,Dactolisib,9.5,9.5,1.0,9.5
+nips,2,NK cells_PF04691502,AT7867,7.8,7.0,1.0,7.8
+nips,2,NK cells_PF04691502,59Isopropyl8methyl2morpholino9Hpurin6ylpyrimidin2amine,9.3,,0.5,4.65
+nips,2,NK cells_PF04691502,Idelalisib,,8.0,0.5,0.0
+nips,2,NK cells_Penfluridol,Clomipramine,6.0,6.0,1.0,6.0
+nips,2,NK cells_Penfluridol,Amiodarone,5.0,7.0,1.0,5.0
+nips,2,NK cells_Penfluridol,Dactolisib,4.0,,0.5,2.0
+nips,2,NK cells_Penfluridol,ABT737,,4.0,0.5,0.0
+nips,2,NK cells_Pomalidomide,Prednisolone,4.0,,0.0,0.0
+nips,2,NK cells_Pomalidomide,Ruxolitinib,3.0,,0.0,0.0
+nips,2,NK cells_Pomalidomide,SCH58261,,6.0,0.5,0.0
+nips,2,NK cells_Pomalidomide,SB525334,,5.0,0.5,0.0
+nips,2,NK cells_ProscillaridinAProscillaridinA,Amiodarone,5.0,5.0,1.0,5.0
+nips,2,NK cells_ProscillaridinAProscillaridinA,Clotrimazole,4.0,4.0,1.0,4.0
+nips,2,NK cells_ProscillaridinAProscillaridinA,ABT737,3.0,3.0,1.0,3.0
+nips,2,NK cells_Quizartinib,Midostaurin,7.0,9.0,1.0,7.0
+nips,2,NK cells_Quizartinib,Dovitinib,6.0,,0.5,3.0
+nips,2,NK cells_Quizartinib,Sunitinib,5.0,7.0,1.0,5.0
+nips,2,NK cells_Quizartinib,Dasatinib,,5.0,0.0,0.0
+nips,2,NK cells_RN486,AVL292,9.0,9.0,1.0,9.0
+nips,2,NK cells_RN486,PRT062607,7.5,6.0,1.0,7.5
+nips,2,NK cells_RN486,Dasatinib,6.5,,0.5,3.25
+nips,2,NK cells_RN486,BAY613606,,5.5,0.5,0.0
+nips,2,NK cells_Saracatinib,Dasatinib,9.4,9.0,1.0,9.4
+nips,2,NK cells_Saracatinib,Bosutinib,8.7,8.0,1.0,8.7
+nips,2,NK cells_Saracatinib,PRT062607,6.8,,0.5,3.4
+nips,2,NK cells_TIE2KinaseInhibitor,Foretinib,5.0,6.0,1.0,5.0
+nips,2,NK cells_TIE2KinaseInhibitor,BMS777607,4.5,,0.5,2.25
+nips,2,NK cells_TIE2KinaseInhibitor,Cabozantinib,4.0,4.0,1.0,4.0
+nips,2,NK cells_TIE2KinaseInhibitor,MGCD265,,5.0,0.5,0.0
+nips,2,NK cells_TLHRAS26,PD0325901,5.0,7.0,1.0,5.0
+nips,2,NK cells_TLHRAS26,Selumetinib,5.0,7.0,1.0,5.0
+nips,2,NK cells_TLHRAS26,Tipifarnib,4.0,,0.5,2.0
+nips,2,NK cells_TLHRAS26,AZD8330,,6.0,0.5,0.0
+nips,2,NK cells_Tamatinib,PRT062607,9.0,9.5,1.0,9.0
+nips,2,NK cells_Tamatinib,Dasatinib,7.0,7.0,1.0,7.0
+nips,2,NK cells_Tamatinib,Idelalisib,6.0,,0.5,3.0
+nips,2,NK cells_Tamatinib,BAY613606,,9.0,0.5,0.0
+nips,2,NK cells_Trametinib,PD0325901,9.7,9.5,1.0,9.7
+nips,2,NK cells_Trametinib,Selumetinib,9.6,9.1,1.0,9.6
+nips,2,NK cells_Trametinib,AZD8330,9.4,9.3,1.0,9.4
+nips,2,NK cells_Vanoxerine,Amiodarone,6.0,6.0,1.0,6.0
+nips,2,NK cells_Vanoxerine,Clotrimazole,4.0,5.0,1.0,4.0
+nips,2,NK cells_Vardenafil,Riociguat,8.0,8.0,1.0,8.0
+nips,2,NK cells_Vardenafil,Colforsin,,3.0,0.0,0.0
+nips,2,T cells CD4+_ABT199GDC0199,ABT737,10.0,9.5,1.0,10.0
+nips,2,T cells CD4+_Azacitidine,Decitabine,9.0,9.0,1.0,9.0
+nips,2,T cells CD4+_Azacitidine,Vorinostat,5.0,6.0,1.0,5.0
+nips,2,T cells CD4+_Azacitidine,Belinostat,4.5,5.0,1.0,4.5
+nips,2,T cells CD4+_BMS265246,BMS387032,8.0,9.0,1.0,8.0
+nips,2,T cells CD4+_BMS265246,Palbociclib,6.0,6.0,1.0,6.0
+nips,2,T cells CD4+_BMS265246,GSK1070916,5.0,,0.5,2.5
+nips,2,T cells CD4+_BMS265246,GW843682X,,7.0,0.5,0.0
+nips,2,T cells CD4+_BMS536924,BX912,8.0,,0.5,4.0
+nips,2,T cells CD4+_BMS536924,AT7867,7.0,6.0,1.0,7.0
+nips,2,T cells CD4+_BMS536924,Idelalisib,6.0,8.0,1.0,6.0
+nips,2,T cells CD4+_BMS536924,Dactolisib,,7.0,0.5,0.0
+nips,2,T cells CD4+_CHIR99021,LY2090314,9.0,9.0,1.0,9.0
+nips,2,T cells CD4+_CHIR99021,PD0325901,4.0,,0.5,2.0
+nips,2,T cells CD4+_CHIR99021,Selumetinib,4.0,,0.5,2.0
+nips,2,T cells CD4+_Clemastine,Chlorpheniramine,8.0,8.0,1.0,8.0
+nips,2,T cells CD4+_Clemastine,Desloratadine,7.0,7.0,1.0,7.0
+nips,2,T cells CD4+_Clemastine,Clomipramine,,5.0,0.5,0.0
+nips,2,T cells CD4+_GO6976,Midostaurin,8.0,8.0,1.0,8.0
+nips,2,T cells CD4+_GO6976,Dasatinib,7.0,7.0,1.0,7.0
+nips,2,T cells CD4+_GO6976,IKKInhibitorVII,6.0,6.0,1.0,6.0
+nips,2,T cells CD4+_GSK256066,Prednisolone,6.0,6.0,1.0,6.0
+nips,2,T cells CD4+_GSK256066,Colforsin,9.0,,0.5,4.5
+nips,2,T cells CD4+_GSK256066,TPCA1,5.0,,0.5,2.5
+nips,2,T cells CD4+_GSK256066,GLPG0634,,8.0,0.5,0.0
+nips,2,T cells CD4+_GSK256066,Ruxolitinib,,7.0,0.5,0.0
+nips,2,T cells CD4+_GanetespibSTA9090,AT13387,9.5,9.7,1.0,9.5
+nips,2,T cells CD4+_HYDROXYUREA,Methotrexate,8.0,8.5,1.0,8.0
+nips,2,T cells CD4+_HYDROXYUREA,Topotecan,6.0,7.0,1.0,6.0
+nips,2,T cells CD4+_HYDROXYUREA,Doxorubicin,5.0,6.0,1.0,5.0
+nips,2,T cells CD4+_Imatinib,Nilotinib,8.0,8.5,1.0,8.0
+nips,2,T cells CD4+_Imatinib,Dasatinib,7.0,7.5,1.0,7.0
+nips,2,T cells CD4+_Imatinib,Bosutinib,6.5,7.0,1.0,6.5
+nips,2,T cells CD4+_LDN193189,K02288,9.5,9.0,1.0,9.5
+nips,2,T cells CD4+_LDN193189,SB525334,5.0,5.0,1.0,5.0
+nips,2,T cells CD4+_Lamivudine,AMD070hydrochloride,5.0,5.0,1.0,5.0
+nips,2,T cells CD4+_MometasoneFuroate,Prednisolone,9.0,9.5,1.0,9.0
+nips,2,T cells CD4+_MometasoneFuroate,TPCA1,,6.0,0.5,0.0
+nips,2,T cells CD4+_MubritinibTAK165,BAY872243,9.0,,0.5,4.5
+nips,2,T cells CD4+_MubritinibTAK165,Perhexiline,7.0,,0.5,3.5
+nips,2,T cells CD4+_MubritinibTAK165,FK866,6.0,6.0,1.0,6.0
+nips,2,T cells CD4+_MubritinibTAK165,Amiodarone,,7.0,0.5,0.0
+nips,2,T cells CD4+_MubritinibTAK165,Dactolisib,,5.0,0.5,0.0
+nips,2,T cells CD4+_Nefazodone,Clomipramine,6.5,6.0,1.0,6.5
+nips,2,T cells CD4+_Nefazodone,Amiodarone,5.5,3.0,1.0,5.5
+nips,2,T cells CD4+_Nefazodone,Perhexiline,4.5,,0.5,2.25
+nips,2,T cells CD4+_Nefazodone,Buspirone,,4.0,0.0,0.0
+nips,2,T cells CD4+_PF04691502,Dactolisib,9.5,10.0,1.0,9.5
+nips,2,T cells CD4+_PF04691502,Idelalisib,8.0,8.0,1.0,8.0
+nips,2,T cells CD4+_PF04691502,AT7867,7.5,7.0,1.0,7.5
+nips,2,T cells CD4+_Penfluridol,Clomipramine,7.0,,0.5,3.5
+nips,2,T cells CD4+_Penfluridol,Dactolisib,6.0,,0.5,3.0
+nips,2,T cells CD4+_Penfluridol,Amiodarone,5.0,,0.5,2.5
+nips,2,T cells CD4+_Penfluridol,Dasatinib,,6.0,0.5,0.0
+nips,2,T cells CD4+_Penfluridol,Prednisolone,,5.0,0.5,0.0
+nips,2,T cells CD4+_Penfluridol,Doxorubicin,,3.0,0.0,0.0
+nips,2,T cells CD4+_Pomalidomide,SCH58261,6.0,5.5,1.0,6.0
+nips,2,T cells CD4+_Pomalidomide,SB525334,5.0,,0.5,2.5
+nips,2,T cells CD4+_Pomalidomide,Sgccbp30,,3.5,0.0,0.0
+nips,2,T cells CD4+_ProscillaridinAProscillaridinA,ABT737,6.0,,0.5,3.0
+nips,2,T cells CD4+_ProscillaridinAProscillaridinA,Idelalisib,5.0,,0.5,2.5
+nips,2,T cells CD4+_ProscillaridinAProscillaridinA,Clotrimazole,,6.0,0.5,0.0
+nips,2,T cells CD4+_ProscillaridinAProscillaridinA,TPCA1,,5.0,0.0,0.0
+nips,2,T cells CD4+_ProscillaridinAProscillaridinA,FK866,,4.0,0.5,0.0
+nips,2,T cells CD4+_Quizartinib,Midostaurin,5.0,4.0,1.0,5.0
+nips,2,T cells CD4+_Quizartinib,Sunitinib,4.0,5.0,1.0,4.0
+nips,2,T cells CD4+_Quizartinib,Dovitinib,4.0,4.0,1.0,4.0
+nips,2,T cells CD4+_RN486,AVL292,8.0,5.0,1.0,8.0
+nips,2,T cells CD4+_RN486,Idelalisib,5.0,,0.5,2.5
+nips,2,T cells CD4+_RN486,Dasatinib,4.0,,0.5,2.0
+nips,2,T cells CD4+_RN486,PRT062607,,6.0,0.0,0.0
+nips,2,T cells CD4+_Saracatinib,Dasatinib,9.0,9.0,1.0,9.0
+nips,2,T cells CD4+_Saracatinib,Bosutinib,7.0,7.0,1.0,7.0
+nips,2,T cells CD4+_TIE2KinaseInhibitor,Foretinib,6.0,4.0,1.0,6.0
+nips,2,T cells CD4+_TIE2KinaseInhibitor,Cabozantinib,5.0,4.0,1.0,5.0
+nips,2,T cells CD4+_TIE2KinaseInhibitor,Idelalisib,4.0,3.0,1.0,4.0
+nips,2,T cells CD4+_TLHRAS26,PD0325901,7.0,7.0,1.0,7.0
+nips,2,T cells CD4+_TLHRAS26,Selumetinib,7.0,7.0,1.0,7.0
+nips,2,T cells CD4+_TLHRAS26,Tipifarnib,5.0,6.0,1.0,5.0
+nips,2,T cells CD4+_Tamatinib,PRT062607,9.0,9.0,1.0,9.0
+nips,2,T cells CD4+_Tamatinib,Dasatinib,6.0,7.0,1.0,6.0
+nips,2,T cells CD4+_Tamatinib,BAY613606,8.0,,0.5,4.0
+nips,2,T cells CD4+_Tamatinib,Idelalisib,,6.0,0.5,0.0
+nips,2,T cells CD4+_Trametinib,PD0325901,9.7,9.5,1.0,9.7
+nips,2,T cells CD4+_Trametinib,AZD8330,9.5,9.1,1.0,9.5
+nips,2,T cells CD4+_Trametinib,Selumetinib,9.3,9.3,1.0,9.3
+nips,2,T cells CD4+_Vanoxerine,Amiodarone,6.0,6.0,1.0,6.0
+nips,2,T cells CD4+_Vanoxerine,Clomipramine,4.0,4.0,1.0,4.0
+nips,2,T cells CD4+_Vanoxerine,Protriptyline,3.0,,0.5,1.5
+nips,2,T cells CD4+_Vardenafil,Riociguat,8.0,8.0,1.0,8.0
+nips,2,T cells CD4+_Vardenafil,Colforsin,5.0,5.0,1.0,5.0
+nips,2,T cells CD8+_ABT199GDC0199,Prednisolone,7.0,6.0,1.0,7.0
+nips,2,T cells CD8+_ABT199GDC0199,Dactolisib,5.0,,0.5,2.5
+nips,2,T cells CD8+_ABT199GDC0199,Doxorubicin,4.0,,0.5,2.0
+nips,2,T cells CD8+_ABT199GDC0199,Idelalisib,,5.0,0.5,0.0
+nips,2,T cells CD8+_ABT199GDC0199,MLN2238,,4.0,0.5,0.0
+nips,2,T cells CD8+_Azacitidine,Decitabine,9.0,9.0,1.0,9.0
+nips,2,T cells CD8+_Azacitidine,Vorinostat,5.0,5.0,1.0,5.0
+nips,2,T cells CD8+_Azacitidine,Belinostat,4.5,4.0,1.0,4.5
+nips,2,T cells CD8+_BMS265246,GW843682X,8.0,8.0,1.0,8.0
+nips,2,T cells CD8+_BMS265246,PF03814735,7.0,7.0,1.0,7.0
+nips,2,T cells CD8+_BMS265246,Palbociclib,6.0,6.0,1.0,6.0
+nips,2,T cells CD8+_BMS536924,AT7867,8.0,7.0,1.0,8.0
+nips,2,T cells CD8+_BMS536924,Dactolisib,7.0,7.0,1.0,7.0
+nips,2,T cells CD8+_BMS536924,Idelalisib,6.0,6.0,1.0,6.0
+nips,2,T cells CD8+_CHIR99021,PD0325901,5.0,6.0,1.0,5.0
+nips,2,T cells CD8+_CHIR99021,AT7867,4.0,,0.5,2.0
+nips,2,T cells CD8+_CHIR99021,Selumetinib,,6.0,0.5,0.0
+nips,2,T cells CD8+_CHIR99021,Idelalisib,,5.0,0.5,0.0
+nips,2,T cells CD8+_Clemastine,Chlorpheniramine,8.0,9.0,1.0,8.0
+nips,2,T cells CD8+_Clemastine,Desloratadine,6.0,8.0,1.0,6.0
+nips,2,T cells CD8+_GSK256066,Prednisolone,6.0,5.0,1.0,6.0
+nips,2,T cells CD8+_GSK256066,IKKInhibitorVII,4.0,,0.5,2.0
+nips,2,T cells CD8+_GSK256066,Colforsin,,9.0,0.5,0.0
+nips,2,T cells CD8+_GSK256066,Idelalisib,,6.0,0.5,0.0
+nips,2,T cells CD8+_HYDROXYUREA,Methotrexate,8.0,8.5,1.0,8.0
+nips,2,T cells CD8+_HYDROXYUREA,Topotecan,7.0,7.5,1.0,7.0
+nips,2,T cells CD8+_HYDROXYUREA,Doxorubicin,6.0,6.5,1.0,6.0
+nips,2,T cells CD8+_Imatinib,Bosutinib,9.0,9.0,1.0,9.0
+nips,2,T cells CD8+_Imatinib,Nilotinib,9.0,8.0,1.0,9.0
+nips,2,T cells CD8+_Imatinib,Masitinib,7.0,6.0,1.0,7.0
+nips,2,T cells CD8+_LDN193189,K02288,9.0,9.0,1.0,9.0
+nips,2,T cells CD8+_LDN193189,SB525334,5.0,4.0,0.0,0.0
+nips,2,T cells CD8+_LDN193189,Prednisolone,3.0,,0.5,1.5
+nips,2,T cells CD8+_Lamivudine,AMD070hydrochloride,3.0,3.0,1.0,3.0
+nips,2,T cells CD8+_MometasoneFuroate,Prednisolone,9.5,10.0,1.0,9.5
+nips,2,T cells CD8+_MometasoneFuroate,Ruxolitinib,6.0,,0.5,3.0
+nips,2,T cells CD8+_MometasoneFuroate,IKKInhibitorVII,5.5,,0.5,2.75
+nips,2,T cells CD8+_MometasoneFuroate,TPCA1,,6.0,0.5,0.0
+nips,2,T cells CD8+_MometasoneFuroate,Idelalisib,,5.0,0.5,0.0
+nips,2,T cells CD8+_MubritinibTAK165,BAY872243,9.0,9.0,1.0,9.0
+nips,2,T cells CD8+_MubritinibTAK165,FK866,6.0,,0.5,3.0
+nips,2,T cells CD8+_Nefazodone,Clomipramine,6.0,5.0,1.0,6.0
+nips,2,T cells CD8+_Nefazodone,Amiodarone,5.0,3.0,1.0,5.0
+nips,2,T cells CD8+_Nefazodone,Buspirone,,4.0,0.0,0.0
+nips,2,T cells CD8+_Penfluridol,AT7867,8.0,,0.5,4.0
+nips,2,T cells CD8+_Penfluridol,Dactolisib,7.0,,0.5,3.5
+nips,2,T cells CD8+_Penfluridol,Prednisolone,6.0,8.0,1.0,6.0
+nips,2,T cells CD8+_Penfluridol,Clomipramine,,6.0,0.5,0.0
+nips,2,T cells CD8+_Penfluridol,FK866,,5.0,0.5,0.0
+nips,2,T cells CD8+_Pomalidomide,Ruxolitinib,5.0,,0.0,0.0
+nips,2,T cells CD8+_Pomalidomide,Prednisolone,3.0,,0.0,0.0
+nips,2,T cells CD8+_Pomalidomide,Ricolinostat,,5.0,0.5,0.0
+nips,2,T cells CD8+_Pomalidomide,SB525334,,4.0,0.5,0.0
+nips,2,T cells CD8+_Quizartinib,Midostaurin,6.0,4.0,1.0,6.0
+nips,2,T cells CD8+_Quizartinib,Sunitinib,5.0,5.0,1.0,5.0
+nips,2,T cells CD8+_Quizartinib,Dovitinib,4.0,4.5,1.0,4.0
+nips,2,T cells CD8+_RN486,AVL292,8.0,8.0,1.0,8.0
+nips,2,T cells CD8+_RN486,Idelalisib,,5.0,0.5,0.0
+nips,2,T cells CD8+_RN486,Bosutinib,,4.0,0.5,0.0
+nips,2,T cells CD8+_Saracatinib,Bosutinib,8.5,9.0,1.0,8.5
+nips,2,T cells CD8+_Saracatinib,Idelalisib,7.0,7.0,1.0,7.0
+nips,2,T cells CD8+_Saracatinib,PD0325901,6.0,6.5,1.0,6.0
+nips,2,T cells CD8+_TIE2KinaseInhibitor,BMS777607,8.0,,0.5,4.0
+nips,2,T cells CD8+_TIE2KinaseInhibitor,Cabozantinib,7.0,7.0,1.0,7.0
+nips,2,T cells CD8+_TIE2KinaseInhibitor,Foretinib,6.0,6.0,1.0,6.0
+nips,2,T cells CD8+_TIE2KinaseInhibitor,Sunitinib,,5.0,0.5,0.0
+nips,2,T cells CD8+_TLHRAS26,PD0325901,6.0,6.0,1.0,6.0
+nips,2,T cells CD8+_TLHRAS26,Selumetinib,6.0,6.0,1.0,6.0
+nips,2,T cells CD8+_TLHRAS26,Tipifarnib,5.0,7.0,1.0,5.0
+nips,2,T cells CD8+_Tamatinib,PRT062607,7.0,9.0,1.0,7.0
+nips,2,T cells CD8+_Tamatinib,AVL292,6.0,,0.0,0.0
+nips,2,T cells CD8+_Tamatinib,Idelalisib,5.0,,0.5,2.5
+nips,2,T cells CD8+_Tamatinib,Masitinib,,7.0,0.0,0.0
+nips,2,T cells CD8+_Trametinib,AZD8330,9.5,,0.5,4.75
+nips,2,T cells CD8+_Trametinib,PD0325901,9.5,9.0,1.0,9.5
+nips,2,T cells CD8+_Trametinib,Selumetinib,9.0,9.0,1.0,9.0
+nips,2,T cells CD8+_Trametinib,AZ628,,6.0,0.0,0.0
+nips,2,T cells CD8+_Vanoxerine,Clomipramine,6.0,6.0,1.0,6.0
+nips,2,T cells CD8+_Vanoxerine,Protriptyline,5.0,5.0,1.0,5.0
+nips,2,T cells CD8+_Vanoxerine,Buspirone,3.0,3.0,0.0,0.0
+nips,2,T cells CD8+_Vardenafil,Riociguat,8.0,8.0,1.0,8.0
+nips,2,T cells CD8+_Vardenafil,Prednisolone,5.0,6.0,1.0,5.0
+nips,2,T cells CD8+_Vardenafil,SCH58261,4.0,,0.0,0.0
+nips,2,T cells CD8+_Vardenafil,IKKInhibitorVII,,4.0,0.5,0.0
+nips,2,T regulatory cells_ABT199GDC0199,RG7112,6.0,7.0,1.0,6.0
+nips,2,T regulatory cells_ABT199GDC0199,BMS387032,6.5,,0.5,3.25
+nips,2,T regulatory cells_ABT199GDC0199,Belinostat,,5.0,0.5,0.0
+nips,2,T regulatory cells_ABT199GDC0199,OprozomibONX0912,,4.0,0.5,0.0
+nips,2,T regulatory cells_Azacitidine,Belinostat,6.5,7.0,1.0,6.5
+nips,2,T regulatory cells_Azacitidine,Methotrexate,4.5,5.0,1.0,4.5
+nips,2,T regulatory cells_Azacitidine,Topotecan,,4.0,0.5,0.0
+nips,2,T regulatory cells_BMS265246,CGP60474,9.0,9.0,1.0,9.0
+nips,2,T regulatory cells_BMS265246,BMS387032,8.0,8.0,1.0,8.0
+nips,2,T regulatory cells_BMS265246,MK5108,6.0,6.0,1.0,6.0
+nips,2,T regulatory cells_GSK256066,Riociguat,5.0,,0.5,2.5
+nips,2,T regulatory cells_GSK256066,Atorvastatin,4.0,6.0,1.0,4.0
+nips,2,T regulatory cells_GSK256066,Methotrexate,,8.0,0.5,0.0
+nips,2,T regulatory cells_GSK256066,Belinostat,,4.0,0.5,0.0
+nips,2,T regulatory cells_HYDROXYUREA,Methotrexate,8.0,8.0,1.0,8.0
+nips,2,T regulatory cells_HYDROXYUREA,Topotecan,7.0,7.0,1.0,7.0
+nips,2,T regulatory cells_HYDROXYUREA,BMS387032,5.0,5.0,1.0,5.0
+nips,2,T regulatory cells_LDN193189,SB525334,6.0,6.0,1.0,6.0
+nips,2,T regulatory cells_LDN193189,Belinostat,3.0,,0.5,1.5
+nips,2,T regulatory cells_Pomalidomide,SB525334,6.0,,0.5,3.0
+nips,2,T regulatory cells_Pomalidomide,Sunitinib,4.0,4.0,0.0,0.0
+nips,2,T regulatory cells_Pomalidomide,BMS387032,,6.0,0.5,0.0
+nips,2,T regulatory cells_Pomalidomide,Methotrexate,,5.0,0.5,0.0
+nips,2,T regulatory cells_RN486,Masitinib,4.0,3.0,1.0,4.0
+nips,2,T regulatory cells_RN486,Atorvastatin,3.0,,0.5,1.5
+nips,2,T regulatory cells_TIE2KinaseInhibitor,Cabozantinib,7.0,7.0,1.0,7.0
+nips,2,T regulatory cells_TIE2KinaseInhibitor,Sunitinib,4.0,4.0,1.0,4.0
+nips,2,T regulatory cells_TIE2KinaseInhibitor,OSI930,3.0,3.0,1.0,3.0
+nips,2,T regulatory cells_Trametinib,Atorvastatin,3.0,6.0,1.0,3.0
+nips,2,T regulatory cells_Trametinib,Dabrafenib,4.0,4.0,0.0,0.0
+nips,2,T regulatory cells_Vardenafil,Riociguat,8.0,7.0,1.0,8.0
+nips,3,B cells_CHIR99021,Belinostat,3.0,4.0,1.0,3.0
+nips,3,B cells_Foretinib,Crizotinib,8.0,8.0,1.0,8.0
+nips,3,B cells_Foretinib,Idelalisib,6.0,7.0,1.0,6.0
+nips,3,B cells_Foretinib,Dactolisib,5.0,6.0,1.0,5.0
+nips,3,B cells_Palbociclib,Idelalisib,7.0,7.0,1.0,7.0
+nips,3,B cells_Palbociclib,Dactolisib,6.0,6.0,1.0,6.0
+nips,3,B cells_R428,Idelalisib,8.0,8.0,1.0,8.0
+nips,3,B cells_R428,Dactolisib,7.0,6.0,1.0,7.0
+nips,3,B cells_R428,Crizotinib,5.0,5.0,1.0,5.0
+nips,3,Myeloid cells_CHIR99021,Idelalisib,3.0,5.0,1.0,3.0
+nips,3,Myeloid cells_CHIR99021,LDN193189,4.0,,0.5,2.0
+nips,3,Myeloid cells_CHIR99021,Dactolisib,,6.0,0.5,0.0
+nips,3,Myeloid cells_CHIR99021,Belinostat,,3.0,0.5,0.0
+nips,3,Myeloid cells_Foretinib,Crizotinib,8.0,8.0,1.0,8.0
+nips,3,Myeloid cells_Foretinib,Dactolisib,6.0,6.0,1.0,6.0
+nips,3,Myeloid cells_Foretinib,Idelalisib,,5.0,0.5,0.0
+nips,3,Myeloid cells_Palbociclib,Dactolisib,7.0,6.0,1.0,7.0
+nips,3,Myeloid cells_Palbociclib,Belinostat,6.0,5.0,1.0,6.0
+nips,3,Myeloid cells_R428,Idelalisib,7.0,5.0,1.0,7.0
+nips,3,Myeloid cells_R428,Dactolisib,6.0,6.0,1.0,6.0
+nips,3,Myeloid cells_R428,Crizotinib,4.0,4.0,1.0,4.0
+nips,3,NK cells_AZD3514,Flutamide,7.0,8.0,1.0,7.0
+nips,3,NK cells_AZD3514,AT13387,,5.0,0.5,0.0
+nips,3,NK cells_AZD3514,GanetespibSTA9090,,5.0,0.5,0.0
+nips,3,NK cells_Amiodarone,Perhexiline,8.0,7.0,1.0,8.0
+nips,3,NK cells_Amiodarone,Clomipramine,7.0,6.0,1.0,7.0
+nips,3,NK cells_Amiodarone,Clotrimazole,5.0,5.0,1.0,5.0
+nips,3,NK cells_Azacitidine,Decitabine,9.0,9.0,1.0,9.0
+nips,3,NK cells_Azacitidine,Pomalidomide,5.0,,0.5,2.5
+nips,3,NK cells_Azacitidine,Topotecan,4.0,,0.5,2.0
+nips,3,NK cells_Azacitidine,Belinostat,,5.0,0.5,0.0
+nips,3,NK cells_Azacitidine,Resminostat,,4.0,0.5,0.0
+nips,3,NK cells_BAY613606,PRT062607,9.0,9.5,1.0,9.0
+nips,3,NK cells_BAY613606,Dasatinib,7.0,7.5,1.0,7.0
+nips,3,NK cells_BAY613606,Idelalisib,6.0,6.5,1.0,6.0
+nips,3,NK cells_BID1870,AT7867,8.0,8.0,1.0,8.0
+nips,3,NK cells_BID1870,Trametinib,7.0,7.0,1.0,7.0
+nips,3,NK cells_BID1870,PD0325901,7.0,7.0,1.0,7.0
+nips,3,NK cells_Bosutinib,Dasatinib,9.0,9.0,1.0,9.0
+nips,3,NK cells_Bosutinib,PRT062607,6.0,7.0,1.0,6.0
+nips,3,NK cells_Bosutinib,Idelalisib,,6.0,0.5,0.0
+nips,3,NK cells_CHIR99021,LY2090314,9.0,9.0,1.0,9.0
+nips,3,NK cells_Cabozantinib,MGCD265,8.0,8.0,1.0,8.0
+nips,3,NK cells_Cabozantinib,BMS777607,7.0,7.0,1.0,7.0
+nips,3,NK cells_Cabozantinib,Crizotinib,5.0,5.0,1.0,5.0
+nips,3,NK cells_Clemastine,Chlorpheniramine,8.0,8.0,1.0,8.0
+nips,3,NK cells_Clemastine,Desloratadine,6.0,6.0,1.0,6.0
+nips,3,NK cells_Clemastine,Clomipramine,,4.0,0.5,0.0
+nips,3,NK cells_Defactinib,CEP37440,8.0,8.0,1.0,8.0
+nips,3,NK cells_Defactinib,Dasatinib,7.0,6.0,1.0,7.0
+nips,3,NK cells_Defactinib,PRT062607,5.0,5.0,1.0,5.0
+nips,3,NK cells_Foretinib,BMS777607,8.0,8.0,1.0,8.0
+nips,3,NK cells_Foretinib,MGCD265,7.0,8.0,1.0,7.0
+nips,3,NK cells_Foretinib,Crizotinib,5.0,6.0,1.0,5.0
+nips,3,NK cells_GSK1070916,PF03814735,9.0,8.0,1.0,9.0
+nips,3,NK cells_GSK1070916,GW843682X,6.0,7.0,1.0,6.0
+nips,3,NK cells_GSK1070916,MK5108,5.0,9.0,1.0,5.0
+nips,3,NK cells_GSK256066,Colforsin,9.0,9.0,1.0,9.0
+nips,3,NK cells_GSK256066,MometasoneFuroate,5.0,7.0,1.0,5.0
+nips,3,NK cells_GSK256066,IKKInhibitorVII,4.0,,0.5,2.0
+nips,3,NK cells_GSK256066,Ruxolitinib,,6.0,0.5,0.0
+nips,3,NK cells_Isoniazid,Disulfiram,4.0,,0.5,2.0
+nips,3,NK cells_Isoniazid,FK866,2.0,,0.0,0.0
+nips,3,NK cells_Nilotinib,Imatinib,9.0,9.0,1.0,9.0
+nips,3,NK cells_Nilotinib,Dasatinib,7.0,5.0,1.0,7.0
+nips,3,NK cells_Nilotinib,Masitinib,5.0,6.0,1.0,5.0
+nips,3,NK cells_Palbociclib,BMS265246,7.0,7.0,1.0,7.0
+nips,3,NK cells_Palbociclib,BMS387032,6.0,6.0,1.0,6.0
+nips,3,NK cells_Palbociclib,Ruxolitinib,5.0,5.0,1.0,5.0
+nips,3,NK cells_Prednisolone,MometasoneFuroate,9.5,9.5,1.0,9.5
+nips,3,NK cells_Prednisolone,Ruxolitinib,7.0,6.5,1.0,7.0
+nips,3,NK cells_Prednisolone,TPCA1,6.0,,0.5,3.0
+nips,3,NK cells_Prednisolone,IKKInhibitorVII,,5.5,0.5,0.0
+nips,3,NK cells_R428,BMS777607,9.0,9.0,1.0,9.0
+nips,3,NK cells_R428,Tivantinib,5.0,,0.5,2.5
+nips,3,NK cells_R428,Crizotinib,4.0,,0.5,2.0
+nips,3,NK cells_R428,MGCD265,,8.0,0.5,0.0
+nips,3,NK cells_R428,Idelalisib,,5.0,0.5,0.0
+nips,3,NK cells_RVX208,IBET151,9.0,9.0,1.0,9.0
+nips,3,NK cells_RVX208,Sgccbp30,5.0,5.0,1.0,5.0
+nips,3,NK cells_SLx2119,PitavastatinCalcium,6.0,6.0,1.0,6.0
+nips,3,NK cells_SLx2119,Atorvastatin,5.5,6.0,1.0,5.5
+nips,3,NK cells_Saracatinib,Dasatinib,9.5,9.5,1.0,9.5
+nips,3,NK cells_Saracatinib,PRT062607,7.5,7.5,1.0,7.5
+nips,3,NK cells_Saracatinib,Trametinib,6.0,6.0,1.0,6.0
+nips,3,NK cells_Scriptaid,Belinostat,9.0,9.0,1.0,9.0
+nips,3,NK cells_Scriptaid,Resminostat,8.5,8.0,1.0,8.5
+nips,3,NK cells_Scriptaid,Ricolinostat,6.0,6.0,1.0,6.0
+nips,3,NK cells_Sunitinib,Dovitinib,7.0,7.5,1.0,7.0
+nips,3,NK cells_Sunitinib,OSI930,6.0,8.0,1.0,6.0
+nips,3,NK cells_Sunitinib,Tivozanib,5.0,,0.0,0.0
+nips,3,NK cells_Sunitinib,Imatinib,,6.5,0.5,0.0
+nips,3,NK cells_Tamatinib,PRT062607,9.0,9.0,1.0,9.0
+nips,3,NK cells_Tamatinib,Dasatinib,7.0,7.0,1.0,7.0
+nips,3,NK cells_Tamatinib,Dactolisib,6.0,,0.5,3.0
+nips,3,NK cells_Tamatinib,Idelalisib,,6.0,0.5,0.0
+nips,3,NK cells_Tipifarnib,TLHRAS26,8.0,,0.5,4.0
+nips,3,NK cells_Tipifarnib,Trametinib,7.0,,0.5,3.5
+nips,3,NK cells_Tipifarnib,PitavastatinCalcium,6.0,6.0,1.0,6.0
+nips,3,NK cells_Tipifarnib,Atorvastatin,,6.0,0.5,0.0
+nips,3,NK cells_Tipifarnib,Selumetinib,,5.0,0.5,0.0
+nips,3,NK cells_Vandetanib,Tivozanib,6.0,6.0,1.0,6.0
+nips,3,NK cells_Vandetanib,Dovitinib,5.0,5.5,1.0,5.0
+nips,3,NK cells_Vandetanib,Lapatinib,4.0,4.5,1.0,4.0
+nips,3,NK cells_Vorinostat,Belinostat,9.0,9.0,1.0,9.0
+nips,3,NK cells_Vorinostat,Resminostat,7.0,7.0,1.0,7.0
+nips,3,NK cells_Vorinostat,Ricolinostat,6.0,6.0,1.0,6.0
+nips,3,T cells CD4+_AZD3514,Flutamide,7.0,8.0,1.0,7.0
+nips,3,T cells CD4+_Amiodarone,Clotrimazole,6.0,4.0,1.0,6.0
+nips,3,T cells CD4+_Amiodarone,Clomipramine,7.5,,0.5,3.75
+nips,3,T cells CD4+_Amiodarone,Perhexiline,6.5,,0.5,3.25
+nips,3,T cells CD4+_Amiodarone,Colchicine,,3.0,0.0,0.0
+nips,3,T cells CD4+_Amiodarone,Chlorpheniramine,,2.0,0.0,0.0
+nips,3,T cells CD4+_Azacitidine,Decitabine,9.0,9.0,1.0,9.0
+nips,3,T cells CD4+_Azacitidine,Belinostat,5.0,,0.5,2.5
+nips,3,T cells CD4+_Azacitidine,Methotrexate,,3.0,0.0,0.0
+nips,3,T cells CD4+_BAY613606,PRT062607,9.0,7.5,1.0,9.0
+nips,3,T cells CD4+_BAY613606,Dasatinib,7.0,7.0,1.0,7.0
+nips,3,T cells CD4+_BAY613606,Idelalisib,6.0,,0.5,3.0
+nips,3,T cells CD4+_BAY613606,GO6976,,5.5,0.5,0.0
+nips,3,T cells CD4+_BID1870,AT7867,7.0,8.0,1.0,7.0
+nips,3,T cells CD4+_BID1870,PD0325901,7.5,7.0,1.0,7.5
+nips,3,T cells CD4+_BID1870,Trametinib,8.0,,0.5,4.0
+nips,3,T cells CD4+_BID1870,Selumetinib,,7.0,0.5,0.0
+nips,3,T cells CD4+_Bosutinib,Dasatinib,9.0,9.0,1.0,9.0
+nips,3,T cells CD4+_Bosutinib,Imatinib,5.0,,0.5,2.5
+nips,3,T cells CD4+_Bosutinib,Trametinib,,6.0,0.5,0.0
+nips,3,T cells CD4+_Bosutinib,IKKInhibitorVII,,5.0,0.5,0.0
+nips,3,T cells CD4+_CHIR99021,LY2090314,9.0,9.5,1.0,9.0
+nips,3,T cells CD4+_CHIR99021,Colforsin,,3.5,0.5,0.0
+nips,3,T cells CD4+_CHIR99021,PD0325901,,3.0,0.5,0.0
+nips,3,T cells CD4+_Cabozantinib,MGCD265,8.0,,0.5,4.0
+nips,3,T cells CD4+_Cabozantinib,BMS777607,7.0,8.0,1.0,7.0
+nips,3,T cells CD4+_Cabozantinib,Crizotinib,6.0,,0.5,3.0
+nips,3,T cells CD4+_Cabozantinib,Dovitinib,,6.0,0.0,0.0
+nips,3,T cells CD4+_Cabozantinib,Tivozanib,,5.0,0.0,0.0
+nips,3,T cells CD4+_Clemastine,Chlorpheniramine,8.0,9.0,1.0,8.0
+nips,3,T cells CD4+_Clemastine,Desloratadine,6.0,8.0,1.0,6.0
+nips,3,T cells CD4+_Defactinib,CEP37440,8.5,8.0,1.0,8.5
+nips,3,T cells CD4+_Defactinib,Dasatinib,6.5,7.0,1.0,6.5
+nips,3,T cells CD4+_Defactinib,Idelalisib,,6.0,0.5,0.0
+nips,3,T cells CD4+_Foretinib,BMS777607,8.0,8.0,1.0,8.0
+nips,3,T cells CD4+_Foretinib,Crizotinib,5.0,6.0,1.0,5.0
+nips,3,T cells CD4+_Foretinib,MGCD265,7.0,,0.5,3.5
+nips,3,T cells CD4+_Foretinib,Dovitinib,,5.0,0.5,0.0
+nips,3,T cells CD4+_GSK1070916,PF03814735,9.0,9.0,1.0,9.0
+nips,3,T cells CD4+_GSK1070916,MK5108,6.0,7.0,1.0,6.0
+nips,3,T cells CD4+_GSK1070916,GW843682X,5.0,6.0,1.0,5.0
+nips,3,T cells CD4+_GSK256066,Colforsin,9.0,9.0,1.0,9.0
+nips,3,T cells CD4+_GSK256066,MometasoneFuroate,7.0,,0.5,3.5
+nips,3,T cells CD4+_GSK256066,Ruxolitinib,6.0,,0.5,3.0
+nips,3,T cells CD4+_GSK256066,Dasatinib,,6.0,0.5,0.0
+nips,3,T cells CD4+_GSK256066,Idelalisib,,5.0,0.5,0.0
+nips,3,T cells CD4+_IN1451,HYDROXYUREA,5.0,6.0,1.0,5.0
+nips,3,T cells CD4+_IN1451,Methotrexate,7.0,,0.5,3.5
+nips,3,T cells CD4+_IN1451,Topotecan,,5.5,0.5,0.0
+nips,3,T cells CD4+_IN1451,PF03814735,,5.0,0.5,0.0
+nips,3,T cells CD4+_Isoniazid,Disulfiram,,3.0,0.5,0.0
+nips,3,T cells CD4+_Isoniazid,FK866,,2.0,0.0,0.0
+nips,3,T cells CD4+_Nilotinib,Imatinib,9.0,9.0,1.0,9.0
+nips,3,T cells CD4+_Nilotinib,Dasatinib,7.0,7.0,1.0,7.0
+nips,3,T cells CD4+_Palbociclib,BMS265246,6.0,6.0,1.0,6.0
+nips,3,T cells CD4+_Palbociclib,BMS387032,5.0,5.0,1.0,5.0
+nips,3,T cells CD4+_Palbociclib,Methotrexate,4.0,4.0,1.0,4.0
+nips,3,T cells CD4+_Prednisolone,MometasoneFuroate,9.7,9.7,1.0,9.7
+nips,3,T cells CD4+_Prednisolone,Ruxolitinib,7.2,6.5,1.0,7.2
+nips,3,T cells CD4+_Prednisolone,IMD0354,6.5,,0.5,3.25
+nips,3,T cells CD4+_R428,BMS777607,8.0,8.5,1.0,8.0
+nips,3,T cells CD4+_R428,MGCD265,7.0,7.5,1.0,7.0
+nips,3,T cells CD4+_R428,Idelalisib,5.0,5.5,1.0,5.0
+nips,3,T cells CD4+_RVX208,IBET151,9.0,9.0,1.0,9.0
+nips,3,T cells CD4+_RVX208,Belinostat,5.0,4.0,1.0,5.0
+nips,3,T cells CD4+_RVX208,Resminostat,5.0,,0.5,2.5
+nips,3,T cells CD4+_RVX208,Sgccbp30,,6.0,0.5,0.0
+nips,3,T cells CD4+_SLx2119,GLPG0634,6.0,7.0,1.0,6.0
+nips,3,T cells CD4+_SLx2119,Ruxolitinib,7.0,,0.5,3.5
+nips,3,T cells CD4+_SLx2119,PitavastatinCalcium,5.5,,0.5,2.75
+nips,3,T cells CD4+_SLx2119,Atorvastatin,,7.5,0.5,0.0
+nips,3,T cells CD4+_SLx2119,TPCA1,,6.5,0.5,0.0
+nips,3,T cells CD4+_Saracatinib,Dasatinib,9.5,9.5,1.0,9.5
+nips,3,T cells CD4+_Saracatinib,PD0325901,6.5,6.5,1.0,6.5
+nips,3,T cells CD4+_Saracatinib,Idelalisib,7.0,,0.5,3.5
+nips,3,T cells CD4+_Scriptaid,Belinostat,9.0,9.0,1.0,9.0
+nips,3,T cells CD4+_Scriptaid,Resminostat,8.0,8.0,1.0,8.0
+nips,3,T cells CD4+_Scriptaid,Ricolinostat,7.0,5.0,1.0,7.0
+nips,3,T cells CD4+_Sunitinib,Dasatinib,6.0,6.0,1.0,6.0
+nips,3,T cells CD4+_Sunitinib,Dovitinib,5.0,6.0,1.0,5.0
+nips,3,T cells CD4+_Sunitinib,Idelalisib,6.5,,0.5,3.25
+nips,3,T cells CD4+_Sunitinib,Midostaurin,,7.0,0.5,0.0
+nips,3,T cells CD4+_Tamatinib,PRT062607,8.0,8.0,1.0,8.0
+nips,3,T cells CD4+_Tamatinib,Dasatinib,7.0,7.5,1.0,7.0
+nips,3,T cells CD4+_Tamatinib,Idelalisib,6.0,6.5,1.0,6.0
+nips,3,T cells CD4+_Tipifarnib,Atorvastatin,7.0,7.0,1.0,7.0
+nips,3,T cells CD4+_Tipifarnib,PitavastatinCalcium,7.0,,0.5,3.5
+nips,3,T cells CD4+_Tipifarnib,Trametinib,6.0,6.0,1.0,6.0
+nips,3,T cells CD4+_Tipifarnib,TLHRAS26,,8.0,0.5,0.0
+nips,3,T cells CD4+_Vandetanib,Tivozanib,6.0,6.0,1.0,6.0
+nips,3,T cells CD4+_Vandetanib,Dovitinib,5.0,5.0,1.0,5.0
+nips,3,T cells CD4+_Vandetanib,Canertinib,4.0,4.0,1.0,4.0
+nips,3,T cells CD4+_Vorinostat,Belinostat,9.5,9.5,1.0,9.5
+nips,3,T cells CD4+_Vorinostat,Resminostat,9.0,8.5,1.0,9.0
+nips,3,T cells CD4+_Vorinostat,Ricolinostat,6.0,5.5,1.0,6.0
+nips,3,T cells CD8+_AZD3514,Flutamide,8.0,8.0,1.0,8.0
+nips,3,T cells CD8+_AZD3514,MometasoneFuroate,4.0,4.0,0.0,0.0
+nips,3,T cells CD8+_AZD3514,Ruxolitinib,,3.0,0.0,0.0
+nips,3,T cells CD8+_Amiodarone,Clotrimazole,5.0,5.0,1.0,5.0
+nips,3,T cells CD8+_Amiodarone,Colchicine,3.0,,0.0,0.0
+nips,3,T cells CD8+_Amiodarone,Clomipramine,,7.0,0.5,0.0
+nips,3,T cells CD8+_Amiodarone,Penfluridol,,6.0,0.5,0.0
+nips,3,T cells CD8+_Azacitidine,Decitabine,9.0,9.0,1.0,9.0
+nips,3,T cells CD8+_Azacitidine,Belinostat,6.0,6.0,1.0,6.0
+nips,3,T cells CD8+_Azacitidine,Ricolinostat,5.0,,0.5,2.5
+nips,3,T cells CD8+_BID1870,Trametinib,7.0,7.0,1.0,7.0
+nips,3,T cells CD8+_BID1870,PD0325901,7.0,7.0,1.0,7.0
+nips,3,T cells CD8+_BID1870,Selumetinib,7.0,,0.5,3.5
+nips,3,T cells CD8+_BID1870,AT7867,,8.0,0.5,0.0
+nips,3,T cells CD8+_Bosutinib,Imatinib,7.0,,0.5,3.5
+nips,3,T cells CD8+_Bosutinib,Midostaurin,6.0,,0.5,3.0
+nips,3,T cells CD8+_Bosutinib,PD0325901,5.0,,0.5,2.5
+nips,3,T cells CD8+_Bosutinib,Idelalisib,,7.5,0.5,0.0
+nips,3,T cells CD8+_Bosutinib,Trametinib,,6.5,0.5,0.0
+nips,3,T cells CD8+_CHIR99021,59Isopropyl8methyl2morpholino9Hpurin6ylpyrimidin2amine,9.0,,0.5,4.5
+nips,3,T cells CD8+_CHIR99021,PorcnInhibitorIII,6.0,,0.0,0.0
+nips,3,T cells CD8+_CHIR99021,Idelalisib,4.0,6.0,1.0,4.0
+nips,3,T cells CD8+_CHIR99021,Trametinib,,5.0,0.5,0.0
+nips,3,T cells CD8+_Cabozantinib,MGCD265,7.0,7.0,1.0,7.0
+nips,3,T cells CD8+_Cabozantinib,BMS777607,6.0,6.5,1.0,6.0
+nips,3,T cells CD8+_Cabozantinib,Crizotinib,5.0,5.0,1.0,5.0
+nips,3,T cells CD8+_Clemastine,Chlorpheniramine,8.0,8.0,1.0,8.0
+nips,3,T cells CD8+_Clemastine,Desloratadine,7.0,7.0,1.0,7.0
+nips,3,T cells CD8+_Clemastine,Clomipramine,5.0,,0.5,2.5
+nips,3,T cells CD8+_Defactinib,CEP37440,9.0,9.0,1.0,9.0
+nips,3,T cells CD8+_Defactinib,Idelalisib,6.0,6.0,1.0,6.0
+nips,3,T cells CD8+_Defactinib,PRT062607,4.0,,0.0,0.0
+nips,3,T cells CD8+_Defactinib,TR14035,,5.0,0.5,0.0
+nips,3,T cells CD8+_Foretinib,MGCD265,7.0,8.0,1.0,7.0
+nips,3,T cells CD8+_Foretinib,BMS777607,6.0,7.0,1.0,6.0
+nips,3,T cells CD8+_Foretinib,Crizotinib,5.0,6.0,1.0,5.0
+nips,3,T cells CD8+_GSK1070916,PF03814735,9.0,8.0,1.0,9.0
+nips,3,T cells CD8+_GSK1070916,GW843682X,6.0,7.0,1.0,6.0
+nips,3,T cells CD8+_GSK1070916,MK5108,5.0,9.0,1.0,5.0
+nips,3,T cells CD8+_GSK256066,Ruxolitinib,8.0,,0.5,4.0
+nips,3,T cells CD8+_GSK256066,GLPG0634,7.0,,0.5,3.5
+nips,3,T cells CD8+_GSK256066,TPCA1,6.0,6.0,1.0,6.0
+nips,3,T cells CD8+_GSK256066,Colforsin,,9.0,0.5,0.0
+nips,3,T cells CD8+_GSK256066,Idelalisib,,5.0,0.5,0.0
+nips,3,T cells CD8+_Isoniazid,Disulfiram,3.0,3.0,1.0,3.0
+nips,3,T cells CD8+_Nilotinib,Imatinib,9.0,9.0,1.0,9.0
+nips,3,T cells CD8+_Nilotinib,Idelalisib,6.0,,0.5,3.0
+nips,3,T cells CD8+_Nilotinib,Selumetinib,5.0,,0.5,2.5
+nips,3,T cells CD8+_Palbociclib,CGM097,7.0,,0.5,3.5
+nips,3,T cells CD8+_Palbociclib,Idelalisib,6.0,,0.5,3.0
+nips,3,T cells CD8+_Palbociclib,Trametinib,5.0,,0.5,2.5
+nips,3,T cells CD8+_Palbociclib,BMS265246,,8.0,0.5,0.0
+nips,3,T cells CD8+_Prednisolone,MometasoneFuroate,9.5,10.0,1.0,9.5
+nips,3,T cells CD8+_Prednisolone,IKKInhibitorVII,7.0,,0.5,3.5
+nips,3,T cells CD8+_Prednisolone,Idelalisib,6.5,7.0,1.0,6.5
+nips,3,T cells CD8+_Prednisolone,TPCA1,,6.0,0.5,0.0
+nips,3,T cells CD8+_R428,BMS777607,8.0,8.0,1.0,8.0
+nips,3,T cells CD8+_R428,MGCD265,7.0,7.0,1.0,7.0
+nips,3,T cells CD8+_R428,Crizotinib,,5.0,0.5,0.0
+nips,3,T cells CD8+_RVX208,IBET151,9.0,9.0,1.0,9.0
+nips,3,T cells CD8+_RVX208,Sgccbp30,,6.0,0.5,0.0
+nips,3,T cells CD8+_SLx2119,Atorvastatin,7.0,,0.5,3.5
+nips,3,T cells CD8+_SLx2119,Idelalisib,5.0,,0.5,2.5
+nips,3,T cells CD8+_SLx2119,Ruxolitinib,,6.5,0.5,0.0
+nips,3,T cells CD8+_SLx2119,GLPG0634,,6.0,0.5,0.0
+nips,3,T cells CD8+_SLx2119,TPCA1,,5.0,0.5,0.0
+nips,3,T cells CD8+_Saracatinib,PD0325901,7.0,,0.5,3.5
+nips,3,T cells CD8+_Saracatinib,Idelalisib,6.5,7.0,1.0,6.5
+nips,3,T cells CD8+_Saracatinib,Midostaurin,5.5,,0.5,2.75
+nips,3,T cells CD8+_Saracatinib,Trametinib,,6.5,0.5,0.0
+nips,3,T cells CD8+_Saracatinib,PRT062607,,4.0,0.0,0.0
+nips,3,T cells CD8+_Scriptaid,Belinostat,9.5,9.0,1.0,9.5
+nips,3,T cells CD8+_Scriptaid,Ricolinostat,6.5,6.0,1.0,6.5
+nips,3,T cells CD8+_Sunitinib,Dovitinib,7.0,7.0,1.0,7.0
+nips,3,T cells CD8+_Sunitinib,OSI930,6.0,6.0,1.0,6.0
+nips,3,T cells CD8+_Sunitinib,Midostaurin,5.0,5.0,1.0,5.0
+nips,3,T cells CD8+_Tamatinib,PRT062607,9.0,9.0,1.0,9.0
+nips,3,T cells CD8+_Tamatinib,AVL292,6.0,6.0,0.0,0.0
+nips,3,T cells CD8+_Tamatinib,RN486,5.0,,0.0,0.0
+nips,3,T cells CD8+_Tamatinib,IKKInhibitorVII,,5.0,0.5,0.0
+nips,3,T cells CD8+_Tipifarnib,Trametinib,7.0,,0.5,3.5
+nips,3,T cells CD8+_Tipifarnib,Selumetinib,6.0,4.0,1.0,6.0
+nips,3,T cells CD8+_Tipifarnib,AZD8330,5.0,,0.5,2.5
+nips,3,T cells CD8+_Tipifarnib,Ruxolitinib,,5.0,0.5,0.0
+nips,3,T cells CD8+_Vandetanib,Dovitinib,7.0,4.0,1.0,7.0
+nips,3,T cells CD8+_Vandetanib,Canertinib,5.5,3.0,1.0,5.5
+nips,3,T cells CD8+_Vandetanib,Tivozanib,5.0,5.0,1.0,5.0
+nips,3,T cells CD8+_Vorinostat,Belinostat,9.5,9.5,1.0,9.5
+nips,3,T cells CD8+_Vorinostat,Ricolinostat,6.5,6.5,1.0,6.5
+nips,3,T cells CD8+_Vorinostat,IBET151,,4.5,0.5,0.0
+nips,3,T regulatory cells_Azacitidine,Belinostat,6.0,7.0,1.0,6.0
+nips,3,T regulatory cells_Azacitidine,Methotrexate,4.0,4.0,1.0,4.0
+nips,3,T regulatory cells_Azacitidine,HYDROXYUREA,3.0,5.0,1.0,3.0
+nips,3,T regulatory cells_CGP60474,BMS265246,8.0,9.0,1.0,8.0
+nips,3,T regulatory cells_CGP60474,BMS387032,9.0,8.0,1.0,9.0
+nips,3,T regulatory cells_CGP60474,MK5108,6.0,,0.5,3.0
+nips,3,T regulatory cells_CGP60474,GW843682X,,6.0,0.5,0.0
+nips,3,T regulatory cells_Cabozantinib,OSI930,6.0,5.0,1.0,6.0
+nips,3,T regulatory cells_Cabozantinib,Tivozanib,5.0,6.0,1.0,5.0
+nips,3,T regulatory cells_GSK1070916,MK5108,8.0,7.0,1.0,8.0
+nips,3,T regulatory cells_GSK1070916,GW843682X,7.0,8.0,1.0,7.0
+nips,3,T regulatory cells_GSK1070916,HMN214,6.0,,0.5,3.0
+nips,3,T regulatory cells_GSK1070916,BMS265246,,6.0,0.5,0.0
+nips,3,T regulatory cells_GSK256066,Atorvastatin,5.0,5.0,1.0,5.0
+nips,3,T regulatory cells_GSK256066,Vardenafil,5.0,4.0,1.0,5.0
+nips,3,T regulatory cells_GSK256066,Riociguat,4.0,,0.5,2.0
+nips,3,T regulatory cells_GSK256066,Methotrexate,,6.0,0.5,0.0
+nips,3,T regulatory cells_IN1451,Methotrexate,7.0,7.0,1.0,7.0
+nips,3,T regulatory cells_IN1451,MK5108,6.0,,0.5,3.0
+nips,3,T regulatory cells_IN1451,GW843682X,5.0,,0.5,2.5
+nips,3,T regulatory cells_Isoniazid,Phenylbutazone,2.0,,0.0,0.0
+nips,3,T regulatory cells_Isoniazid,Methotrexate,,3.0,0.5,0.0
+nips,3,T regulatory cells_Sunitinib,OSI930,8.0,8.0,1.0,8.0
+nips,3,T regulatory cells_Sunitinib,Tivozanib,6.0,7.0,1.0,6.0
+nips,3,T regulatory cells_Sunitinib,Masitinib,5.0,,0.5,2.5
+nips,3,T regulatory cells_Sunitinib,Trametinib,,4.0,0.5,0.0
+nips,3,T regulatory cells_Vandetanib,Canertinib,8.0,5.0,1.0,8.0
+nips,3,T regulatory cells_Vandetanib,Lapatinib,7.0,6.0,1.0,7.0
+nips,3,T regulatory cells_Vandetanib,Tivozanib,6.0,8.0,1.0,6.0

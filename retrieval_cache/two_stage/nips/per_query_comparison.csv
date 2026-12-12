@@ -1,0 +1,293 @@
+dataset,fold,query,same_text,same_set,same_candidates_and_scores,same_ranked_list,weight_changed,weight_l1,fallback_single,fallback_verified
+nips,1,B cells_Idelalisib,False,True,False,True,False,0.0,False,False
+nips,1,B cells_Linagliptin,False,False,False,False,True,1.2,False,False
+nips,1,B cells_ODemethylatedAdapalene,False,True,False,True,False,0.0,False,False
+nips,1,Myeloid cells_Idelalisib,False,True,True,True,False,0.0,False,False
+nips,1,Myeloid cells_Linagliptin,False,True,False,True,False,0.0,False,False
+nips,1,Myeloid cells_ODemethylatedAdapalene,False,True,True,True,False,0.0,False,False
+nips,1,NK cells_AT13387,False,False,False,False,True,0.2729885057471265,False,False
+nips,1,NK cells_BAY872243,False,False,False,False,True,0.9999999999999999,False,True
+nips,1,NK cells_BMS777607,False,False,False,False,True,0.23809523809523822,False,False
+nips,1,NK cells_Cabozantinib,False,False,False,False,True,0.34090909090909094,False,False
+nips,1,NK cells_Ceritinib,False,False,False,False,True,0.629399585921325,False,False
+nips,1,NK cells_Chlorpheniramine,False,True,True,True,False,0.0,False,False
+nips,1,NK cells_Clemastine,False,True,False,True,False,0.0,False,False
+nips,1,NK cells_Desloratadine,False,False,False,False,False,0.0,False,False
+nips,1,NK cells_Dovitinib,False,True,True,True,False,0.0,False,False
+nips,1,NK cells_FK866,False,False,False,False,True,0.25045537340619306,False,False
+nips,1,NK cells_GW843682X,False,True,False,False,False,0.0,False,False
+nips,1,NK cells_IMD0354,False,False,False,False,True,0.19444444444444448,False,False
+nips,1,NK cells_Idelalisib,False,True,False,True,False,0.0,False,False
+nips,1,NK cells_Isoniazid,False,False,False,False,False,0.0,False,False
+nips,1,NK cells_Lapatinib,False,False,False,False,False,0.0,False,False
+nips,1,NK cells_Linagliptin,False,True,True,True,False,0.0,False,False
+nips,1,NK cells_ODemethylatedAdapalene,False,False,False,False,True,1.0,False,True
+nips,1,NK cells_OSI930,False,True,False,True,False,0.0,False,False
+nips,1,NK cells_PD0325901,False,True,False,True,False,0.0,False,False
+nips,1,NK cells_PitavastatinCalcium,False,True,False,True,False,0.0,False,False
+nips,1,NK cells_RVX208,False,False,False,False,False,0.0,False,False
+nips,1,NK cells_Raloxifene,False,True,True,True,False,0.0,False,False
+nips,1,NK cells_Resminostat,False,True,True,True,False,0.0,False,False
+nips,1,NK cells_SCH58261,False,False,False,False,True,1.1428571428571428,False,False
+nips,1,NK cells_Sgccbp30,False,False,False,False,True,0.34285714285714286,False,False
+nips,1,NK cells_TLHRAS26,False,True,False,False,False,0.0,False,False
+nips,1,NK cells_Tacalcitol,False,False,False,False,False,0.0,False,False
+nips,1,NK cells_Vorinostat,False,True,False,True,False,0.0,False,False
+nips,1,T cells CD4+_AT13387,False,False,False,False,True,0.3411397345823576,False,False
+nips,1,T cells CD4+_BAY872243,False,True,False,True,False,0.0,False,False
+nips,1,T cells CD4+_BMS777607,False,True,False,True,False,0.0,False,False
+nips,1,T cells CD4+_Cabozantinib,False,True,True,True,False,0.0,False,False
+nips,1,T cells CD4+_Ceritinib,False,False,False,False,True,0.5828571428571427,False,False
+nips,1,T cells CD4+_Chlorpheniramine,False,False,False,False,True,0.3431372549019608,False,False
+nips,1,T cells CD4+_Clemastine,False,False,False,False,False,0.0,False,False
+nips,1,T cells CD4+_Desloratadine,False,False,False,False,True,0.3087719298245614,False,False
+nips,1,T cells CD4+_Dovitinib,False,False,False,False,True,0.34222222222222226,False,False
+nips,1,T cells CD4+_FK866,False,False,False,False,False,0.0,False,False
+nips,1,T cells CD4+_GW843682X,False,False,False,False,True,0.2666666666666666,False,False
+nips,1,T cells CD4+_IMD0354,False,False,False,False,True,0.21795537104307205,False,False
+nips,1,T cells CD4+_Idelalisib,False,False,False,False,True,0.24972129319955402,False,False
+nips,1,T cells CD4+_Isoniazid,False,False,False,False,True,0.7111111111111111,False,False
+nips,1,T cells CD4+_Lapatinib,False,False,False,False,True,0.19444444444444448,False,False
+nips,1,T cells CD4+_Linagliptin,False,True,True,True,False,0.0,False,False
+nips,1,T cells CD4+_ODemethylatedAdapalene,False,False,False,False,True,0.47058823529411764,False,False
+nips,1,T cells CD4+_OSI930,False,False,False,False,True,0.25462962962962965,False,False
+nips,1,T cells CD4+_OprozomibONX0912,False,True,True,True,False,0.0,False,False
+nips,1,T cells CD4+_PD0325901,False,True,False,True,False,0.0,False,False
+nips,1,T cells CD4+_PitavastatinCalcium,False,False,False,False,False,0.0,False,False
+nips,1,T cells CD4+_RVX208,False,False,False,False,True,0.21428571428571425,False,False
+nips,1,T cells CD4+_Raloxifene,False,False,False,False,True,0.22564102564102556,False,False
+nips,1,T cells CD4+_Resminostat,False,True,False,True,False,0.0,False,False
+nips,1,T cells CD4+_SCH58261,False,False,False,False,True,1.0,False,True
+nips,1,T cells CD4+_Sgccbp30,False,False,False,False,True,0.34307992202729054,False,False
+nips,1,T cells CD4+_TLHRAS26,False,False,False,False,True,0.2666666666666666,False,False
+nips,1,T cells CD4+_Tacalcitol,False,False,False,False,True,0.24705882352941178,False,False
+nips,1,T cells CD4+_Vorinostat,False,True,False,True,False,0.0,False,False
+nips,1,T cells CD8+_BAY872243,False,False,False,False,False,0.0,False,False
+nips,1,T cells CD8+_BMS777607,False,False,False,False,True,0.2666666666666666,False,False
+nips,1,T cells CD8+_Cabozantinib,False,False,False,False,True,0.236103467253715,False,False
+nips,1,T cells CD8+_Ceritinib,False,False,False,False,True,0.5764705882352941,False,False
+nips,1,T cells CD8+_Chlorpheniramine,False,False,False,False,True,0.3208556149732621,False,False
+nips,1,T cells CD8+_Clemastine,False,True,False,True,False,0.0,False,False
+nips,1,T cells CD8+_Desloratadine,False,False,False,False,True,0.3428571428571429,False,False
+nips,1,T cells CD8+_Dovitinib,False,False,False,False,True,0.3415435139573071,False,False
+nips,1,T cells CD8+_FK866,False,True,True,True,False,0.0,False,False
+nips,1,T cells CD8+_GW843682X,False,False,False,False,True,0.257985257985258,False,False
+nips,1,T cells CD8+_Idelalisib,False,False,False,False,True,0.5,False,False
+nips,1,T cells CD8+_Isoniazid,False,False,False,False,False,0.0,False,False
+nips,1,T cells CD8+_Lapatinib,False,True,True,True,False,0.0,False,False
+nips,1,T cells CD8+_Linagliptin,False,True,True,True,False,0.0,False,False
+nips,1,T cells CD8+_ODemethylatedAdapalene,False,False,False,False,True,0.3116883116883117,False,False
+nips,1,T cells CD8+_OSI930,False,True,False,False,False,0.0,False,False
+nips,1,T cells CD8+_PD0325901,False,True,False,False,False,0.0,False,False
+nips,1,T cells CD8+_RVX208,False,True,True,True,False,0.0,False,False
+nips,1,T cells CD8+_SCH58261,False,False,False,False,True,0.3208556149732621,False,False
+nips,1,T cells CD8+_Sgccbp30,False,False,False,False,True,0.293040293040293,False,False
+nips,1,T cells CD8+_TLHRAS26,False,False,False,False,True,0.24705882352941178,False,False
+nips,1,T cells CD8+_Tacalcitol,False,False,False,False,True,0.23297491039426524,False,False
+nips,1,T cells CD8+_Vorinostat,False,True,False,True,False,0.0,False,False
+nips,1,T regulatory cells_Cabozantinib,False,True,False,True,False,0.0,False,False
+nips,1,T regulatory cells_Desloratadine,False,False,False,False,False,0.0,False,False
+nips,1,T regulatory cells_GW843682X,False,True,True,True,False,0.0,False,False
+nips,1,T regulatory cells_Isoniazid,False,False,False,False,True,1.0,False,True
+nips,1,T regulatory cells_Lapatinib,False,True,True,True,False,0.0,False,False
+nips,1,T regulatory cells_Linagliptin,False,True,True,True,False,0.0,False,False
+nips,1,T regulatory cells_OSI930,False,False,False,False,True,0.27575757575757565,False,False
+nips,1,T regulatory cells_OprozomibONX0912,False,False,False,False,True,1.0,False,True
+nips,2,B cells_CHIR99021,False,False,False,False,False,0.0,False,False
+nips,2,B cells_LDN193189,False,True,False,False,False,0.0,False,False
+nips,2,B cells_Penfluridol,False,True,False,True,False,0.0,False,False
+nips,2,Myeloid cells_CHIR99021,False,False,False,False,False,0.0,False,False
+nips,2,Myeloid cells_LDN193189,False,False,False,False,False,0.0,False,False
+nips,2,Myeloid cells_Penfluridol,False,False,False,False,True,0.25657894736842113,False,False
+nips,2,NK cells_ABT199GDC0199,False,True,False,True,False,0.0,False,False
+nips,2,NK cells_Azacitidine,False,True,True,True,False,0.0,False,False
+nips,2,NK cells_BMS265246,False,False,False,False,True,0.25798525798525807,False,False
+nips,2,NK cells_BMS536924,False,False,False,False,True,0.33333333333333337,False,False
+nips,2,NK cells_CHIR99021,False,True,True,True,False,0.0,False,False
+nips,2,NK cells_Clemastine,False,True,False,True,False,0.0,False,False
+nips,2,NK cells_GO6976,False,True,True,True,False,0.0,False,False
+nips,2,NK cells_GSK256066,False,False,False,False,True,0.21428571428571425,False,False
+nips,2,NK cells_GanetespibSTA9090,False,False,False,False,True,0.3427128427128427,False,False
+nips,2,NK cells_HYDROXYUREA,False,True,False,True,False,0.0,False,False
+nips,2,NK cells_Imatinib,False,False,False,False,False,0.0,False,False
+nips,2,NK cells_LDN193189,False,False,False,False,True,0.2517482517482519,False,False
+nips,2,NK cells_Lamivudine,False,False,False,False,False,0.0,False,False
+nips,2,NK cells_MometasoneFuroate,False,True,False,True,False,0.0,False,False
+nips,2,NK cells_MubritinibTAK165,False,True,False,True,False,0.0,False,False
+nips,2,NK cells_Nefazodone,False,False,False,False,True,0.5656565656565657,False,False
+nips,2,NK cells_PF04691502,False,False,False,False,True,0.27555791528936224,False,False
+nips,2,NK cells_Penfluridol,False,False,False,False,True,0.22564102564102556,False,False
+nips,2,NK cells_Pomalidomide,False,False,False,False,True,0.9999999999999999,False,True
+nips,2,NK cells_ProscillaridinAProscillaridinA,False,True,True,True,False,0.0,False,False
+nips,2,NK cells_Quizartinib,False,False,False,False,True,0.2666666666666666,False,False
+nips,2,NK cells_RN486,False,False,False,False,True,0.23610346725371495,False,False
+nips,2,NK cells_Saracatinib,False,False,False,False,True,0.22990566918838157,False,False
+nips,2,NK cells_TIE2KinaseInhibitor,False,False,False,False,True,0.26666666666666666,False,False
+nips,2,NK cells_TLHRAS26,False,False,False,False,True,0.23809523809523828,False,False
+nips,2,NK cells_Tamatinib,False,False,False,False,True,0.22966507177033485,False,False
+nips,2,NK cells_Trametinib,False,True,False,False,False,0.0,False,False
+nips,2,NK cells_Vanoxerine,False,True,False,True,False,0.0,False,False
+nips,2,NK cells_Vardenafil,False,False,False,False,False,0.0,False,False
+nips,2,T cells CD4+_ABT199GDC0199,False,True,False,True,False,0.0,False,False
+nips,2,T cells CD4+_Azacitidine,False,True,False,True,False,0.0,False,False
+nips,2,T cells CD4+_BMS265246,False,False,False,False,True,0.2232854864433812,False,False
+nips,2,T cells CD4+_BMS536924,False,False,False,False,True,0.2913165266106442,False,False
+nips,2,T cells CD4+_CHIR99021,False,False,False,False,True,0.3257918552036199,False,False
+nips,2,T cells CD4+_Clemastine,False,False,False,False,False,0.0,False,False
+nips,2,T cells CD4+_GO6976,False,True,True,True,False,0.0,False,False
+nips,2,T cells CD4+_GSK256066,False,False,False,False,True,0.32307692307692315,False,False
+nips,2,T cells CD4+_GanetespibSTA9090,False,True,False,True,False,0.0,False,False
+nips,2,T cells CD4+_HYDROXYUREA,False,True,False,True,False,0.0,False,False
+nips,2,T cells CD4+_Imatinib,False,True,False,True,False,0.0,False,False
+nips,2,T cells CD4+_LDN193189,False,True,False,True,False,0.0,False,False
+nips,2,T cells CD4+_Lamivudine,False,True,True,True,False,0.0,False,False
+nips,2,T cells CD4+_MometasoneFuroate,False,False,False,False,False,0.0,False,False
+nips,2,T cells CD4+_MubritinibTAK165,False,False,False,False,True,0.3116883116883117,False,False
+nips,2,T cells CD4+_Nefazodone,False,False,False,False,True,0.22966507177033485,False,False
+nips,2,T cells CD4+_PF04691502,False,True,False,True,False,0.0,False,False
+nips,2,T cells CD4+_Penfluridol,False,False,False,False,False,0.0,False,False
+nips,2,T cells CD4+_Pomalidomide,False,False,False,False,True,0.3208556149732621,False,False
+nips,2,T cells CD4+_ProscillaridinAProscillaridinA,False,False,False,False,False,0.0,False,False
+nips,2,T cells CD4+_Quizartinib,False,True,False,False,False,0.0,False,False
+nips,2,T cells CD4+_RN486,False,False,False,False,True,0.3388235294117647,False,False
+nips,2,T cells CD4+_Saracatinib,False,True,True,True,False,0.0,False,False
+nips,2,T cells CD4+_TIE2KinaseInhibitor,False,True,False,False,False,0.0,False,False
+nips,2,T cells CD4+_TLHRAS26,False,True,False,True,False,0.0,False,False
+nips,2,T cells CD4+_Tamatinib,False,False,False,False,True,0.274599542334096,False,False
+nips,2,T cells CD4+_Trametinib,False,True,False,False,False,0.0,False,False
+nips,2,T cells CD4+_Vanoxerine,False,False,False,False,True,0.20066889632107016,False,False
+nips,2,T cells CD4+_Vardenafil,False,True,True,True,False,0.0,False,False
+nips,2,T cells CD8+_ABT199GDC0199,False,False,False,False,True,0.3423913043478263,False,False
+nips,2,T cells CD8+_Azacitidine,False,True,False,True,False,0.0,False,False
+nips,2,T cells CD8+_BMS265246,False,True,True,True,False,0.0,False,False
+nips,2,T cells CD8+_BMS536924,False,True,False,True,False,0.0,False,False
+nips,2,T cells CD8+_CHIR99021,False,False,False,False,True,0.31746031746031744,False,False
+nips,2,T cells CD8+_Clemastine,False,True,False,True,False,0.0,False,False
+nips,2,T cells CD8+_GSK256066,False,False,False,False,True,0.30000000000000004,False,False
+nips,2,T cells CD8+_HYDROXYUREA,False,True,False,True,False,0.0,False,False
+nips,2,T cells CD8+_Imatinib,False,True,False,True,False,0.0,False,False
+nips,2,T cells CD8+_LDN193189,False,False,False,False,True,0.6554621848739495,False,False
+nips,2,T cells CD8+_Lamivudine,False,True,True,True,False,0.0,False,False
+nips,2,T cells CD8+_MometasoneFuroate,False,False,False,False,True,0.3411397345823576,False,False
+nips,2,T cells CD8+_MubritinibTAK165,False,False,False,False,True,0.30000000000000004,False,False
+nips,2,T cells CD8+_Nefazodone,False,False,False,False,False,0.0,False,False
+nips,2,T cells CD8+_Penfluridol,False,False,False,False,True,0.31746031746031744,False,False
+nips,2,T cells CD8+_Pomalidomide,False,False,False,False,True,1.0,False,True
+nips,2,T cells CD8+_Quizartinib,False,True,False,False,False,0.0,False,False
+nips,2,T cells CD8+_RN486,False,False,False,False,False,0.0,False,False
+nips,2,T cells CD8+_Saracatinib,False,True,False,True,False,0.0,False,False
+nips,2,T cells CD8+_TIE2KinaseInhibitor,False,False,False,False,True,0.2913165266106442,False,False
+nips,2,T cells CD8+_TLHRAS26,False,True,False,False,False,0.0,False,False
+nips,2,T cells CD8+_Tamatinib,False,False,False,False,True,0.695906432748538,False,False
+nips,2,T cells CD8+_Trametinib,False,False,False,False,True,0.26996927803379417,False,False
+nips,2,T cells CD8+_Vanoxerine,False,True,True,True,True,0.4285714285714285,False,False
+nips,2,T cells CD8+_Vardenafil,False,False,False,False,True,0.47058823529411775,False,False
+nips,2,T regulatory cells_ABT199GDC0199,False,False,False,False,True,0.3372972972972974,False,False
+nips,2,T regulatory cells_Azacitidine,False,False,False,False,False,0.0,False,False
+nips,2,T regulatory cells_BMS265246,False,True,True,True,False,0.0,False,False
+nips,2,T regulatory cells_GSK256066,False,False,False,False,True,0.341880341880342,False,False
+nips,2,T regulatory cells_HYDROXYUREA,False,True,True,True,False,0.0,False,False
+nips,2,T regulatory cells_LDN193189,False,False,False,False,True,0.2666666666666667,False,False
+nips,2,T regulatory cells_Pomalidomide,False,False,False,False,True,0.8,False,False
+nips,2,T regulatory cells_RN486,False,False,False,False,True,0.3116883116883117,False,False
+nips,2,T regulatory cells_TIE2KinaseInhibitor,False,True,True,True,False,0.0,False,False
+nips,2,T regulatory cells_Trametinib,False,True,False,False,True,1.1428571428571428,False,False
+nips,2,T regulatory cells_Vardenafil,False,True,False,True,False,0.0,False,False
+nips,3,B cells_CHIR99021,False,True,False,True,False,0.0,False,False
+nips,3,B cells_Foretinib,False,True,False,True,False,0.0,False,False
+nips,3,B cells_Palbociclib,False,True,True,True,False,0.0,False,False
+nips,3,B cells_R428,False,True,False,True,False,0.0,False,False
+nips,3,Myeloid cells_CHIR99021,False,False,False,False,True,0.34285714285714286,False,False
+nips,3,Myeloid cells_Foretinib,False,False,False,False,False,0.0,False,False
+nips,3,Myeloid cells_Palbociclib,False,True,False,True,False,0.0,False,False
+nips,3,Myeloid cells_R428,False,True,False,False,False,0.0,False,False
+nips,3,NK cells_AZD3514,False,False,False,False,False,0.0,False,False
+nips,3,NK cells_Amiodarone,False,True,False,True,False,0.0,False,False
+nips,3,NK cells_Azacitidine,False,False,False,False,True,0.33333333333333337,False,False
+nips,3,NK cells_BAY613606,False,True,False,True,False,0.0,False,False
+nips,3,NK cells_BID1870,False,True,True,False,False,0.0,False,False
+nips,3,NK cells_Bosutinib,False,False,False,False,False,0.0,False,False
+nips,3,NK cells_CHIR99021,False,True,True,True,False,0.0,False,False
+nips,3,NK cells_Cabozantinib,False,True,True,True,False,0.0,False,False
+nips,3,NK cells_Clemastine,False,False,False,False,False,0.0,False,False
+nips,3,NK cells_Defactinib,False,True,False,True,False,0.0,False,False
+nips,3,NK cells_Foretinib,False,True,False,True,False,0.0,False,False
+nips,3,NK cells_GSK1070916,False,True,False,False,False,0.0,False,False
+nips,3,NK cells_GSK256066,False,False,False,False,True,0.19444444444444442,False,False
+nips,3,NK cells_Isoniazid,False,False,False,False,True,0.6666666666666667,False,False
+nips,3,NK cells_Nilotinib,False,True,False,False,False,0.0,False,False
+nips,3,NK cells_Palbociclib,False,True,True,True,False,0.0,False,False
+nips,3,NK cells_Prednisolone,False,False,False,False,True,0.22564102564102556,False,False
+nips,3,NK cells_R428,False,False,False,False,True,0.3333333333333334,False,False
+nips,3,NK cells_RVX208,False,True,True,True,False,0.0,False,False
+nips,3,NK cells_SLx2119,False,True,False,True,False,0.0,False,False
+nips,3,NK cells_Saracatinib,False,True,True,True,False,0.0,False,False
+nips,3,NK cells_Scriptaid,False,True,False,True,False,0.0,False,False
+nips,3,NK cells_Sunitinib,False,False,False,False,True,0.5555555555555556,False,False
+nips,3,NK cells_Tamatinib,False,False,False,False,True,0.22966507177033485,False,False
+nips,3,NK cells_Tipifarnib,False,False,False,False,True,0.31746031746031744,False,False
+nips,3,NK cells_Vandetanib,False,True,False,True,False,0.0,False,False
+nips,3,NK cells_Vorinostat,False,True,True,True,False,0.0,False,False
+nips,3,T cells CD4+_AZD3514,False,True,False,True,False,0.0,False,False
+nips,3,T cells CD4+_Amiodarone,False,False,False,False,True,0.32307692307692315,False,False
+nips,3,T cells CD4+_Azacitidine,False,False,False,False,True,0.27950310559006214,False,False
+nips,3,T cells CD4+_BAY613606,False,False,False,False,True,0.22966507177033485,False,False
+nips,3,T cells CD4+_BID1870,False,False,False,False,True,0.2786786786786787,False,False
+nips,3,T cells CD4+_Bosutinib,False,False,False,False,True,0.27950310559006214,False,False
+nips,3,T cells CD4+_CHIR99021,False,False,False,False,False,0.0,False,False
+nips,3,T cells CD4+_Cabozantinib,False,False,False,False,True,0.33333333333333337,False,False
+nips,3,T cells CD4+_Clemastine,False,True,False,True,False,0.0,False,False
+nips,3,T cells CD4+_Defactinib,False,False,False,False,False,0.0,False,False
+nips,3,T cells CD4+_Foretinib,False,False,False,False,True,0.27575757575757565,False,False
+nips,3,T cells CD4+_GSK1070916,False,True,False,True,False,0.0,False,False
+nips,3,T cells CD4+_GSK256066,False,False,False,False,True,0.343108504398827,False,False
+nips,3,T cells CD4+_IN1451,False,False,False,False,True,0.34313725490196084,False,False
+nips,3,T cells CD4+_Isoniazid,False,False,False,False,False,0.0,True,True
+nips,3,T cells CD4+_Nilotinib,False,True,True,True,False,0.0,False,False
+nips,3,T cells CD4+_Palbociclib,False,True,True,True,False,0.0,False,False
+nips,3,T cells CD4+_Prednisolone,False,False,False,False,True,0.2329749103942653,False,False
+nips,3,T cells CD4+_R428,False,True,False,True,False,0.0,False,False
+nips,3,T cells CD4+_RVX208,False,False,False,False,True,0.2232854864433812,False,False
+nips,3,T cells CD4+_SLx2119,False,False,False,False,True,0.3309431880860454,False,False
+nips,3,T cells CD4+_Saracatinib,False,False,False,False,True,0.24972129319955402,False,False
+nips,3,T cells CD4+_Scriptaid,False,True,False,True,False,0.0,False,False
+nips,3,T cells CD4+_Sunitinib,False,False,False,False,True,0.2867167919799499,False,False
+nips,3,T cells CD4+_Tamatinib,False,True,False,True,False,0.0,False,False
+nips,3,T cells CD4+_Tipifarnib,False,False,False,False,True,0.2757575757575757,False,False
+nips,3,T cells CD4+_Vandetanib,False,True,True,True,False,0.0,False,False
+nips,3,T cells CD4+_Vorinostat,False,True,False,True,False,0.0,False,False
+nips,3,T cells CD8+_AZD3514,False,False,False,False,True,0.6666666666666667,False,False
+nips,3,T cells CD8+_Amiodarone,False,False,False,False,True,0.75,False,False
+nips,3,T cells CD8+_Azacitidine,False,False,False,False,True,0.21428571428571425,False,False
+nips,3,T cells CD8+_BID1870,False,False,False,False,True,0.2666666666666667,False,False
+nips,3,T cells CD8+_Bosutinib,False,False,False,False,False,0.0,False,False
+nips,3,T cells CD8+_CHIR99021,False,False,False,False,True,0.6315789473684211,False,False
+nips,3,T cells CD8+_Cabozantinib,False,True,False,True,False,0.0,False,False
+nips,3,T cells CD8+_Clemastine,False,False,False,False,True,0.2142857142857143,False,False
+nips,3,T cells CD8+_Defactinib,False,False,False,False,True,0.42105263157894735,False,False
+nips,3,T cells CD8+_Foretinib,False,True,False,True,False,0.0,False,False
+nips,3,T cells CD8+_GSK1070916,False,True,False,False,False,0.0,False,False
+nips,3,T cells CD8+_GSK256066,False,False,False,False,True,0.31746031746031744,False,False
+nips,3,T cells CD8+_Isoniazid,False,True,True,True,False,0.0,False,False
+nips,3,T cells CD8+_Nilotinib,False,False,False,False,True,0.3413793103448276,False,False
+nips,3,T cells CD8+_Palbociclib,False,False,False,False,False,0.0,False,False
+nips,3,T cells CD8+_Prednisolone,False,False,False,False,True,0.24972129319955402,False,False
+nips,3,T cells CD8+_R428,False,False,False,False,False,0.0,False,False
+nips,3,T cells CD8+_RVX208,False,False,False,False,False,0.0,False,False
+nips,3,T cells CD8+_SLx2119,False,False,False,False,False,0.0,False,False
+nips,3,T cells CD8+_Saracatinib,False,False,False,False,True,0.33539731682146545,False,False
+nips,3,T cells CD8+_Scriptaid,False,True,False,True,False,0.0,False,False
+nips,3,T cells CD8+_Sunitinib,False,True,True,True,False,0.0,False,False
+nips,3,T cells CD8+_Tamatinib,False,False,False,False,True,1.1,False,False
+nips,3,T cells CD8+_Tipifarnib,False,False,False,False,True,0.33333333333333337,False,False
+nips,3,T cells CD8+_Vandetanib,False,True,False,False,False,0.0,False,False
+nips,3,T cells CD8+_Vorinostat,False,False,False,False,False,0.0,False,False
+nips,3,T regulatory cells_Azacitidine,False,True,False,False,False,0.0,False,False
+nips,3,T regulatory cells_CGP60474,False,False,False,False,True,0.2217391304347827,False,False
+nips,3,T regulatory cells_Cabozantinib,False,True,False,False,False,0.0,False,False
+nips,3,T regulatory cells_GSK1070916,False,False,False,False,True,0.23809523809523822,False,False
+nips,3,T regulatory cells_GSK256066,False,False,False,False,True,0.23809523809523828,False,False
+nips,3,T regulatory cells_IN1451,False,False,False,False,True,0.34222222222222226,False,False
+nips,3,T regulatory cells_Isoniazid,False,False,False,False,True,1.0,False,True
+nips,3,T regulatory cells_Sunitinib,False,False,False,False,True,0.2232854864433812,False,False
+nips,3,T regulatory cells_Vandetanib,False,True,False,False,False,0.0,False,False

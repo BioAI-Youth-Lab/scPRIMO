@@ -1,0 +1,4 @@
+dataset,fold,queries,first_candidates,supported,downweighted,excluded,identical_sets,reported_temperatures
+nips,1,94,236,163,53,20,38,"['1', '1.0']"
+nips,2,100,251,179,61,11,44,"['1', '1.0']"
+nips,3,98,253,187,57,9,42,"['1', '1.0']"

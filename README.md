@@ -25,7 +25,7 @@ src/primo/
   vendor/         minimal PerturbNet/net2net/scVI compatibility code
 configs/          example NIPS/SciPlex configs
 scripts/          shell wrappers for common workflows
-assets/prompts/   LLM prompt template
+prompts/          Two-stage retrieval and verification templates
 retrieval_cache/  Archived NeurIPS retrieval maps and candidate weights
 ```
 
@@ -112,33 +112,25 @@ scripts/evaluate_sciplex.sh
 
 ## NeurIPS Retrieval Cache
 
-The NeurIPS cache is available for all three folds in two versions. The main experiment archive contains the final saved retrieval maps. The GPT-6.2-Sol cache contains the maps used in the separate evaluation with the original per-target prompt.
+The [two-stage retrieval evaluation](retrieval_cache/two_stage/nips/README.md) includes 292 NeurIPS queries across three splits, candidate scores, normalized weights, coverage and [paired results](retrieval_cache/two_stage/nips/by_split.csv).
 
-| Fold | Main experiment archive | GPT-6.2-Sol |
+| Fold | Single retrieval | Verified retrieval |
 | --- | --- | --- |
-| 1 | [Map](retrieval_cache/main/nips/fold1/similars_map.json) | [Map](retrieval_cache/gpt62sol/nips/fold1/similars_map.json) |
-| 2 | [Map](retrieval_cache/main/nips/fold2/similars_map.json) | [Map](retrieval_cache/gpt62sol/nips/fold2/similars_map.json) |
-| 3 | [Map](retrieval_cache/main/nips/fold3/similars_map.json) | [Map](retrieval_cache/gpt62sol/nips/fold3/similars_map.json) |
+| 1 | [Map](retrieval_cache/two_stage/nips/fold1/single/similars_map.json) | [Map](retrieval_cache/two_stage/nips/fold1/verified/similars_map.json) |
+| 2 | [Map](retrieval_cache/two_stage/nips/fold2/single/similars_map.json) | [Map](retrieval_cache/two_stage/nips/fold2/verified/similars_map.json) |
+| 3 | [Map](retrieval_cache/two_stage/nips/fold3/single/similars_map.json) | [Map](retrieval_cache/two_stage/nips/fold3/verified/similars_map.json) |
 
-Each map directory also contains candidate weights, query coverage, and metadata. With the matching NeurIPS data, model checkpoints, and training statistics in place, pass the map directly to the predictor. Using a cached map requires no LLM API key. For example, to use the main archive for fold 1:
+Use the matching data, checkpoint and training statistics to replay a map without API calls. For fold 1, run
 
 ```bash
 primo-predict-nips --config configs/nips.yaml --fold 1 --test_size 0.2 \
-  --similars_map_path retrieval_cache/main/nips/fold1/similars_map.json
+  --prediction_seed 2025 --library_source train \
+  --similars_map_path retrieval_cache/two_stage/nips/fold1/verified/similars_map.json
 ```
 
-For another fold or the GPT-6.2-Sol cache, choose the corresponding map above and set `--fold` to match.
+## Retrieval prompts
 
-## LLM Similar Drugs
-
-Set one of the supported API keys before generating similar-drug maps:
-
-```bash
-export OPENAI_API_KEY=...
-# or ANTHROPIC_API_KEY / GEMINI_API_KEY / LLM_API_KEY
-```
-
-The prompt template is stored at `assets/prompts/llm_drug_select_prompt.txt`. Generated maps should be placed under `artifacts/nips/<test_size>/` or `artifacts/sciplex/<test_size>/`.
+The default selector uses the [two-stage protocol](prompts/two_stage/README.md). It sends the [retrieval prompt](prompts/two_stage/retrieval.txt) twice and then the [verification prompt](prompts/two_stage/verification.txt) with both replies. For new retrievals, configure the API key for your provider through OPENAI_API_KEY, ANTHROPIC_API_KEY, GEMINI_API_KEY or LLM_API_KEY.
 
 ## Baselines
 

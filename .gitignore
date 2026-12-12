@@ -42,3 +42,7 @@ env/
 !/artifacts/**/*.png
 !/artifacts/**/*.pdf
 !/artifacts/**/*.txt
+
+# Local archives from earlier retrieval experiments
+/retrieval_cache/gpt62sol/
+/retrieval_cache/main/

@@ -9,6 +9,7 @@ from typing import Any, Dict, List, Optional, Tuple
 from urllib import error, parse, request
 
 from primo.paths import REPO_ROOT
+from primo.llm.two_stage import retrieve_verified
 
 DEFAULT_OPENAI_BASE_URL = "https://api.openai.com/v1"
 DEFAULT_GEMINI_BASE_URL = "https://generativelanguage.googleapis.com"
@@ -22,7 +23,7 @@ DEFAULT_ANTHROPIC_REQUEST_TIMEOUT = 900
 DEFAULT_ANTHROPIC_MAX_TOKENS = 65536
 DEFAULT_ANTHROPIC_THINKING_BUDGET_TOKENS = 2048
 ANTHROPIC_VERSION = "2023-06-01"
-PROMPT_TEMPLATE_PATH = REPO_ROOT / "assets" / "prompts" / "llm_drug_select_prompt.txt"
+PROMPT_TEMPLATE_PATH = REPO_ROOT / "prompts" / "two_stage" / "retrieval.txt"
 
 
 def _make_target_key(drug: Dict[str, str]) -> str:
@@ -93,6 +94,8 @@ class LLMDrugSelector:
         )
         self.batch_size = batch_size
         self.prompt_template = load_prompt_template(prompt_template_path)
+        self.two_stage = (not prompt_template_path or
+                          Path(prompt_template_path).resolve() == PROMPT_TEMPLATE_PATH)
         self.anthropic_enable_thinking = bool(anthropic_enable_thinking)
         self.anthropic_thinking_budget_tokens = int(
             anthropic_thinking_budget_tokens
@@ -590,16 +593,20 @@ class LLMDrugSelector:
                 print("No train drugs found for these cell contexts, skipping LLM call.")
                 continue
 
-            prompt = self._build_batch_prompt(
-                batch,
-                target_allowed_drug_names,
-                train_drug_names,
-                max_candidates,
-            )
-            response = self._call_llm(prompt)
-            print(f"Raw LLM Response (First 200 chars):\n{response[:200]}...\n")
-
-            batch_results_names = self._parse_batch_response(response, batch)
+            if self.two_stage:
+                batch_results_names = {}
+                for drug in batch:
+                    key = _make_target_key(drug)
+                    batch_results_names[key] = retrieve_verified(
+                        self._call_llm, drug, target_allowed_drug_names[key],
+                        self.prompt_template, max_candidates,
+                    )
+            else:
+                prompt = self._build_batch_prompt(
+                    batch, target_allowed_drug_names, train_drug_names, max_candidates,
+                )
+                response = self._call_llm(prompt)
+                batch_results_names = self._parse_batch_response(response, batch)
 
             for key, payload in batch_results_names.items():
                 target_cell_type = target_lookup[key]["cell_type"]
@@ -662,7 +669,7 @@ def batch_llm_drug_perturbation_selector_optimized(
     base_url: Optional[str] = None,
     model: Optional[str] = None,
     api_format: str = "auto",
-    enable_web: bool = True,
+    enable_web: bool = False,
     per_target_allowed_list: bool = True,
     batch_size: int = 3,
     prompt_template_path: Optional[str] = None,

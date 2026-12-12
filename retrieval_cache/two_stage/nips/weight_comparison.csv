@@ -1,0 +1,4 @@
+dataset,fold,query,same_text,same_set,same_candidates_and_scores,same_ranked_list,weight_changed,fallback_single,fallback_verified,weight_l1
+nips,1,94,0,38,17,34,45,0,5,0.20974299461145127
+nips,2,100,0,44,14,36,45,0,2,0.1696102991186824
+nips,3,98,0,42,13,33,43,1,2,0.15907535629921607

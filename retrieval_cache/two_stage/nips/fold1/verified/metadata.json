@@ -1,0 +1,17 @@
+{
+  "dataset": "nips",
+  "fold": 1,
+  "arm": "verified",
+  "n": 94,
+  "valid": {
+    "r2_deg": 87,
+    "pr_delta": 94,
+    "direction_accuracy": 94
+  },
+  "means": {
+    "r2_deg": 0.7647200028101603,
+    "pr_delta": 0.5177147687819014,
+    "direction_accuracy": 0.675531914893617
+  },
+  "fallback": 5
+}
