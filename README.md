@@ -26,6 +26,7 @@ src/primo/
 configs/          example NIPS/SciPlex configs
 scripts/          shell wrappers for common workflows
 assets/prompts/   LLM prompt template
+retrieval_cache/  Archived NeurIPS retrieval maps and candidate weights
 ```
 
 ## Installation
@@ -108,6 +109,25 @@ Evaluate direction metrics:
 scripts/evaluate_nips.sh
 scripts/evaluate_sciplex.sh
 ```
+
+## NeurIPS Retrieval Cache
+
+The NeurIPS cache is available for all three folds in two versions. The main experiment archive contains the final saved retrieval maps. The GPT-6.2-Sol cache contains the maps used in the separate evaluation with the original per-target prompt.
+
+| Fold | Main experiment archive | GPT-6.2-Sol |
+| --- | --- | --- |
+| 1 | [Map](retrieval_cache/main/nips/fold1/similars_map.json) | [Map](retrieval_cache/gpt62sol/nips/fold1/similars_map.json) |
+| 2 | [Map](retrieval_cache/main/nips/fold2/similars_map.json) | [Map](retrieval_cache/gpt62sol/nips/fold2/similars_map.json) |
+| 3 | [Map](retrieval_cache/main/nips/fold3/similars_map.json) | [Map](retrieval_cache/gpt62sol/nips/fold3/similars_map.json) |
+
+Each map directory also contains candidate weights, query coverage, and metadata. With the matching NeurIPS data, model checkpoints, and training statistics in place, pass the map directly to the predictor. Using a cached map requires no LLM API key. For example, to use the main archive for fold 1:
+
+```bash
+primo-predict-nips --config configs/nips.yaml --fold 1 --test_size 0.2 \
+  --similars_map_path retrieval_cache/main/nips/fold1/similars_map.json
+```
+
+For another fold or the GPT-6.2-Sol cache, choose the corresponding map above and set `--fold` to match.
 
 ## LLM Similar Drugs
 
